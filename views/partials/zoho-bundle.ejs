@@ -1,0 +1,9 @@
+<% var MAX = 6, more = b.appList.length - MAX; %>
+<article class="ztz zbun<%= featured ? ' zbun-f' : '' %>">
+ <div class="zbun-i"><%- logo(b, 'lg') %><span class="tag"><%= b.tag %></span><% if (featured) { %><h2><%= b.name %></h2><% } else { %><h3><%= b.name %></h3><% } %><p><%= b.benefit %></p><p class="zbf"><b>Best for</b> <%= b.bestFor %></p></div>
+ <div class="zbun-a"><b>Included apps</b>
+  <ul class="zinc" id="zinc-<%= b.id %>"><% b.appList.forEach(function(a, i){ %><li <% if (i >= MAX) { %>data-extra hidden<% } %>><%- logo(a, 'sm') %><%= a.name %></li><% }) %><% if (more > 0) { %><li class="zmore"><button type="button" aria-expanded="false" aria-controls="zinc-<%= b.id %>" data-zmore>+<%= more %> more</button></li><% } %></ul>
+  <div class="ctas"><button type="button" class="bs sm" data-modal="<%= b.modal %>" aria-label="View details of <%= b.name %>">View Details</button><a class="bp sm" href="#zoho-enquiry" data-preset="" data-app="<%= b.name %>" aria-label="Enquire now about <%= b.name %>">Enquire Now</a></div>
+ </div>
+</article>
+<%- include('zoho-modal', { id: b.modal, item: b, small: b.tag, rec: b.rec, included: b.appList, bestFor: b.bestFor, logo: logo, zsvc: zsvc }) %>

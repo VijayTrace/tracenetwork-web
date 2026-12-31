@@ -1,0 +1,67 @@
+<%- include('partials/head') %>
+<section class="pgh bp8 pgh-c"><div class="wrap">
+ <%- include('partials/breadcrumb') %>
+ <span class="tag"><%- icon(item.icon, 16) %><%= meta.label %></span>
+ <h1><%= seo.h1 %></h1>
+ <p class="lead"><%= seo.answer %></p>
+ <div class="ctas"><a class="bp" href="<%= seo.cta ? '/contact' : '#contact' %>"<% if (!seo.cta) { %> data-preset="<%= item.longName || item.name %>"<% } %>><%= seo.cta || 'Talk to an expert' %> <%- icon('arrow', 16) %></a></div>
+</div></section>
+
+<%- include('partials/section-open') %>
+<% if (seo.cards && seo.cards.length) { %>
+<section class="sec" style="padding-bottom:0"><div class="wrap">
+ <div class="sh"><h2>What it covers</h2></div>
+ <div class="cbw<%= seo.cards.length === 6 || seo.cards.length === 3 ? ' cbw-3' : '' %>">
+  <% seo.cards.forEach(function(c){ %>
+   <div><%- icon(c[0], 22) %><b><%= c[1] %></b><p><%= c[2] %></p></div>
+  <% }) %>
+ </div>
+</div></section>
+<% } %>
+<section class="sec"><div class="wrap">
+ <%- include('partials/page-tabs', { tabs: tabs, minTabs: minTabs, label: item.name }) %>
+ <% if (seo.benefits && seo.benefits.length) { %>
+ <div class="pt-b" style="margin-top:24px"><div class="prose">
+  <h2>Key benefits</h2>
+  <ul class="chk"><% seo.benefits.forEach(function(b){ %><li><%- icon('check', 16) %><%= b %></li><% }) %></ul>
+ </div></div>
+ <% } %>
+ <div class="pm-x">
+  <% if (seo.related && seo.related.length) { %><div class="prose"><%- include('partials/item-part', { part: 'related' }) %></div><% } %>
+  <div class="tick pm-help"><h2>Need help choosing?</h2><p>Speak to a <%= s.siteName %> specialist about <%= item.name %>.</p>
+   <a class="bp sm" href="<%= telHref(s.phone) %>"><%- icon('phone', 16) %><%= s.phone %></a>
+  </div>
+ </div>
+</div></section>
+<%- include('partials/section-close') %>
+
+<% if (locals.copilotRoles && copilotRoles.length) { %>
+<section class="sec" style="padding-top:0"><div class="wrap">
+ <div class="sh"><h2>Microsoft Copilot by team</h2></div>
+ <div class="cbw cbw-fit">
+  <% copilotRoles.forEach(function(r){ %>
+   <div><%- icon('users', 22) %><b><%= r.title %></b><p><%= r.desc %></p></div>
+  <% }) %>
+ </div>
+</div></section>
+<% } %>
+
+<% if (locals.subServices && subServices.length) { %>
+<section class="sec" style="padding-top:0"><div class="wrap">
+ <div class="sh"><h2>Related specialist services</h2></div>
+ <div class="cbw cbw-fit">
+  <% subServices.forEach(function(x){ %>
+   <div>
+    <%- icon(x.icon, 22) %>
+    <b><%= x.name %></b>
+    <p><%= x.desc %></p>
+    <a class="lnk" href="/services/<%= x.slug %>">Learn more <%- icon('arrow', 16) %></a>
+   </div>
+  <% }) %>
+ </div>
+</div></section>
+<% } %>
+
+<%- include('partials/contact', { preset: preset, serviceOptions: serviceOptions, heading: 'Enquire about ' + item.name }) %>
+<%- include('partials/faq') %>
+<%- include('partials/footer') %>

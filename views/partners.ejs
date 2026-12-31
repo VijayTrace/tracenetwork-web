@@ -1,0 +1,24 @@
+<%- include('partials/head') %>
+<section class="pgh bp8"><div class="wrap">
+ <nav class="crumb" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><span aria-current="page">Technology Partners</span></nav>
+ <h1><%= seo.h1 || 'Technology partners' %></h1>
+ <p class="lead"><%= s.partnersSub || 'We work with leading technology vendors to design, deliver and support complete solutions.' %></p>
+</div></section>
+<section class="sec pt"><div class="wrap">
+ <% var sqFiles = ['hp.svg', 'apple.svg', 'azure.svg', 'm365.svg', 'jio.svg']; %>
+ <div class="pgw"><div class="pg">
+  <% partners.forEach(function(p){
+       var pLink = locals.partnerHref ? partnerHref(p.name) : '';
+       var link = pLink || p.url;
+       var ext = !pLink && !!p.url;
+       var isSq = p.logo && sqFiles.some(function(f){ return p.logo.toLowerCase().endsWith('/' + f); });
+  %>
+   <% if (link) { %>
+    <a class="pl" href="<%= link %>"<% if (ext) { %> target="_blank" rel="noopener"<% } %> title="<%= p.name %>"><% if (p.logo) { %><span class="pl-l"><img class="<%= isSq ? 'is-sq' : 'is-wide' %>" src="<%= p.logo %>" alt="<%= p.name %> logo" loading="lazy"></span><% } else { %><span class="pl-n"><%= p.name %></span><% } %></a>
+   <% } else { %>
+    <div class="pl" title="<%= p.name %>"><% if (p.logo) { %><span class="pl-l"><img class="<%= isSq ? 'is-sq' : 'is-wide' %>" src="<%= p.logo %>" alt="<%= p.name %> logo" loading="lazy"></span><% } else { %><span class="pl-n"><%= p.name %></span><% } %></div>
+   <% } %>
+  <% }) %>
+ </div></div>
+</div></section>
+<%- include('partials/footer') %>

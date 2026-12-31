@@ -1,0 +1,29 @@
+<div class="flw t8">
+ <nav class="soc-rail" aria-label="Social media">
+  <% [['linkedin','li','LinkedIn'],['instagram','ig','Instagram'],['youtube','yt','YouTube'],['facebook','fb','Facebook'],['x','xtw','X']].forEach(function(x){ var url = s[x[0]]; %>
+   <% if (url) { %>
+    <a class="soc-btn soc-<%= x[0] %>" href="<%= url %>" target="_blank" rel="noopener" aria-label="<%= x[2] %>" title="<%= x[2] %>"><%- icon(x[1], 18) %></a>
+   <% } else { %>
+    <span class="soc-btn soc-<%= x[0] %> is-unset" role="img" aria-label="<%= x[2] %>" title="Add <%= x[2] %> link in Admin > Site settings"><%- icon(x[1], 18) %></span>
+   <% } %>
+  <% }) %>
+ </nav>
+ <% if (s.phone) { %><a class="fab call-fab" href="<%= telHref(s.phone) %>" aria-label="Call <%= s.phone %>"><%- icon('phone', 22) %></a><% } %>
+ <button class="fab tt" id="totop" type="button" aria-label="Back to top" hidden><%- icon('up') %></button>
+ <% if (s.whatsapp) { %><a class="fab wa" href="https://wa.me/<%= s.whatsapp %>" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp"><%- icon('wa', 24) %></a><% } %>
+ <% if (chat) { %>
+  <button class="fab cb" id="chatbtn" type="button" aria-label="Open support chat" aria-expanded="false"><%- icon('chat', 22) %></button>
+  <div class="chat" id="chat" role="dialog" aria-label="Support chat" hidden>
+   <div class="chat-h"><%- icon('chat') %><div><b><%= s.siteName %> support</b><small>Automated assistant</small></div><button type="button" aria-label="Minimise chat"><%- icon('x', 18) %></button></div>
+   <div class="chat-b" aria-live="polite"></div>
+   <div class="qr"><button type="button" data-q="Solutions">Solutions</button><button type="button" data-q="VAPT">VAPT</button><button type="button" data-q="Training">Training</button><button type="button" data-q="Contact details">Contact details</button><a href="/contact">Open contact form</a></div>
+   <form class="chat-f"><input aria-label="Message" placeholder="Type a question" autocomplete="off"><button type="submit" aria-label="Send"><%- icon('send', 18) %></button></form>
+  </div>
+  <script type="application/json" id="chat-data"><%- json(chat) %></script>
+ <% } %>
+</div>
+<div class="toast" id="toast" role="status" hidden><%- icon('info', 18) %><span></span></div>
+<template id="ic-x"><%- icon('x', 22) %></template>
+<template id="ic-chat"><%- icon('chat', 22) %></template>
+<template id="ic-loader"><%- icon('loader', 20, 'spin') %></template>
+<template id="tpl-done"><div class="done" role="status"><b><%- icon('check') %>Thank you, <span data-name></span> — we have received your enquiry.</b><p>A <%= s.siteName %> specialist will contact you shortly. For anything urgent call <%= s.phone %>.</p><div><button type="button" class="bs sm" data-again>Send another enquiry</button></div></div></template>

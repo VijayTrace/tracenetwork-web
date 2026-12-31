@@ -1,0 +1,221 @@
+<%- include('partials/head') %>
+<%
+ var hStyle = 'font:700 18px/1.3 var(--fd);margin:0;color:var(--ink)';
+ var worries = [
+  ['shield', 'Ransomware', 'Endpoint protection, MDR and tested backup.'],
+  ['mail', 'Fake emails and payment fraud', 'Email security, MFA and staff guidance.'],
+  ['lock', 'Data leaks', 'Data loss prevention and access control.'],
+  ['spark', 'Unsafe use of AI tools', 'AI security and clear usage rules.'],
+  ['users', 'Too much remote or vendor access', 'Zero Trust, IAM and PAM.'],
+  ['check', 'Audit or customer questions', 'VAPT, audits and ISO 27001 support.']
+ ];
+ var layerTabs = [
+  { id: 'network', label: 'Network', icon: 'network', items: ['Firewall', 'Network Access Control', 'Network Detection and Response', 'Secure Web Gateway'] },
+  { id: 'devices', label: 'Devices', icon: 'server', items: ['Endpoint Security', 'EDR', 'XDR', 'Patch Management', 'Mobile Device Management'] },
+  { id: 'email', label: 'Email', icon: 'mail', items: ['Email Security', 'SPF, DKIM and DMARC'] },
+  { id: 'identity', label: 'Identity', icon: 'users', items: ['IAM', 'Single Sign-On', 'MFA', 'Privileged Access Management'] },
+  { id: 'data', label: 'Data', icon: 'lock', items: ['Data Loss Prevention', 'Data Security'] },
+  { id: 'cloud', label: 'Cloud & apps', icon: 'cloud', items: ['Cloud Security', 'CASB', 'CSPM', 'Web Application Firewall'] },
+  { id: 'remote', label: 'Remote access', icon: 'globe', items: ['Zero Trust Network Access', 'SSE', 'SASE'] },
+  { id: 'detect', label: 'Detect & recover', icon: 'eye', items: ['SIEM', 'SOAR', 'MDR', 'Backup and Ransomware Recovery'] }
+ ];
+ var weakCards = [
+  ['target', 'Network, Web, Mobile App and Cloud Penetration Testing', '/services/vapt', 'Explore VAPT'],
+  ['file', 'Secure Code Review', '', ''],
+  ['check', 'Security Audit', '/services/security-audits', 'Explore security audits'],
+  ['shield', 'Firewall and Configuration Review', '', ''],
+  ['server', 'Network and Server Hardening', '', '']
+ ];
+ var proveCards = [
+  ['check', 'ISO 27001', '/services/compliance-and-risk', 'Compliance & Risk'],
+  ['lock', 'DPDP readiness', '/services/compliance-and-risk', 'Compliance & Risk'],
+  ['file', 'GRC', '/services/compliance-and-risk', 'Compliance & Risk'],
+  ['users', 'Virtual CISO', '/services/virtual-ciso', 'Virtual CISO'],
+  ['shield', 'Incident Planning', '/services/cyber-crisis-management', 'Cyber Crisis Management'],
+  ['eye', 'Digital Forensics', '/services/digital-forensics', 'Digital Forensics']
+ ];
+ var startCards = [
+  ['check', 'Security assessment', 'Know your biggest risks.', '/services/security-audits', 'Explore security audits'],
+  ['target', 'VAPT', 'Test what an attacker could reach.', '/services/vapt', 'Explore VAPT'],
+  ['shield', 'Firewall health check', 'Review rules, firmware, licences and backup.', '', '']
+ ];
+%>
+
+<section class="pgh bp8 pgh-c"><div class="wrap">
+ <%- include('partials/breadcrumb') %>
+ <span class="tag"><%- icon(item.icon, 16) %><%= meta.label %></span>
+ <h1><%= seo.h1 %></h1>
+ <p class="lead"><%= seo.answer %></p>
+ <div class="ctas"><a class="bp" href="#contact" data-preset="Cybersecurity"><%= seo.cta || 'Book a security consultation' %> <%- icon('arrow', 16) %></a></div>
+ <% if (seo.proof) { %><p style="margin:18px auto 0;max-width:860px;font-size:14px;line-height:1.5;color:var(--mut);font-weight:500"><%= seo.proof %></p><% } %>
+</div></section>
+
+<%- include('partials/section-open') %>
+
+<section class="sec" style="padding-bottom:0"><div class="wrap">
+ <div class="sh"><h2>What are you worried about?</h2></div>
+ <div class="cbw cbw-3">
+  <% worries.forEach(function(w){ %>
+   <div><%- icon(w[0], 22) %><h3 style="<%= hStyle %>"><%= w[1] %></h3><p><%= w[2] %></p></div>
+  <% }) %>
+ </div>
+</div></section>
+
+<section class="sec" style="padding-bottom:0"><div class="wrap">
+ <div class="sh"><h2>Lead services</h2></div>
+ <div class="cbw cbw-fit">
+  <div>
+   <%- icon('spark', 22) %>
+   <h3 style="<%= hStyle %>">AI Security</h3>
+   <p>See which AI tools staff use, protect sensitive prompts and files, and give AI agents limited access.</p>
+   <a class="lnk" href="/ai-solutions/ai-security">Explore AI Security <%- icon('arrow', 16) %></a>
+  </div>
+  <div>
+   <%- icon('shield', 22) %>
+   <h3 style="<%= hStyle %>">Next-Generation Firewall</h3>
+   <p>Check applications, users and content, not only ports. We size, migrate, configure and manage your firewall.</p>
+  </div>
+ </div>
+</div></section>
+
+<section class="sec" style="padding-bottom:0"><div class="wrap">
+ <div class="sh"><h2>Every layer, one accountable team</h2></div>
+ <div class="cys" data-cy-stack>
+  <div class="cys-rail" role="tablist" aria-orientation="vertical" aria-label="Cybersecurity layers">
+   <% layerTabs.forEach(function(t, i){ var on = i === 0; var num = '0' + (i + 1); %>
+    <button type="button" class="cys-step<%= on ? ' on' : '' %>" role="tab" id="cy-<%= t.id %>" aria-controls="cp-<%= t.id %>" aria-selected="<%= on %>" tabindex="<%= on ? 0 : -1 %>" data-cy-btn="<%= i %>">
+     <span class="cys-dot" aria-hidden="true"></span>
+     <span class="cys-num"><%= num %></span>
+     <span class="cys-ic"><%- icon(t.icon, 18) %></span>
+     <span class="cys-name"><%= t.label %></span>
+    </button>
+   <% }) %>
+  </div>
+  <div class="cys-stage">
+   <div class="cys-panels">
+    <% layerTabs.forEach(function(t, i){ var on = i === 0; var num = '0' + (i + 1); %>
+     <div class="cys-panel<%= on ? ' on' : '' %>" role="tabpanel" id="cp-<%= t.id %>" aria-labelledby="cy-<%= t.id %>" tabindex="0" data-cy-panel="<%= i %>"<% if (!on) { %> hidden<% } %>>
+      <span class="cys-wm" aria-hidden="true"><%= num %></span>
+      <div class="cys-head">
+       <span class="cys-badge"><%- icon(t.icon, 24) %></span>
+       <div>
+        <small class="cys-eye">Layer <%= num %> of 0<%= layerTabs.length %></small>
+        <h3><%= t.label %></h3>
+       </div>
+      </div>
+      <div class="cys-grid">
+       <% t.items.forEach(function(x, j){ %>
+        <div class="cys-card">
+         <span class="cys-ck" aria-hidden="true"><%- icon('check', 15) %></span>
+         <b><%= x %></b>
+        </div>
+       <% }) %>
+      </div>
+     </div>
+    <% }) %>
+   </div>
+   <div class="cys-foot">
+    <div class="cys-segs" role="group" aria-label="Jump to layer">
+     <% layerTabs.forEach(function(t, i){ %>
+      <button type="button" class="cys-seg<%= i === 0 ? ' on' : '' %>" data-cy-seg="<%= i %>" aria-label="Show <%= t.label %>"></button>
+     <% }) %>
+    </div>
+    <div class="cys-nav">
+     <button type="button" class="cys-ar" data-cy-prev aria-label="Previous layer"><%- icon('left', 16) %></button>
+     <button type="button" class="cys-ar" data-cy-next aria-label="Next layer"><%- icon('right', 16) %></button>
+    </div>
+   </div>
+  </div>
+ </div>
+</div></section>
+
+<section class="sec" style="padding-bottom:0"><div class="wrap">
+ <div class="sh"><h2>Find the weakness before an attacker does</h2><p>Ranked findings, clear repair steps and a retest of your fixes at no extra charge.</p></div>
+ <div class="cbw cbw-fit">
+  <% weakCards.forEach(function(c){ %>
+   <div>
+    <%- icon(c[0], 22) %>
+    <h3 style="<%= hStyle %>"><%= c[1] %></h3>
+    <% if (c[2]) { %><a class="lnk" href="<%= c[2] %>"><%= c[3] %> <%- icon('arrow', 16) %></a><% } %>
+   </div>
+  <% }) %>
+ </div>
+</div></section>
+
+<section class="sec" style="padding-bottom:0"><div class="wrap">
+ <div class="pt-b"><div class="prose">
+  <h2>Someone is watching, day and night</h2>
+  <p>Analysts review alerts, investigate suspicious activity and support agreed action at any hour.</p>
+  <div class="rel">
+   <div><a class="lnk" href="/services/managed-services">SOC as a Service <%- icon('arrow', 16) %></a></div>
+   <div><a class="lnk" href="/services/managed-services">Managed Detection and Response <%- icon('arrow', 16) %></a></div>
+  </div>
+ </div></div>
+</div></section>
+
+<section class="sec" style="padding-bottom:0"><div class="wrap">
+ <div class="sh"><h2>Security you can prove</h2><p>An independent certification body makes the final certification decision.</p></div>
+ <div class="cbw cbw-3">
+  <% proveCards.forEach(function(c){ %>
+   <div>
+    <%- icon(c[0], 22) %>
+    <h3 style="<%= hStyle %>"><%= c[1] %></h3>
+    <% if (c[2]) { %><a class="lnk" href="<%= c[2] %>"><%= c[3] %> <%- icon('arrow', 16) %></a><% } %>
+   </div>
+  <% }) %>
+ </div>
+</div></section>
+
+<% if (locals.securityPartners && securityPartners.length) { %>
+<section class="sec" style="padding-bottom:0"><div class="wrap">
+ <div class="sh"><h2>Security partners</h2></div>
+ <div class="pgw"><div class="pg">
+  <% securityPartners.forEach(function(p){ %>
+   <a class="pl" href="<%= p.href %>" title="<%= p.name %>"><% if (p.logo) { %><span class="pl-l"><img class="is-wide" src="<%= p.logo %>" alt="<%= p.name %> logo" loading="lazy"></span><% } else { %><span class="pl-n"><%= p.name %></span><% } %></a>
+  <% }) %>
+ </div></div>
+</div></section>
+<% } %>
+
+<section class="sec" style="padding-bottom:0"><div class="wrap">
+ <div class="pt-b"><div class="prose">
+  <h2>How we work</h2>
+  <ol><% seo.process.forEach(function(p){ %><li><b><%= p[0] %>:</b> <%= p[1] %></li><% }) %></ol>
+  <% if (seo.what) { %><p><%= seo.what %></p><% } %>
+ </div></div>
+</div></section>
+
+<% if (locals.proofCase) { %>
+<section class="sec" style="padding-bottom:0"><div class="wrap">
+ <div class="sh"><h2>Proof</h2></div>
+ <article class="tick case">
+  <small style="color:var(--act);font-weight:700"><%= [proofCase.client, proofCase.industry].filter(Boolean).join(' · ') %></small>
+  <h3 style="font-size:22px;margin:0"><%= proofCase.title %></h3>
+  <dl>
+   <dt>Challenge</dt><dd><%= proofCase.challenge %></dd>
+   <dt>Solution</dt><dd><%= proofCase.solution %></dd>
+   <dt>Outcome</dt><dd><%= proofCase.outcome %></dd>
+  </dl>
+  <div><a class="lnk" href="/case-studies?service=cybersecurity">See cybersecurity case studies <%- icon('arrow', 16) %></a></div>
+ </article>
+</div></section>
+<% } %>
+
+<section class="sec"><div class="wrap">
+ <div class="sh"><h2>Where to start</h2></div>
+ <div class="cbw cbw-3">
+  <% startCards.forEach(function(c){ %>
+   <div>
+    <%- icon(c[0], 22) %>
+    <h3 style="<%= hStyle %>"><%= c[1] %></h3>
+    <p><%= c[2] %></p>
+    <% if (c[3]) { %><a class="lnk" href="<%= c[3] %>"><%= c[4] %> <%- icon('arrow', 16) %></a><% } %>
+   </div>
+  <% }) %>
+ </div>
+</div></section>
+
+<%- include('partials/section-close') %>
+<%- include('partials/faq') %>
+<%- include('partials/contact', { preset: preset, serviceOptions: serviceOptions, heading: 'What needs protecting first?', sub: 'Tell us your concern. A security engineer will suggest the right next step.' }) %>
+<%- include('partials/footer') %>

@@ -1,0 +1,13 @@
+<% if (faqs.length) { %>
+<section id="faq" class="sec fq" aria-labelledby="faq-h"><div class="wrap fq-g">
+ <div class="fq-l"><h2 id="faq-h">Frequently Asked Questions</h2><p>Quick answers about our services, process and support.</p><a class="bp" href="/contact">Contact us</a></div>
+ <div class="fq-r" data-faq>
+  <% faqs.forEach(function(f, i){ %>
+  <div class="fq-i">
+   <h3><button type="button" id="faq-q<%= i + 1 %>" aria-expanded="<%= i === 0 %>" aria-controls="faq-a<%= i + 1 %>"><span><%= f.q %></span><i aria-hidden="true"></i></button></h3>
+   <div class="fq-a" id="faq-a<%= i + 1 %>"><div><p><%- f.html %></p></div></div>
+  </div>
+  <% }) %>
+ </div>
+</div></section>
+<% } %>

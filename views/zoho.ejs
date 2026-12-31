@@ -1,0 +1,139 @@
+<%- include('partials/head') %>
+<div class="zp zp-t8">
+
+<section id="zoho" class="zh8 bp8"><div class="wrap">
+ <%- include('partials/breadcrumb') %>
+ <span class="tag"><%- icon('apps', 16) %>Zoho Solutions by <%= s.siteName %></span>
+ <h1><%= s.zohoTitle %></h1>
+ <p class="lead"><%= s.zohoLead %></p>
+ <div class="ctas"><a class="bp" href="#zoho-enquiry">Schedule a Free Consultation <%- icon('calendar', 17) %></a><a class="bs" href="#zoho-apps">Explore Zoho Applications <%- icon('arrow', 16) %></a></div>
+</div></section>
+
+<%- include('partials/departments') %>
+
+<%
+ // Catalogue: structure and logos from views/data/zoho-catalog.json, app texts from Admin > Zoho applications.
+ var Z = JSON.parse(include('data/zoho-catalog.json'));
+ var fs = process.getBuiltinModule ? process.getBuiltinModule('fs') : null;
+ var logoFiles = []; try { logoFiles = fs.readdirSync(settings.views + '/../public/assets/zoho-logos'); } catch (e) { /* no logos yet */ }
+ var catalogApp = function (name) { return Z.apps.find(function (a) { return a.name === name; }) || { name: name, logo: '' }; };
+ var record = function (name) { return apps.find(function (a) { return a.name === name; }); };
+ // Official logo if the file is there, otherwise a neutral tile with the product's first letter.
+ var logo = function (x, cls) {
+  var base = String(x.logo || '').replace(/\.\w+$/, ''), file = base && [x.logo, base + '.png', base + '.webp', base + '.jpg'].find(function (f) { return logoFiles.indexOf(f) >= 0; });
+  return file ? '<img class="zlogo ' + cls + '" src="/static/assets/zoho-logos/' + esc(encodeURIComponent(file)) + '" alt="' + esc(x.name) + ' logo"' + (cls === 'sm' ? ' width="26" height="26"' : ' width="58" height="58"') + ' loading="lazy">'
+   : '<span class="zlogo zlt ' + cls + '" aria-hidden="true">' + esc(x.name.replace(/^Zoho /, '').charAt(0)) + '</span>';
+ };
+ var bundles = Z.bundles.map(function (b) {
+  var r = record(b.name), c = Z.categories.find(function (x) { return x.id === b.category; });
+  return Object.assign({}, b, { rec: r, benefit: r ? r.description : b.benefit, tag: b.tag || (c ? c.name : ''), appList: b.apps.map(catalogApp), modal: 'bundle-' + b.id });
+ });
+ var isBundle = function (n) { return bundles.some(function (b) { return b.name === n; }); };
+ var lastCat = Z.categories[Z.categories.length - 1].id;
+ var cards = apps.filter(function (a) { return !isBundle(a.name); }).map(function (a) {
+  var c = catalogApp(a.name); return Object.assign({}, a, { logo: c.logo || a.name.replace(/^Zoho /, '').toLowerCase().replace(/[^a-z0-9]+/g, '-') + '.svg', cat: c.category || Z.adminCategories[a.category] || lastCat });
+ });
+ var groups = Z.categories.map(function (c) { return { c: c, bundles: bundles.filter(function (b) { return !b.featured && b.category === c.id; }), apps: cards.filter(function (a) { return a.cat === c.id; }) }; }).filter(function (g) { return g.bundles.length || g.apps.length; });
+ var ui = { logo: logo, zsvc: zsvc };
+%>
+<%
+ // One slide per category; Zoho One comes first. At most six app cards show, the rest open with "+N more".
+ var CARDS = 6;
+ var ziaApp = {
+  id: 'zoho-zia',
+  name: 'Zoho Zia',
+  logo: 'zia.svg',
+  keywords: 'zia ai',
+  description: 'AI assistance for predictions, summaries and suggested replies across Zoho apps.',
+  modalTitle: 'Zoho Zia and AI Automation',
+  modalIntro: "Zia is Zoho's AI assistant across suitable Zoho applications. We help you find tasks where it saves effort, test it with your own examples and keep people in control of important decisions.",
+  featuresLabel: 'What it can support',
+  features: [
+   'Predictions based on your business data',
+   'Summaries of useful information',
+   'Suggested replies for your team',
+   'Questions about your data in plain language'
+  ],
+  stepsLabel: 'How we introduce it',
+  steps: [
+   'Choose one useful task and its owner.',
+   'Check data quality, access and your Zoho edition.',
+   'Test with known examples.',
+   'Train users and expand in stages.'
+  ],
+  note: 'Zia features depend on the Zoho product and edition.',
+  benefits: []
+ };
+ var slides = bundles.filter(function (b) { return b.featured; }).map(function (b) { return { id: 'zoho-' + b.id, name: b.name, color: 'var(--acc)', bundles: [b], apps: b.id === 'one' ? [ziaApp] : [], featured: true }; })
+  .concat(groups.map(function (g) { return { id: 'zoho-' + g.c.id, name: g.c.name, color: g.c.color, text: g.c.description, bundles: g.bundles, apps: g.apps }; }));
+%>
+<div id="zoho-apps" class="zcata">
+<section class="sec zsec zbg-apps" aria-label="Zoho bundles and apps" data-zslider><div class="wrap">
+ <div class="zsl">
+  <div class="zsl-top">
+   <label class="zsearch"><span class="sr-only">Search bundles and apps</span><%- icon('search', 17) %><input type="search" placeholder="Search bundle or app" autocomplete="off"></label>
+   <div class="dots"><button type="button" class="ar" aria-label="Previous category" data-prev><%- icon('left', 16) %></button><button type="button" class="ar" aria-label="Pause automatic sliding" data-pause><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path class="p1" d="M7 5h3v14H7zM14 5h3v14h-3z"/><path class="p2" d="M8 5l11 7-11 7z"/></svg></button><button type="button" class="ar" aria-label="Next category" data-next><%- icon('right', 16) %></button></div>
+  </div>
+  <p class="zsl-none" data-zempty hidden>No bundle or app matches your search. <a class="lnk" href="#zoho-enquiry" data-preset="">Ask our team</a></p>
+  <p class="sr-only" role="status" data-zstatus></p>
+  <div class="dpt-tabs"><div class="dpt-row" role="tablist" aria-label="Zoho categories"><span class="dpt-hl" aria-hidden="true"></span><% slides.forEach(function(x, i){ %><button type="button" role="tab" id="zt-<%= x.id %>" aria-controls="<%= x.id %>" aria-selected="<%= i === 0 %>" tabindex="<%= i ? -1 : 0 %>"><i style="background:<%= x.color %>"></i><%= x.name %></button><% }) %></div></div>
+  <div class="zsl-v" data-ztrack tabindex="0" role="group" aria-label="Zoho categories, use the left and right arrow keys">
+  <% slides.forEach(function(x){ %>
+   <div class="zsl-s" id="<%= x.id %>" role="tabpanel" aria-labelledby="zt-<%= x.id %>">
+    <% if (!x.featured) { %><div class="zcs-h"><h2><%= x.name %></h2><p><%= x.text %></p></div><% } %>
+    <div class="zsl-b<%= x.bundles.length ? '' : ' no-bun' %><%= x.apps.length ? '' : ' no-app' %>" data-n="<%= Math.min(x.apps.length, CARDS) %>">
+     <% x.bundles.forEach(function(b){ %><%- include('partials/zoho-bundle', Object.assign({ b: b, featured: !!x.featured }, ui)) %><% }) %>
+     <% if (x.apps.length) { %><div class="zsl-a"><div class="zag" id="za-<%= x.id %>">
+      <% x.apps.forEach(function(a, j){ %>
+       <article class="zac zapp" <% if (j >= CARDS) { %>data-extra hidden<% } %><% if (a.keywords) { %> data-keywords="<%= a.keywords %>"<% } %>><%- logo(a, 'lg') %><h3><button type="button" data-modal="app-<%= a.id %>"><%= a.name %></button></h3><p><%= a.description %></p></article>
+      <% }) %>
+     </div><% if (x.apps.length > CARDS) { %><div class="zmore"><button type="button" aria-expanded="false" aria-controls="za-<%= x.id %>" data-zmore>+<%= x.apps.length - CARDS %> more</button></div><% } %></div><% } %>
+    </div>
+    <% x.apps.forEach(function(a){ %><%- include('partials/zoho-modal', Object.assign({ id: 'app-' + a.id, item: a, small: x.name, rec: a, included: [], bestFor: '' }, ui)) %><% }) %>
+   </div>
+  <% }) %>
+  </div>
+ </div>
+</div></section>
+</div>
+
+<section id="zoho-compare" class="sec zsec bp8"><div class="wrap">
+ <div class="sh"><span class="tag">Bundle comparison</span><h2>Compare Zoho bundles.</h2><p>See who each bundle suits and the main apps it brings together.</p></div>
+ <table class="zct">
+  <thead><tr><th scope="col">Bundle</th><th scope="col">Best for</th><th scope="col">Key apps</th><th scope="col"><span class="sr-only">Enquire</span></th></tr></thead>
+  <tbody><% bundles.forEach(function(b){ %>
+   <tr><th scope="row"><span class="zct-n"><%- logo(b, 'sm') %><%= b.name %></span></th><td data-l="Best for"><%= b.bestFor %></td><td data-l="Key apps"><%= b.apps.slice(0, 4).map(function(n){ return n.replace(/^Zoho /, ''); }).join(', ') %></td><td><a class="bs sm" href="#zoho-enquiry" data-preset="" data-app="<%= b.name %>" aria-label="Enquire about <%= b.name %>">Enquire</a></td></tr>
+  <% }) %></tbody>
+ </table>
+</div></section>
+
+<% if (zsvc.length) { %>
+<section id="zoho-services" class="sec zsec" style="background:#fff"><div class="wrap">
+ <div class="sh"><h2><%= s.zohoServicesHeading %></h2><p><%= s.zohoServicesSub %></p></div>
+ <div class="zag"><% zsvc.forEach(function(x){ %><article class="zac"><span class="zi"><%- icon(x.icon, 22) %></span><h3><%= x.name %></h3><p><%= x.description %></p></article><% }) %></div>
+</div></section>
+<% } %>
+
+<% if (steps.length) { %>
+<section id="zoho-process" class="sec zsec zbg-proc" data-zproc><div class="wrap">
+ <div class="sh"><span class="tag">Implementation process</span><h2><%= s.zohoProcessHeading %></h2><p><%= s.zohoProcessSub %></p></div>
+ <div class="zpt" role="tablist" aria-label="Implementation stages" style="--n:<%= steps.length %>"><span class="fill"></span><% steps.forEach(function(x, i){ %><button type="button" role="tab" aria-selected="<%= i === 0 %>"><span class="nd"><%- icon(x.icon, 22) %></span><span><%= x.name %></span><small>Stage <%= i + 1 %></small></button><% }) %></div>
+ <% steps.forEach(function(x, i){ %><div class="zpd" role="tabpanel" <%= i ? 'hidden' : '' %>><span class="big"><%= i + 1 %></span><div><h3><%= x.name %></h3><p><%= x.description %></p></div><% if (x.output) { %><span class="dl">Output: <%= x.output %></span><% } %></div><% }) %>
+</div></section>
+<% } %>
+
+<section id="zoho-enquiry" class="sec zsec" style="background:#fff"><div class="wrap ctg">
+ <div class="ct-i"><span class="tag">Zoho consultation</span><h2 style="margin-top:10px"><%= s.zohoFormHeading %></h2><p><%= s.zohoFormSub %></p>
+  <ul class="ctl">
+   <li><span class="ci"><%- icon('mail') %></span><div><small>Email</small><a href="mailto:<%= s.email %>"><%= s.email %></a></div></li>
+   <li><span class="ci"><%- icon('phone') %></span><div><small>Phone</small><a href="<%= telHref(s.phone) %>"><%= s.phone %></a></div></li>
+   <li><span class="ci"><%- icon('pin') %></span><div><small>Head office</small><address><%= s.address %></address></div></li>
+  </ul></div>
+ <%- include('partials/form', { kind: 'zoho', appNames: apps.map(function(a){ return a.name; }).concat(bundles.map(function(b){ return b.name; }).filter(function(n){ return !apps.some(function(a){ return a.name === n; }); })).concat(['Zoho Zia']), zsvcNames: zsvc.map(function(z){ return z.name; }) }) %>
+</div></section>
+</div>
+<script src="/static/js/zoho.js" defer></script>
+<script src="/static/js/page-nav.js" defer></script>
+<script src="/static/js/departments.js" defer></script>
+<%- include('partials/faq') %>
+<%- include('partials/footer') %>

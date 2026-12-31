@@ -1,0 +1,133 @@
+{
+  "_note": "Departments section on the Zoho page. Edit everything here: headings, tabs, texts, links, logos and the sample dashboard numbers. LOGOS go in public/assets/logos/ using the file names below (.svg, or the same name as .png, .webp or .jpg); a missing file shows the product's first letter. ICONS use names from src/icons.js. CARDS are always 5 per tab, in display order (3 on top, 2 below, the last one wide). Card types: bars {rows:[label,value]}, columns {rows:[label,value]}, pair {series:[a,b], rows:[label,a,b]}, donut {rows:[label,share %]}, ring {value %}, stat {value, trend:[numbers]}, meter {value, percent}, heat {cols, rows:[label,[values]]}. Optional: unit, prefix, max, note.",
+  "heading": ["All your teams across departments.", "Better together as one."],
+  "sampleNote": "Sample data for illustration",
+  "departments": [
+    {
+      "id": "sales", "label": "Sales", "icon": "trend",
+      "title": "Define and automate your sales process",
+      "description": "Capture every lead and automate the follow-ups, so your team can focus on closing.",
+      "link": "#zoho-sales",
+      "products": [
+        { "name": "CRM", "logo": "crm.svg", "url": "https://www.zoho.com/en-in/crm/" },
+        { "name": "Bigin", "logo": "bigin.svg", "url": "https://www.bigin.com/en-in/" },
+        { "name": "Bookings", "logo": "bookings.svg", "url": "https://www.zoho.com/bookings/" }
+      ],
+      "cards": [
+        { "type": "bars", "title": "Individual target tracker", "unit": "%", "max": 100, "rows": [["Asha", 92], ["Rahul", 78], ["Meera", 64], ["Vikram", 51]] },
+        { "type": "donut", "title": "Leads by region", "rows": [["South", 38], ["West", 27], ["North", 21], ["East", 14]] },
+        { "type": "columns", "title": "Team performance", "note": "Deals closed", "rows": [["Team A", 42], ["Team B", 36], ["Team C", 29], ["Team D", 21]] },
+        { "type": "pair", "title": "Sales target vs achieved", "note": "₹ lakh", "series": ["Target", "Achieved"], "rows": [["Q1", 40, 36], ["Q2", 45, 47], ["Q3", 50, 44], ["Q4", 55, 58]] },
+        { "type": "heat", "title": "Leads by source", "cols": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat"], "rows": [["Website", [18, 24, 31, 27, 22, 9]], ["Referral", [8, 12, 10, 15, 11, 4]], ["Events", [3, 6, 14, 20, 17, 12]], ["Calls", [12, 16, 13, 9, 14, 5]]] }
+      ]
+    },
+    {
+      "id": "marketing", "label": "Marketing", "icon": "send",
+      "title": "Reach the right audience and grow demand",
+      "description": "Run email, social and automated journeys together, and see what brings in leads.",
+      "link": "#zoho-marketing",
+      "products": [
+        { "name": "Campaigns", "logo": "campaigns.svg", "url": "https://www.zoho.com/campaigns/" },
+        { "name": "Social", "logo": "social.svg", "url": "https://www.zoho.com/social/" },
+        { "name": "Marketing Automation", "logo": "marketing-automation.svg", "url": "https://www.zoho.com/marketingautomation/" }
+      ],
+      "cards": [
+        { "type": "bars", "title": "Campaign results", "note": "Leads won", "rows": [["Launch", 320], ["Festive", 275], ["Webinar", 210], ["News", 140]] },
+        { "type": "donut", "title": "Leads by channel", "rows": [["Email", 36], ["Search", 29], ["Social", 22], ["Events", 13]] },
+        { "type": "ring", "title": "Email open rate", "value": 38, "note": "Up 4 points on last month" },
+        { "type": "meter", "title": "Budget used", "value": "₹7.2 L", "percent": 72, "note": "of ₹10 L this quarter" },
+        { "type": "heat", "title": "Social engagement by day", "cols": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"], "rows": [["LinkedIn", [42, 58, 64, 61, 47, 12, 9]], ["Instagram", [28, 31, 35, 40, 52, 66, 59]], ["Facebook", [19, 22, 20, 26, 33, 41, 38]], ["X", [15, 24, 27, 21, 18, 8, 7]]] }
+      ]
+    },
+    {
+      "id": "service", "label": "Service", "icon": "chat",
+      "title": "Deliver faster, better customer support",
+      "description": "Bring email, chat and remote support into one queue for quicker, clearer answers.",
+      "link": "#zoho-service",
+      "products": [
+        { "name": "Desk", "logo": "desk.svg", "url": "https://www.zoho.com/en-in/desk/" },
+        { "name": "SalesIQ", "logo": "salesiq.svg", "url": "https://www.zoho.com/salesiq/" },
+        { "name": "Assist", "logo": "assist.svg", "url": "https://www.zoho.com/assist/" }
+      ],
+      "cards": [
+        { "type": "bars", "title": "Tickets by agent", "note": "Resolved this week", "rows": [["Priya", 64], ["Arjun", 57], ["Neha", 49], ["Karan", 38]] },
+        { "type": "donut", "title": "Tickets by channel", "rows": [["Email", 41], ["Chat", 28], ["Phone", 20], ["Web form", 11]] },
+        { "type": "ring", "title": "Satisfaction score", "value": 94, "note": "From 312 ratings" },
+        { "type": "stat", "title": "Average response time", "value": "18 min", "note": "4 min faster than last week", "trendUnit": " min", "trend": [34, 31, 32, 28, 26, 27, 22, 18] },
+        { "type": "heat", "title": "Ticket volume by day", "cols": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat"], "rows": [["9–12", [34, 28, 26, 24, 29, 11]], ["12–3", [27, 22, 25, 21, 23, 8]], ["3–6", [31, 26, 19, 23, 33, 6]], ["6–9", [12, 9, 11, 8, 10, 3]]] }
+      ]
+    },
+    {
+      "id": "finance", "label": "Finance", "icon": "bank",
+      "title": "Stay in control of your money",
+      "description": "Send invoices, track spending and always know what is coming in and going out.",
+      "link": "#zoho-finance",
+      "products": [
+        { "name": "Books", "logo": "books.svg", "url": "https://www.zoho.com/in/books/" },
+        { "name": "Invoice", "logo": "invoice.svg", "url": "https://www.zoho.com/in/invoice/" },
+        { "name": "Expense", "logo": "expense.svg", "url": "https://www.zoho.com/in/expense/" }
+      ],
+      "cards": [
+        { "type": "pair", "title": "Revenue vs expenses", "note": "₹ lakh", "series": ["Revenue", "Expenses"], "rows": [["Jul", 32, 21], ["Aug", 35, 24], ["Sep", 31, 22], ["Oct", 39, 25]] },
+        { "type": "donut", "title": "Expenses by category", "rows": [["Salaries", 48], ["Software", 21], ["Rent", 18], ["Travel", 13]] },
+        { "type": "stat", "title": "Unpaid invoices", "value": "₹4.8 L", "note": "12 invoices, 3 overdue", "prefix": "₹", "trendUnit": " L", "trend": [7.1, 6.8, 7.4, 6.2, 5.9, 5.5, 5.1, 4.8] },
+        { "type": "meter", "title": "Budget used", "value": "₹18.6 L", "percent": 62, "note": "of ₹30 L this year" },
+        { "type": "columns", "title": "Monthly cash flow", "note": "Net, ₹ lakh", "rows": [["Jan", 6], ["Feb", 8], ["Mar", 11], ["Apr", 7], ["May", 9], ["Jun", 12], ["Jul", 11], ["Aug", 11], ["Sep", 9], ["Oct", 14]] }
+      ]
+    },
+    {
+      "id": "hr", "label": "HR", "icon": "users",
+      "title": "Hire, manage and support your people",
+      "description": "Go from job post to payslip in one place, with leave and attendance up to date.",
+      "link": "#zoho-human-resources",
+      "products": [
+        { "name": "People", "logo": "people.svg", "url": "https://www.zoho.com/people/" },
+        { "name": "Recruit", "logo": "recruit.svg", "url": "https://www.zoho.com/recruit/" },
+        { "name": "Payroll", "logo": "payroll.svg", "url": "https://www.zoho.com/in/payroll/" }
+      ],
+      "cards": [
+        { "type": "bars", "title": "Hiring pipeline", "note": "Candidates", "rows": [["Applied", 180], ["Screened", 72], ["Interview", 28], ["Offered", 9]] },
+        { "type": "columns", "title": "Headcount by department", "rows": [["Sales", 34], ["Tech", 52], ["Service", 27], ["Admin", 12]] },
+        { "type": "ring", "title": "Attendance rate", "value": 96, "note": "Average this month" },
+        { "type": "meter", "title": "Open positions filled", "value": "14 of 20", "percent": 70, "note": "6 roles still open" },
+        { "type": "heat", "title": "Leave by month", "note": "Days", "cols": ["Jan", "Feb", "Mar", "Apr", "May", "Jun"], "rows": [["Casual", [14, 11, 16, 19, 27, 18]], ["Sick", [12, 9, 8, 6, 7, 13]], ["Earned", [8, 6, 10, 22, 34, 25]], ["Remote", [20, 18, 21, 17, 15, 23]]] }
+      ]
+    },
+    {
+      "id": "operations", "label": "Operations", "icon": "gear",
+      "title": "Run daily work smoothly",
+      "description": "Plan projects, track stock and turn paper processes into simple, shared apps.",
+      "link": "#zoho-projects",
+      "products": [
+        { "name": "Creator", "logo": "creator.svg", "url": "https://www.zoho.com/en-in/creator/" },
+        { "name": "Projects", "logo": "projects.svg", "url": "https://www.zoho.com/projects/" },
+        { "name": "Inventory", "logo": "inventory.svg", "url": "https://www.zoho.com/in/inventory/" }
+      ],
+      "cards": [
+        { "type": "bars", "title": "Project progress", "unit": "%", "max": 100, "rows": [["New site", 88], ["ERP setup", 67], ["Audit", 45], ["Training", 30]] },
+        { "type": "columns", "title": "Stock levels", "note": "Units in stock", "rows": [["Laptop", 48], ["Phones", 65], ["Cables", 90], ["Racks", 17]] },
+        { "type": "donut", "title": "Task status", "rows": [["Done", 54], ["In progress", 27], ["In review", 12], ["Blocked", 7]] },
+        { "type": "ring", "title": "On-time delivery", "value": 91, "note": "Up 3 points on last month" },
+        { "type": "heat", "title": "Team workload by day", "note": "Hours", "cols": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat"], "rows": [["Field", [36, 40, 38, 42, 35, 16]], ["Stores", [24, 22, 28, 26, 30, 12]], ["Support", [32, 30, 27, 29, 34, 10]], ["Admin", [18, 16, 20, 17, 15, 4]]] }
+      ]
+    },
+    {
+      "id": "ecommerce", "label": "eCommerce", "icon": "cart",
+      "title": "Sell online and manage every order",
+      "description": "Launch your store, take payments and keep stock in step with every sale.",
+      "link": "#zoho-enquiry",
+      "products": [
+        { "name": "Commerce", "logo": "commerce.svg", "url": "https://www.zoho.com/commerce/" },
+        { "name": "Inventory", "logo": "inventory.svg", "url": "https://www.zoho.com/in/inventory/" },
+        { "name": "Checkout", "logo": "checkout.svg", "url": "https://www.zoho.com/in/checkout/" }
+      ],
+      "cards": [
+        { "type": "bars", "title": "Top products", "note": "Units sold", "rows": [["Headset", 240], ["Keyboard", 195], ["Webcam", 160], ["Dock", 85]] },
+        { "type": "donut", "title": "Orders by status", "rows": [["Delivered", 62], ["Shipped", 21], ["Packing", 12], ["Returned", 5]] },
+        { "type": "stat", "title": "Conversion rate", "value": "3.4%", "note": "Up 0.6 points on last month", "trendUnit": "%", "trend": [2.4, 2.5, 2.3, 2.7, 2.8, 2.8, 3.1, 3.4] },
+        { "type": "meter", "title": "Monthly sales target", "value": "₹8.2 L", "percent": 82, "note": "of ₹10 L this month" },
+        { "type": "heat", "title": "Daily sales by category", "note": "Orders", "cols": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"], "rows": [["Audio", [21, 18, 24, 26, 33, 45, 41]], ["Office", [32, 35, 30, 28, 26, 12, 10]], ["Mobile", [16, 19, 17, 22, 29, 38, 34]], ["Home", [9, 11, 10, 14, 18, 27, 30]]] }
+      ]
+    }
+  ]
+}

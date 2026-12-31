@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Sign in · Admin</title>
+<link rel="icon" href="/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/admin/assets/admin.css">
+</head>
+<body class="login-body">
+<main class="login">
+ <div class="login-art" aria-hidden="true">
+  <div class="login-copy">
+   <span class="kicker">Website admin</span>
+   <h1>Manage every page of your website from one place.</h1>
+   <p>Edit solutions, services, events, partners and training, review enquiries and update company details. Changes go live instantly.</p>
+  </div>
+ </div>
+ <div class="login-panel">
+  <form id="login" class="login-card" novalidate>
+   <img src="/static/img/Trace%20logo.png" alt="" class="login-logo" id="logo">
+   <h2>Sign in</h2>
+   <p class="muted">Use your admin email and password.</p>
+   <label class="f"><span>Email</span><input name="email" type="email" autocomplete="username" required autofocus></label>
+   <label class="f"><span>Password</span>
+    <span class="pw"><input name="password" type="password" autocomplete="current-password" required><button type="button" class="pw-t" aria-label="Show password">Show</button></span>
+   </label>
+   <p class="form-err" id="err" role="alert" hidden></p>
+   <button class="btn pri block" type="submit" id="go">Sign in</button>
+   <a class="muted small back" href="/">← Back to website</a>
+  </form>
+ </div>
+</main>
+<script src="/admin/assets/login.js"></script>
+</body>
+</html>

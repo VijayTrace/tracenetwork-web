@@ -1,0 +1,50 @@
+<%- include('partials/head') %>
+<section class="pgh bp8"><div class="wrap">
+ <nav class="crumb" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><span aria-current="page">Events &amp; Blogs</span></nav>
+ <h1><%= s.insightsHeading %></h1>
+ <p class="lead"><%= s.insightsSub %></p>
+</div></section>
+<section class="sec" data-tabs data-tabs-url><div class="wrap">
+ <div class="tabs" role="tablist" style="display:inline-flex;margin-bottom:28px"><% ['events','blogs','news'].forEach(function(k){ %><a href="?tab=<%= k %>" role="tab" data-tab="<%= k %>" aria-selected="<%= k === tab %>"><%= k[0].toUpperCase() + k.slice(1) %> (<%= groups[k].length %>)</a><% }) %></div>
+ <% ['events','blogs','news'].forEach(function(k){ %>
+  <div data-panel="<%= k %>" <%= k === tab ? '' : 'hidden' %>>
+   <% if (k === 'blogs' && locals.blogFilters && blogFilters.length > 1) { %>
+    <div class="csf" data-bf>
+     <span class="csf-lbl" id="bf-label">Filter by service</span>
+     <div class="csf-row" role="group" aria-labelledby="bf-label">
+      <% blogFilters.forEach(function(f){ var on = activeBlogFilter === f[0]; %>
+       <button type="button" class="csf-btn" data-bf-btn="<%= f[0] %>" aria-pressed="<%= on %>"><%= f[1] %></button>
+      <% }) %>
+     </div>
+     <p class="csf-res" role="status" aria-live="polite" data-bf-res>
+      <% if (activeBlogFilter === 'all') { %>Showing all <%= groups.blogs.length %> blog posts<% } else { var bcur = blogFilters.find(function(f){ return f[0] === activeBlogFilter; }); %>Showing <%= bcur ? bcur[1] : '' %> blog posts<% } %>
+     </p>
+    </div>
+   <% } %>
+   <div class="insg"<% if (k === 'blogs') { %> data-bf-grid<% } %>>
+    <% if (!groups[k].length) { %><p class="empty" style="grid-column:1/-1">Nothing here yet — check back soon.</p><% } %>
+    <% groups[k].forEach(function(x){
+         var svcs = k === 'blogs' && Array.isArray(x.services) ? x.services : [];
+         var slugs = svcs.map(caseFilterSlug).filter(Boolean);
+         var show = k !== 'blogs' || activeBlogFilter === 'all' || slugs.indexOf(activeBlogFilter) >= 0;
+    %>
+     <% if (k === 'blogs') { %>
+      <article class="inc bf-card" data-services="<%= slugs.join(' ') %>"<% if (!show) { %> hidden<% } %>>
+       <a class="th" href="/insights/<%= x.slug %>" tabindex="-1" aria-hidden="true"><% if (x.image) { %><img src="<%= x.image %>" alt="<%= x.title %>" loading="lazy"><% } else { %><%- art(x.art || 'topo', { dark: true }) %><% } %></a>
+       <div class="bd">
+        <small><%= x.meta || fmtDate(x.date) %></small>
+        <h3><a href="/insights/<%= x.slug %>" style="color:inherit;text-decoration:none"><%= x.title %></a></h3>
+        <% if (svcs.length) { %><div class="cs-tags"><% svcs.forEach(function(sv){ var sl = caseFilterSlug(sv); if (sl) { %><button type="button" class="cs-tag" data-bf-tag="<%= sl %>"><%= sv %></button><% } }) %></div><% } %>
+        <p><%= x.excerpt %></p>
+        <a class="lnk" href="/insights/<%= x.slug %>">Read more <%- icon('arrow', 16) %></a>
+       </div>
+      </article>
+     <% } else { %>
+      <a class="inc" href="/insights/<%= x.slug %>"><div class="th"><% if (x.image) { %><img src="<%= x.image %>" alt="<%= x.title %>" loading="lazy"><% } else { %><%- art(x.art || 'topo', { dark: true }) %><% } %></div><div class="bd"><small><%= x.meta || fmtDate(x.date) %></small><h3><%= x.title %></h3><p><%= x.excerpt %></p><span class="lnk">Read more <%- icon('arrow', 16) %></span></div></a>
+     <% } %>
+    <% }) %>
+   </div>
+  </div>
+ <% }) %>
+</div></section>
+<%- include('partials/footer') %>

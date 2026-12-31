@@ -1,0 +1,25 @@
+<%- include('partials/head') %>
+<section class="pgh bp8 pgh-c"><div class="wrap">
+ <%- include('partials/breadcrumb') %>
+ <span class="tag"><%= meta.label %></span>
+ <h1><%= seo.h1 || s[meta.heading] || meta.label %></h1>
+ <p class="lead"><%= seo.answer || meta.blurb %></p>
+ <div class="ctas"><a class="bp" href="<%= seo.cta ? '/contact' : '#contact' %>"><%= seo.cta || 'Talk to an expert' %> <%- icon('arrow', 16) %></a></div>
+</div></section>
+
+<% if (sideMenu) { %><%- include('partials/section-open') %><% } %>
+<section class="sec"><div class="wrap"><div class="ovg">
+ <% list.forEach(function(x){ %>
+  <article class="tick ovc">
+   <a class="vis" href="<%= href(kind, x) %>" tabindex="-1" aria-hidden="true"><%- art(x.art, { dark: false }) %></a>
+   <h2><%- icon(x.icon, 22) %><a href="<%= href(kind, x) %>"><%= x.longName || x.name %></a></h2>
+   <p><%= x.description %></p>
+   <ul class="chk"><% (x.points || []).slice(0, 4).forEach(function(p){ %><li><%- icon('check', 16) %><%= p %></li><% }) %></ul>
+   <a class="lnk" href="<%= href(kind, x) %>" aria-label="View <%= x.name %>">View details <%- icon('arrow', 16) %></a>
+  </article>
+ <% }) %>
+</div></div></section>
+<% if (sideMenu) { %><%- include('partials/section-close') %><% } %>
+
+<%- include('partials/contact', { preset: preset, serviceOptions: serviceOptions }) %>
+<%- include('partials/footer') %>

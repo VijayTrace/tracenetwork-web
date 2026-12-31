@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Admin</title>
+<link rel="icon" href="/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/admin/assets/admin.css">
+</head>
+<body>
+<div class="app">
+ <aside class="side" id="side">
+  <div class="brand"><img src="/static/img/Trace%20logo.png" alt="" id="brandlogo"><span>Admin</span></div>
+  <nav id="menu" aria-label="Admin sections"></nav>
+ </aside>
+ <div class="main">
+  <header class="top">
+   <button class="icon-btn menu-t" id="menuT" aria-label="Toggle menu">☰</button>
+   <div class="crumbs" id="crumbs"></div>
+   <div class="top-r">
+    <a class="btn ghost sm" href="/" target="_blank" rel="noopener">View website ↗</a>
+    <div class="who" id="who"></div>
+    <button class="btn ghost sm" id="logout">Sign out</button>
+   </div>
+  </header>
+  <main id="view" class="view" tabindex="-1"><div class="loading">Loading…</div></main>
+ </div>
+</div>
+<div id="toast" class="toast" role="status" hidden></div>
+<script src="/admin/assets/admin.js"></script>
+</body>
+</html>

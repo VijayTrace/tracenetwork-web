@@ -1,0 +1,28 @@
+<%- include('partials/head') %>
+<section class="pgh bp8"><div class="wrap">
+ <nav class="crumb" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><span aria-current="page">Contact</span></nav>
+ <h1><%= seo.h1 || 'Contact us' %></h1>
+ <p class="lead"><%= s.contactSub %></p>
+ <% if (sent) { %><div class="done" role="status" style="margin-top:20px;max-width:640px"><b><%- icon('check') %>Thank you — we have received your enquiry.</b><p>A <%= s.siteName %> specialist will contact you shortly.</p></div><% } %>
+</div></section>
+<%- include('partials/contact', { preset: preset, serviceOptions: serviceOptions }) %>
+<% var regional = (locals.offices || []).filter(function(o){ return !o.isHeadOffice; }); if (regional.length) { %>
+<section class="sec" style="padding-top:0"><div class="wrap">
+ <div class="sh"><h2>Other offices in India</h2><p>Our head office in Madhapur, Hyderabad is shown above. Teams also support clients from these four regional offices.</p></div>
+ <div class="cbw ct-ofc-g">
+  <% regional.forEach(function(o){ var mUrl = o.mapUrl || ('https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(o.address)); %>
+   <div id="office-<%= o.city.toLowerCase().replace(/[^a-z0-9]+/g, '-') %>" class="ct-ofc">
+    <%- icon('pin', 24) %>
+    <b><%= o.city %></b>
+    <p><%= o.address %></p>
+    <% if (o.supports) { %><p><%= o.supports %></p><% } %>
+    <div class="ct-ofc-foot">
+     <% if (o.phone) { %><a class="ct-ofc-tel" href="<%= telHref(o.phone) %>"><%- icon('phone', 15) %><%= o.phone %></a><% } %>
+     <a class="lnk" href="<%= mUrl %>" target="_blank" rel="noopener" aria-label="Get directions to the <%= o.city %> office">Get directions <%- icon('arrow', 16) %></a>
+    </div>
+   </div>
+  <% }) %>
+ </div>
+</div></section>
+<% } %>
+<%- include('partials/footer') %>

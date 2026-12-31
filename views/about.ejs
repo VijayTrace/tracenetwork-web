@@ -1,0 +1,333 @@
+<%- include('partials/head') %>
+  <% var heroH1=s.aboutHeroH1 || 'Enterprise IT, built and supported by one accountable team.' ; var
+    heroText=s.aboutHeroText
+    || 'Trace Network & Engineering Pvt. Ltd. is a Hyderabad-headquartered technology company, in business since 2005. We design, implement and support networks, cybersecurity, cloud, AI and business software.'
+    ; var stmt=s.aboutStatement || 'One team, from first design to daily support.' ; var storyParas=paras(s.aboutStory
+    || "Large organisations need networks, security and cloud that work together and stay available. Since 2005, our certified engineers have designed, implemented and supported these systems for education, finance, healthcare, government, technology and pharmaceutical organisations.\n\nWe start with the problem: a system that fails, an audit that raises difficult questions or growth that has outrun the network. We assess what exists, keep sound equipment where possible and take responsibility from design to daily support."
+    ); var pillars=[ { title: s.aboutPillar1Title || 'End to end' , text: s.aboutPillar1Text
+    || 'Design, implementation and support from one team' , href: s.aboutPillar1Href || '#how-we-work' }, { title:
+    s.aboutPillar2Title || 'Always on' , text: s.aboutPillar2Text || '24x7 network and security monitoring' , href:
+    s.aboutPillar2Href || '/services/managed-services' }, { title: s.aboutPillar3Title || 'Certified' , text:
+    s.aboutPillar3Text || 'ISO 27001-certified security processes' , href: s.aboutPillar3Href || '#certifications' }, {
+    title: s.aboutPillar4Title || 'Award-winning' , text: s.aboutPillar4Text
+    || 'Sophos Partner of the Year 2025, India & SAARC' , href: s.aboutPillar4Href || '#awards' } ]; var
+    founderMsg=s.aboutFounderMessage
+    || "Technology earns trust when it works on an ordinary day and when someone answers on a difficult one. That is why we start with your problem, not a product. We design with care, explain our choices clearly and stay after the installation is finished. Your licences, data and administrator access remain yours. That is the standard I ask our team to meet on every project."
+    ; var founderName=s.aboutFounderName || 'Suresh Babu Nissankara' ; var founderRole=s.aboutFounderRole
+    || 'Founder and Managing Director' ; var founderInit=founderName.split(/\s+/).filter(Boolean).slice(0,
+    2).map(function(w){ return w[0].toUpperCase(); }).join(''); var promises=[ s.aboutPromise1
+    || 'Clear advice: recommendations based on your risk, users and budget.' , s.aboutPromise2
+    || 'Dependable delivery: agreed stages, tested changes and proper handover.' , s.aboutPromise3
+    || 'Support people can reach: monitoring, maintenance and improvement after launch.' ].map(function(line){ var
+    idx=line.indexOf(':'); return idx> 0 ? { head: line.slice(0, idx).trim(), body: line.slice(idx + 1).trim() } : {
+    head: line, body: '' };
+    });
+    var steps = [
+    ['Assess', 'find what works, what creates risk and what is needed next.'],
+    ['Design', 'prepare a right-sized plan.'],
+    ['Deploy', 'install, migrate, test and prepare users.'],
+    ['Optimise', 'improve settings using real performance and feedback.'],
+    ['Support', 'handle faults, maintenance, renewals and changes.']
+    ];
+    var cityList = [
+    { label: 'Hyderabad (head office)', href: '/contact#office-hyderabad' },
+    { label: 'Bengaluru', href: '/contact#office-bengaluru' },
+    { label: 'Chennai', href: '/contact#office-chennai' },
+    { label: 'Vijayawada', href: '/contact#office-vijayawada' },
+    { label: 'Visakhapatnam', href: '/contact#office-visakhapatnam' }
+    ];
+    %>
+    <div class="ab-page">
+
+      <!-- 1. OPENING -->
+      <section class="ab-open bp8">
+        <div class="wrap">
+          <%- include('partials/breadcrumb') %>
+            <h1>
+              <%= heroH1 %>
+            </h1>
+            <p class="ab-lead">
+              <%= heroText %>
+            </p>
+            <div class="ab-actions">
+              <a class="bp" href="/contact?service=Free%20Consultation">Book a free consultation <%- icon('arrow', 16)
+                  %></a>
+              <a class="lnk" href="/case-studies">See our projects <%- icon('arrow', 16) %></a>
+            </div>
+        </div>
+      </section>
+
+      <!-- 2. ABOUT THE COMPANY -->
+      <section id="company" class="ab-sec ab-rv">
+        <div class="wrap ab-split">
+          <h2 class="ab-stmt">
+            <%= stmt %>
+          </h2>
+          <div class="ab-prose">
+            <% storyParas.forEach(function(p){ %>
+              <p>
+                <%= p %>
+              </p>
+              <% }) %>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. KEY FACTS -->
+      <section class="ab-sec ab-facts-sec ab-rv" aria-label="Key strengths">
+        <div class="wrap">
+          <div class="ab-facts">
+            <% pillars.forEach(function(pl, i){ %>
+              <a class="ab-fact" href="<%= pl.href %>" style="--d:<%= (i * 0.1).toFixed(2) %>s">
+                <strong>
+                  <%= pl.title %>
+                </strong>
+                <span>
+                  <%= pl.text %>
+                </span>
+              </a>
+              <% }) %>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. LEADERSHIP / FOUNDER'S MESSAGE -->
+      <% if (s.aboutFounderApproved) { %>
+        <section id="leadership" class="ab-lead-sec ab-rv" aria-labelledby="founder-h">
+          <div class="wrap">
+            <h2 id="founder-h" class="ab-eyebrow">Leadership</h2>
+            <div class="ab-founder">
+              <div class="ab-fq">
+                <span class="ab-fq-tag">Message from the founder</span>
+                <blockquote>“<%= founderMsg %>”</blockquote>
+                <p class="ab-fsig"><strong>
+                    <%= founderName %>
+                  </strong> — <%= founderRole %>
+                </p>
+              </div>
+              <div class="ab-fp">
+                <% if (s.aboutFounderPhoto) { %>
+                  <img src="<%= s.aboutFounderPhoto %>" alt="<%= founderName %>, <%= founderRole %>" width="180"
+                    height="220" loading="lazy">
+                  <% } else { %>
+                    <span class="ab-init" aria-hidden="true">
+                      <%= founderInit %>
+                    </span>
+                    <% } %>
+              </div>
+            </div>
+          </div>
+        </section>
+        <% } %>
+
+          <!-- 5. WHAT WE PROMISE -->
+          <section class="ab-sec ab-rv" aria-labelledby="promise-h">
+            <div class="wrap">
+              <h2 id="promise-h" class="ab-eyebrow">What we promise</h2>
+              <ol class="ab-promises">
+                <% promises.forEach(function(pr, i){ %>
+                  <li><span class="ab-pn">0<%= i + 1 %></span>
+                    <p><strong>
+                        <%= pr.head %>
+                          <% if (pr.body) { %>:
+                      </strong>
+                      <%= pr.body %>
+                        <% } else { %></strong>
+                          <% } %>
+                    </p>
+                  </li>
+                  <% }) %>
+              </ol>
+            </div>
+          </section>
+
+          <!-- 6. HOW WE WORK (starts the thin wire line continuing into section 7) -->
+          <section id="how-we-work" class="ab-sec ab-work ab-rv" aria-labelledby="work-h">
+            <div class="wrap">
+              <h2 id="work-h" class="ab-h2">How we work</h2>
+              <ol class="ab-steps">
+                <% steps.forEach(function(st, i){ %>
+                  <li>
+                    <span class="ab-node" aria-hidden="true">
+                      <%= i + 1 %>
+                    </span>
+                    <h3>
+                      <%= st[0] %>
+                    </h3>
+                    <p>
+                      <%= st[1] %>
+                    </p>
+                  </li>
+                  <% }) %>
+              </ol>
+            </div>
+          </section>
+
+          <!-- 7. AWARDS AND ACHIEVEMENTS (light blue, wire continues) -->
+          <section id="awards" class="ab-blue ab-rv" aria-labelledby="awards-h">
+            <div class="wrap">
+              <div class="ab-aw-head">
+                <h2 id="awards-h" class="ab-h2">Awards and achievements</h2>
+                <p class="ab-muted">Recognised by Sophos and HPE Aruba Networking for delivery and technical expertise.
+                </p>
+              </div>
+              <div class="ab-tl" id="ab-awards-tl">
+                <% awardTimeline.forEach(function(grp){ %>
+                  <div class="ab-tl-row<%= grp.featured ? ' is-featured' : '' %><%= grp.recent ? '' : ' ab-tl-old' %>"
+                    <% if (!grp.recent) { %> data-ab-old hidden<% } %>>
+                      <div class="ab-tl-yr">
+                        <%= grp.year %>
+                      </div>
+                      <div class="ab-tl-dot" aria-hidden="true"></div>
+                      <div class="ab-tl-body">
+                        <% grp.items.forEach(function(it){ %>
+                          <div class="ab-tl-item">
+                            <% if (it.image) { %>
+                              <img class="ab-aw-img" src="<%= it.image %>" alt="<%= it.title %> (<%= grp.year %>)"
+                                width="140" height="140" loading="lazy">
+                              <% } %>
+                                <span class="ab-aw-t">
+                                  <%= it.title %>
+                                </span>
+                          </div>
+                          <% }) %>
+                      </div>
+                  </div>
+                  <% }) %>
+              </div>
+              <div class="ab-tl-more">
+                <button type="button" class="bs" data-ab-more aria-expanded="false" aria-controls="ab-awards-tl">Show
+                  all awards</button>
+              </div>
+            </div>
+          </section>
+
+          <!-- 8. CERTIFICATIONS AND PARTNER LEVELS -->
+          <section id="certifications" class="ab-sec ab-rv" aria-labelledby="certs-h">
+            <div class="wrap">
+              <h2 id="certs-h" class="ab-h2">Certifications and partner levels</h2>
+              <dl class="ab-list">
+                <div>
+                  <dt>Company</dt>
+                  <dd>ISO 27001-certified information security processes</dd>
+                </div>
+                <div>
+                  <dt>Partner levels</dt>
+                  <dd><span>Sophos Platinum Partner</span><span>HPE Aruba Networking Gold Partner</span></dd>
+                </div>
+                <div>
+                  <dt>Team skills</dt>
+                  <dd class="ab-skills"><span>Sophos firewall and endpoint</span><span>Aruba switching, SD-WAN and
+                      campus access</span><span>Palo Alto Networks PCNSE</span><span>Certified Ethical
+                      Hacker</span><span>Cisco CCNA</span><span>Seceon</span><span>ManageEngine</span></dd>
+                </div>
+              </dl>
+            </div>
+          </section>
+
+          <!-- 9. TECHNOLOGY PARTNERS -->
+          <section class="ab-sec ab-partners-sec ab-rv" aria-labelledby="tp-h">
+            <div class="wrap">
+              <div class="ab-row-head">
+                <h2 id="tp-h" class="ab-eyebrow">Technology partners</h2>
+                <a class="lnk" href="/partners">See all partners <%- icon('arrow', 16) %></a>
+              </div>
+              <div class="ab-logos" role="list">
+                <% aboutPartners.forEach(function(p){ %>
+                  <div class="ab-logo-i" role="listitem">
+                    <% if (p.logo) { %>
+                      <img src="<%= p.logo %>" alt="<%= p.name %>" width="110" height="36" loading="lazy">
+                      <% } else { %>
+                        <span class="ab-logo-txt">
+                          <%= p.name %>
+                        </span>
+                        <% } %>
+                  </div>
+                  <% }) %>
+              </div>
+            </div>
+          </section>
+
+          <!-- 11. OFFICES -->
+          <% var headOff=offices.find(function(o){ return o.isHeadOffice; }) || offices[0]; var
+            otherOffs=offices.filter(function(o){ return o !==headOff; }); %>
+            <section id="offices" class="ab-sec ab-offices-sec ab-rv" aria-labelledby="off-h">
+              <div class="wrap">
+                <h2 id="off-h" class="ab-h2">Our offices</h2>
+                <p class="ab-lead-sm">Local teams for on-site work across South India. Software and remote services
+                  across India.</p>
+                <% if (headOff) { var hMap=headOff.mapUrl || ('https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(headOff.address)); %>
+                <article class="ofc-card is-hq">
+                  <div class="ofc-top">
+                    <div class="ofc-head">
+                      <span class="ofc-tag">Head office</span>
+                      <h3><%= headOff.city %></h3>
+                      <span class="ofc-state"><%= headOff.state %></span>
+                    </div>
+                    <% if (headOff.image) { %><div class="ofc-photo"><img src="<%= headOff.image %>" alt="<%= headOff.city %> office" width="320" height="200" loading="lazy"></div><% } %>
+                  </div>
+                  <p class="ofc-addr"><%- icon(' pin', 17) %><span>
+                    <%= headOff.address %>
+                  </span></p>
+                  <% if (headOff.hours) { %>
+                    <p class="ofc-hrs"><%- icon('calendar', 16) %><span>
+                          <%= headOff.hours %>
+                        </span></p>
+                    <% } %>
+                      <div class="ofc-meta">
+                        <% if (headOff.phone) { %><a href="<%= telHref(headOff.phone) %>"><%- icon('phone', 16) %><span>
+                                <%= headOff.phone %>
+                              </span></a>
+                          <% } %>
+                            <% if (headOff.email) { %><a href="mailto:<%= headOff.email %>"><%- icon('mail', 16)
+                                  %><span>
+                                    <%= headOff.email %>
+                                  </span></a>
+                              <% } %>
+                                <a class="bp sm ofc-dir" href="<%= hMap %>" target="_blank" rel="noopener"
+                                  aria-label="Get directions to the <%= headOff.city %> office">Get directions <%-
+                                    icon('arrow', 15) %></a>
+                      </div>
+                      </article>
+                      <% } %>
+                        <% if (otherOffs.length) { %>
+                          <div class="ofc-grid">
+                            <% otherOffs.forEach(function(o){ var oMap=o.mapUrl ||
+                              ('https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(o.address)); %>
+                    <article class="ofc-card">
+                      <% if (o.image) { %><div class="ofc-photo"><img src="<%= o.image %>" alt="<%= o.city %> office" width="320" height="200" loading="lazy"></div><% } %>
+                      <div class="ofc-head">
+                        <h3><%= o.city %></h3>
+                        <span class="ofc-state"><%= o.state %></span>
+                      </div>
+                      <p class="ofc-addr"><%- icon(' pin', 17) %><span>
+                                <%= o.address %>
+                              </span></p>
+                              <% if (o.hours) { %>
+                                <p class="ofc-hrs"><%- icon('calendar', 16) %><span>
+                                      <%= o.hours %>
+                                    </span></p>
+                                <% } %>
+                                  <div class="ofc-meta">
+                                    <% if (o.phone) { %><a href="<%= telHref(o.phone) %>"><%- icon('phone', 16) %><span>
+                                            <%= o.phone %>
+                                          </span></a>
+                                      <% } %>
+                                        <% if (o.email) { %><a href="mailto:<%= o.email %>"><%- icon('mail', 16)
+                                              %><span>
+                                                <%= o.email %>
+                                              </span></a>
+                                          <% } %>
+                                            <a class="bs sm ofc-dir" href="<%= oMap %>" target="_blank" rel="noopener"
+                                              aria-label="Get directions to the <%= o.city %> office">Get directions <%-
+                                                icon('arrow', 15) %></a>
+                                  </div>
+                                  </article>
+                                  <% }) %>
+                          </div>
+                          <% } %>
+              </div>
+            </section>
+
+    </div>
+    <%- include('partials/footer') %>

@@ -1,0 +1,41 @@
+<%- include('partials/head') %>
+<section class="pgh bp8 pgh-c"><div class="wrap">
+ <%- include('partials/breadcrumb') %>
+ <span class="tag"><%- icon(item.icon, 16) %><%= meta.label %></span>
+ <% if (item.logo) { %><div style="margin:14px 0 4px"><img src="<%= item.logo %>" alt="<%= item.name %> logo" style="max-height:48px;width:auto;object-fit:contain"></div><% } %>
+ <h1><%= seo.h1 %></h1>
+ <p class="lead"><%= seo.answer %></p>
+ <div class="ctas"><a class="bp" href="#contact" data-preset="<%= item.name %>">Talk to an expert <%- icon('arrow', 16) %></a></div>
+</div></section>
+
+<section class="sec"><div class="wrap">
+ <div class="dg">
+  <div class="prose">
+   <% if (item.points && item.points.length) { %>
+    <h2>What is included</h2>
+    <ul class="chk"><% item.points.forEach(function(pt){ %><li><%- icon('check', 16) %><%= pt %></li><% }) %></ul>
+   <% } %>
+   <% if (item.approach) { %>
+    <h2>How we deliver</h2>
+    <p><%= item.approach %></p>
+   <% } %>
+   <% if (item.benefits) { %>
+    <h2>Key benefits</h2>
+    <p><%= item.benefits %></p>
+   <% } %>
+  </div>
+  <div class="side">
+   <div class="tick pm-help">
+    <h4>Need help choosing?</h4>
+    <p>Speak to a <%= s.siteName %> specialist about <%= item.name %>.</p>
+    <a class="bp sm" href="<%= telHref(s.phone) %>"><%- icon('phone', 16) %><%= s.phone %></a>
+   </div>
+   <% if (backLink) { %>
+    <div class="tick"><h4>Related</h4><a href="<%= backLink.href %>"><%- icon('arrow', 16) %><%= backLink.label %></a></div>
+   <% } %>
+  </div>
+ </div>
+</div></section>
+
+<%- include('partials/contact', { preset: preset, serviceOptions: serviceOptions, heading: 'Enquire about ' + item.name }) %>
+<%- include('partials/footer') %>

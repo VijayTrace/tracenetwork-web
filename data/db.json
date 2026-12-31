@@ -1,0 +1,3045 @@
+{
+ "version": 1,
+ "settings": {
+  "siteName": "Trace Network",
+  "legalName": "Trace Network & Engineering Pvt Ltd",
+  "tagline": "Securing Today. Engineering Tomorrow.",
+  "logo": "",
+  "logoFooter": "",
+  "favicon": "",
+  "email": "connect@tracenetwork.in",
+  "phone": "90003 14411",
+  "whatsapp": "919000314411",
+  "address": "Flat No. 101 and 102, Plot No. 809, Venkoti Building, near 100 Ft Road, Ayyappa Society, Madhapur, Hyderabad, Telangana 500081",
+  "mapUrl": "https://maps.app.goo.gl/AmK3hzMGiGkuMDZk9",
+  "mapEmbed": "https://www.google.com/maps/embed?origin=mfe&pb=!1m3!2m1!1s17.4507773,78.3919787!6i17",
+  "hours": "Mon – Sat, 9:30 AM – 6:30 PM",
+  "profile": "Trace Network & Engineering Pvt Ltd is an award-winning Indian IT and cybersecurity company in business since 2005, serving enterprises and institutions. With over 80 people, 20+ certified technical experts and ISO 27001-certified processes, we partner with 40+ technology manufacturers across Hyderabad, Bengaluru, Chennai, Vijayawada and Visakhapatnam.",
+  "aboutHeading": "Built on two decades of engineering.",
+  "statYears": 21,
+  "statSince": 2005,
+  "cpHeading": "Built for enterprise",
+  "cpSub": "Security, networks and cloud for finance, healthcare, education and government.",
+  "cpStat1Num": "30,000+",
+  "cpStat1Label": "users on one campus network",
+  "cpStat1Href": "/case-studies#cs-f9dcbb57e8a20928",
+  "cpStat2Num": "5,000+",
+  "cpStat2Label": "users onboarded to Microsoft 365 for one enterprise (client-reported)",
+  "cpStat2Href": "/case-studies#cs-01e472c1bda91fc9",
+  "cpStat3Num": "24x7",
+  "cpStat3Label": "network and security monitoring",
+  "cpStat3Href": "/services/managed-services",
+  "cpStat4Num": "40+",
+  "cpStat4Label": "technology partners",
+  "cpStat4Href": "/#partners",
+  "footerBlurb": "Award-winning Indian IT and cybersecurity company in business since 2005, serving enterprises and institutions with 80+ people, 40+ technology manufacturers and ISO 27001-certified processes across five offices in India.",
+  "heroTag": "IT Solutions & Cybersecurity Company in Hyderabad",
+  "heroProof": "Enterprise IT since 2005 | ISO 27001-certified processes | Sophos Partner of the Year 2025, India & SAARC",
+  "aboutHeroH1": "Enterprise IT, built and supported by one accountable team.",
+  "aboutHeroText": "Trace Network & Engineering Pvt. Ltd. is a Hyderabad-headquartered technology company, in business since 2005. We design, implement and support networks, cybersecurity, cloud, AI and business software.",
+  "aboutStatement": "One team, from first design to daily support.",
+  "aboutStory": "Large organisations need networks, security and cloud that work together and stay available. Since 2005, our certified engineers have designed, implemented and supported these systems for education, finance, healthcare, government, technology and pharmaceutical organisations.\n\nWe start with the problem: a system that fails, an audit that raises difficult questions or growth that has outrun the network. We assess what exists, keep sound equipment where possible and take responsibility from design to daily support.",
+  "aboutPillar1Title": "End to end",
+  "aboutPillar1Text": "Design, implementation and support from one team",
+  "aboutPillar1Href": "#how-we-work",
+  "aboutPillar2Title": "Always on",
+  "aboutPillar2Text": "24x7 network and security monitoring",
+  "aboutPillar2Href": "/services/managed-services",
+  "aboutPillar3Title": "Certified",
+  "aboutPillar3Text": "ISO 27001-certified security processes",
+  "aboutPillar3Href": "#certifications",
+  "aboutPillar4Title": "Award-winning",
+  "aboutPillar4Text": "Sophos Partner of the Year 2025, India & SAARC",
+  "aboutPillar4Href": "#awards",
+  "aboutFounderApproved": true,
+  "aboutFounderMessage": "Technology earns trust when it works on an ordinary day and when someone answers on a difficult one. That is why we start with your problem, not a product. We design with care, explain our choices clearly and stay after the installation is finished. Your licences, data and administrator access remain yours. That is the standard I ask our team to meet on every project.",
+  "aboutFounderName": "Suresh Babu Nissankara",
+  "aboutFounderRole": "Founder and Managing Director",
+  "aboutFounderPhoto": "",
+  "aboutPromise1": "Clear advice: recommendations based on your risk, users and budget.",
+  "aboutPromise2": "Dependable delivery: agreed stages, tested changes and proper handover.",
+  "aboutPromise3": "Support people can reach: monitoring, maintenance and improvement after launch.",
+  "aboutCultureHeading": "Skilled people stay with the problem",
+  "aboutCultureText": "Our people grow through mentoring, certification support, hands-on SOC and NOC labs and an annual learning allowance.",
+  "aboutTeamPhoto": "",
+  "aboutClosingHeading": "What needs fixing first?",
+  "aboutClosingText": "Tell us the problem. An engineer will suggest the right next step.",
+  "solutionsHeading": "Five systems, drawn to fit together.",
+  "servicesHeading": "Services, specified.",
+  "aiHeading": "Building the Future with Intelligent Technology.",
+  "aiSub": "From AI-ready infrastructure to autonomous agents and intelligent automation.",
+  "partnersHeading": "Technology partners",
+  "partnersSub": "We work with leading technology vendors to design, deliver and support complete solutions.",
+  "trainingHeading": "Certification & training",
+  "trainingSub": "Training tracks for engineers preparing for leading vendor certifications.",
+  "contactHeading": "Let’s talk about your next project",
+  "contactSub": "Tell us what you are planning. A Trace specialist will get back to you.",
+  "marketplaceUrl": "https://firewall-store.com/",
+  "showZoho": true,
+  "showChatbot": true,
+  "chatGreeting": "Hi, I’m the Trace Network assistant. Ask about cybersecurity, VAPT, networking, cloud, AI, Zoho, training or our offices in India.",
+  "zohoTitle": "Zoho Solutions Built Around Your Business",
+  "zohoLead": "Trace Network is an authorised Zoho partner helping organisations plan, implement, migrate, integrate and support Zoho applications across India.",
+  "zohoTeaser": "Consulting, implementation, customisation, integration, migration, automation and support for Zoho CRM, Books, Desk, People, Creator and more.",
+  "zohoNote": "App tiles are placeholders. Use official Zoho logo assets in line with Zoho’s brand guidelines.",
+  "facebook": "",
+  "linkedin": "",
+  "youtube": "",
+  "instagram": "",
+  "x": "",
+  "metaTitle": "IT, Cybersecurity, Cloud & Business Software | Trace Network",
+  "metaDescription": "Award-winning Indian IT & cybersecurity company since 2005 serving enterprises and institutions with 80+ people and ISO 27001-certified processes. Talk to Trace Network.",
+  "privacyPolicy": "This privacy policy explains how Trace Network & Engineering Pvt. Ltd. collects and uses information submitted through this website.\n\nInformation you submit through our forms (name, company, email, phone and message) is used only to respond to your enquiry and is not sold to third parties.\n\nReplace this text with your approved privacy policy from the admin panel (Settings › Legal pages).",
+  "terms": "By using this website you agree to these terms.\n\nReplace this text with your approved terms & conditions from the admin panel (Settings › Legal pages).",
+  "notifyEmail": "",
+  "zohoServicesHeading": "Our Zoho Services",
+  "zohoServicesSub": "Services that take you from first conversation to a well-run Zoho environment.",
+  "zohoWhyHeading": "About Trace",
+  "zohoProcessHeading": "Our implementation process.",
+  "zohoProcessSub": "Clear stages, from understanding your business to optimising after go-live.",
+  "zohoFormHeading": "Request a free Zoho consultation.",
+  "zohoFormSub": "Tell us about your business and the applications you are considering. A Trace Zoho specialist will get back to you.",
+  "whyHeading": "Why choose Trace",
+  "industriesHeading": "Industries we serve",
+  "awardsHeading": "Awards & Accreditations",
+  "awardsSub": "Recognition Trace has received from technology partners, and the certifications our team holds in networking and cybersecurity.",
+  "casesHeading": "Enterprise projects, proven in practice.",
+  "casesSub": "See the problem, what we did and the result, across security, networks, cloud and business software.",
+  "careersHeading": "IT & Cybersecurity Careers in Hyderabad",
+  "careersSub": "Join a team that designs, secures and supports technology for businesses across industries.",
+  "insightsHeading": "IT & Cybersecurity Events, Blogs & News",
+  "insightsSub": "Workshops, engineering notes and company updates.",
+  "googleBusinessProfile": "",
+  "crunchbase": "",
+  "wikipedia": "",
+  "wikidata": "",
+  "designrush": "https://www.designrush.com/agency/profile/trace-network-engineering-pvt-ltd",
+  "goodfirms": "https://www.goodfirms.co/company/trace-network-engineering-pvt-ltd",
+  "indiamart": "https://www.indiamart.com/tracenetwork-engineering/",
+  "otherProfile": "",
+  "mapLat": 17.4507773,
+  "mapLng": 78.3919787,
+  "buildingPhoto": ""
+ },
+ "collections": {
+  "heroSlides": [
+   {
+    "id": "d321cf8eb54febe7",
+    "order": 1,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-28T09:36:29.203Z",
+    "title": "Securing Today. Engineering Tomorrow.",
+    "subtitle": "Cybersecurity, networking, infrastructure, cloud, AI and business software under one accountable team since 2005.",
+    "label": "Securing today"
+   },
+   {
+    "id": "793badec0c080b79",
+    "order": 2,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-28T09:36:29.203Z",
+    "title": "Since 2005. One Accountable Team.",
+    "subtitle": "80+ people, 20+ certified technical experts, 40+ technology manufacturers and ISO 27001-certified processes across India.",
+    "label": "One accountable team"
+   },
+   {
+    "id": "5ba2955f61154b27",
+    "order": 3,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-28T09:36:29.203Z",
+    "title": "Enterprises & Institutions Trust Trace Network.",
+    "subtitle": "Serving organisations through offices in Hyderabad, Bengaluru, Chennai, Vijayawada and Visakhapatnam.",
+    "label": "Trusted across India"
+   },
+   {
+    "id": "b1cc80d6c926b13f",
+    "order": 4,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-28T09:36:29.203Z",
+    "title": "Networks Built for Tomorrow, Delivered Today.",
+    "subtitle": "Enterprise Wi-Fi, campus switching, SD-WAN and structured cabling planned, tested and supported by certified engineers.",
+    "label": "Networks for tomorrow"
+   },
+   {
+    "id": "f6217fcba63fe95c",
+    "order": 5,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-28T09:36:29.203Z",
+    "title": "Stop Breaches Before They Start.",
+    "subtitle": "Sophos Partner of the Year 2025 (India & SAARC) delivering firewalls, endpoint, XDR, MDR, SIEM and VAPT.",
+    "label": "Stop breaches"
+   }
+  ],
+  "solutions": [
+   {
+    "id": "51e3036746648347",
+    "order": 1,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-28T09:36:29.203Z",
+    "slug": "cybersecurity",
+    "name": "Cybersecurity",
+    "icon": "shield",
+    "art": "shield",
+    "diagramSpot": "security",
+    "shortDesc": "Protect endpoints, networks and cloud",
+    "description": "Network security, next-generation firewalls, endpoint, EDR, XDR, MDR, email security, DLP, IAM, PAM, ZTNA, SIEM and SOAR under one team.",
+    "points": [
+     "Next-generation firewalls, endpoint, XDR and MDR",
+     "Email security, DLP, IAM, PAM and Zero Trust access",
+     "SIEM, SOAR, WAF, SSE and SASE cloud security"
+    ],
+    "body": "Trace Network combines firewalls, segmentation, secure access and monitoring across offices, branches, data centres and remote users. As a Sophos Platinum Partner and Sophos Partner of the Year 2025 (India & SAARC), our team has completed more than 1,000 Sophos deployments with over 15 certified Sophos engineers.\n\nEach project begins with internet speed, users, branches, existing rules and inspection needs. Unused rules are cleaned, policies are piloted before rollout, and documentation and administrator control remain with the client."
+   },
+   {
+    "id": "43e4969aac1f9757",
+    "order": 2,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-28T09:36:29.203Z",
+    "slug": "networking",
+    "name": "Networking",
+    "icon": "network",
+    "art": "topo",
+    "diagramSpot": "network",
+    "shortDesc": "Wired, wireless and SD-WAN",
+    "description": "Campus networks, enterprise Wi-Fi, switching, SD-WAN, multi-WAN load balancing, branch networking and Cat6A/fibre structured cabling.",
+    "points": [
+     "Enterprise Wi-Fi surveys, heat maps and access points",
+     "Access, core, PoE and data centre switching (including CX 10000)",
+     "SD-WAN, multi-WAN failover and structured cabling"
+    ],
+    "body": "Trace Network is an HPE Aruba Networking Gold Partner with engineers certified up to Aruba Certified Switching Expert level. Our experience includes a 100-acre university campus with more than 30,000 users and pharmaceutical network modernisation.\n\nWe survey sites during working hours, design capacity and segmentation for staff, guests and devices, test coverage and failover, and hand over complete diagrams and records."
+   },
+   {
+    "id": "5620c29ab73a69e3",
+    "order": 3,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-28T09:36:29.203Z",
+    "slug": "infrastructure",
+    "name": "Infrastructure",
+    "icon": "server",
+    "art": "rack",
+    "diagramSpot": "racks",
+    "shortDesc": "Compute, storage and backup",
+    "description": "HPE, Dell and Lenovo servers, workstations, laptops, SAN/NAS/cloud storage, Nutanix HCI, VDI, VMware review, backup and disaster recovery.",
+    "points": [
+     "Business servers, workstations, laptops and desktops",
+     "Enterprise storage, Nutanix HCI and VDI",
+     "Veeam backup, ransomware recovery and DR planning"
+    ],
+    "body": "Trace Network sizes compute, storage, hyperconverged platforms, backup and disaster recovery around real workload data. We support HPE ProLiant, Alletra and GreenLake, Dell PowerEdge, Lenovo ThinkSystem, Nutanix HCI, VMware vSphere reviews and Veeam backup.\n\nDesigns balance performance, growth, resilience and running cost, with staged migration, tested restores and full warranty and configuration records."
+   },
+   {
+    "id": "1a527a81b4d15c4c",
+    "order": 4,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-28T09:36:29.203Z",
+    "slug": "visibility",
+    "name": "Visibility",
+    "icon": "eye",
+    "art": "radar",
+    "diagramSpot": "monitor",
+    "shortDesc": "Monitoring and analytics",
+    "description": "Network management systems, traffic visibility, Motadata ObserveOps, SolarWinds, ManageEngine, EverestIMS Infraon and SIEM log analytics.",
+    "points": [
+     "Network, server, database and link monitoring",
+     "Traffic visibility, flow analysis and alert tuning",
+     "Log management (180-day CERT-In retention) and ITSM"
+    ],
+    "body": "Trace Network sets up monitoring and observability so teams spot likely causes before users report faults. We implement Motadata ObserveOps and ServiceOps, SolarWinds, ManageEngine and EverestIMS Infraon alongside Seceon and LogRhythm/Exabeam SIEM.\n\nAlerts are tuned from normal usage to cut noise, dashboards reflect real business services, and logs are retained according to policy."
+   },
+   {
+    "id": "116beb298bbf9a68",
+    "order": 5,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-28T09:36:29.203Z",
+    "slug": "collaboration",
+    "name": "Collaboration",
+    "icon": "video",
+    "art": "collab",
+    "diagramSpot": "desk",
+    "shortDesc": "Video, voice and productivity",
+    "description": "Audio/video conferencing, boardrooms, interactive panels, smart podiums, Zoom Rooms, PeopleLink, Poly, Microsoft 365 and Google Workspace.",
+    "points": [
+     "Meeting room AV, boardrooms and smart classrooms",
+     "Interactive panels, smart podiums and Poly headsets",
+     "Microsoft 365, Google Workspace and Zoom Rooms"
+    ],
+    "body": "Trace Network plans microphones, cameras, displays, control systems and networks together so every meeting room works smoothly on the first try. We deploy PeopleLink, Poly, Zoom Rooms, Microsoft 365, Google Workspace and Zoho Workplace.\n\nEvery project starts with a room visit checking light, sound, seating and connectivity, followed by live testing with remote participants and simple user guidance."
+   }
+  ],
+  "services": [
+   {
+    "id": "cf86c9430a00b8b2",
+    "order": 1,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-28T09:36:29.203Z",
+    "slug": "managed-services",
+    "name": "Managed Services",
+    "icon": "activity",
+    "art": "topo",
+    "shortDesc": "Monitoring, maintenance and support",
+    "description": "24x7 managed NOC, SOC as a service and on-site IT facility management with agreed support hours, response targets and clear reporting.",
+    "points": [
+     "24x7 managed NOC monitoring by certified L2/L3 engineers",
+     "SOC as a service for round-the-clock alert investigation",
+     "On-site IT facility management and device support"
+    ],
+    "body": "Trace Network provides monitoring, maintenance and skilled support for an agreed fee. Scope, response targets, reports and contacts are written into the agreement, while accounts, data and documents stay with the customer.\n\nTeams gain certified network, server and security skills without hiring for every role, backed by regular reviews to eliminate recurring faults."
+   },
+   {
+    "id": "a935945122522ed2",
+    "order": 2,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-28T09:36:29.203Z",
+    "slug": "security-audits",
+    "name": "Security Audits",
+    "icon": "search",
+    "art": "neural",
+    "shortDesc": "Posture and configuration reviews",
+    "description": "IT security audits, network audits, Wi-Fi surveys, firewall configuration reviews and Windows/Linux server hardening with ranked fixes.",
+    "points": [
+     "Network, Wi-Fi and firewall configuration reviews",
+     "Network hardening and Windows/Linux server baselines",
+     "Prioritised findings report with owners and evidence"
+    ],
+    "body": "An IT security audit reviews settings, access, updates, logs, backups and documentation against sound security practice. Changes are made only with approval, after backups and baseline testing.\n\nBefore-and-after evidence helps management, auditors and customers confirm measurable improvement."
+   },
+   {
+    "id": "4ddff07b67f3e887",
+    "order": 3,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-28T09:36:29.203Z",
+    "slug": "compliance-and-risk",
+    "name": "Compliance & Risk",
+    "icon": "clip",
+    "art": "shield",
+    "shortDesc": "Standards, gaps and roadmaps",
+    "description": "ISO 27001 readiness, DPDP readiness, GRC consulting, virtual CISO, disaster recovery planning, cyber crisis management and digital forensics.",
+    "points": [
+     "ISO 27001 gap assessment, controls and internal audit support",
+     "GRC risk registers, virtual CISO and posture assessments",
+     "DR planning, crisis exercises and digital forensics"
+    ],
+    "body": "Trace Network turns compliance obligations into policies, technical controls and audit-ready evidence. We support ISO 27001 preparation, DPDP readiness and GRC programmes; an independent certification body makes each client's final certification decision, and legal interpretation should be confirmed with the client's qualified adviser.\n\nOur own processes are ISO 27001-certified, with documented changes, access and responsibility."
+   },
+   {
+    "id": "8e733a73e9bf94ff",
+    "order": 4,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-28T09:36:29.203Z",
+    "slug": "software-licensing-and-productivity",
+    "name": "Software Licensing & Productivity",
+    "icon": "key",
+    "art": "collab",
+    "shortDesc": "Microsoft 365 and more",
+    "description": "Business software licensing for Microsoft 365, Google Workspace, Zoho, Adobe Creative Cloud/Acrobat and Zoom, with migration and renewal tracking.",
+    "points": [
+     "Microsoft 365, Google Workspace, Adobe and Zoom licensing",
+     "Domain setup, mail migration, SPF/DKIM/DMARC and security",
+     "One rupee invoice and one renewal calendar"
+    ],
+    "body": "Trace Network matches licences to real user roles, manages migrations safely and tracks renewal dates to prevent unused seats or service gaps.\n\nWe also support WhatsApp Business API with CRM integration, Bulk SMS (OTP/alerts), Cloud Telephony/IVR and secure website development."
+   },
+   {
+    "id": "60aed63d39d50cc5",
+    "order": 5,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-28T09:36:29.203Z",
+    "slug": "vapt",
+    "name": "VAPT",
+    "longName": "Vulnerability Assessment & Penetration Testing",
+    "icon": "target",
+    "art": "radar",
+    "shortDesc": "Vulnerability assessment and pen testing",
+    "description": "Network, web application, Android/iOS mobile app, cloud (AWS/Azure/GCP) and secure code VAPT with ranked fixes and a retest at no extra charge.",
+    "points": [
+     "Internal, external, wireless and web app penetration testing",
+     "Mobile app, cloud VAPT and secure code review",
+     "Critical findings flagged early plus free retest"
+    ],
+    "body": "Trace Network combines automated checks with manual testing to prove which weaknesses an attacker could actually exploit. Scope names systems, dates, contacts, limits and test methods in writing.\n\nReports include a management summary, technical evidence and repair order, and a retest of fixes is included at no extra charge."
+   },
+   {
+    "id": "d2a6a6cf3ad443f2",
+    "order": 6,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-28T09:36:29.203Z",
+    "slug": "professional-services",
+    "name": "Professional Services",
+    "icon": "brief",
+    "art": "rack",
+    "shortDesc": "Design, deployment and migration",
+    "description": "Assess, design, deploy, optimise and support delivery for migrations, office rollouts, system integration (CRM/ERP/API) and health checks.",
+    "points": [
+     "Five-stage delivery: assess, design, deploy, optimise, support",
+     "CRM, ERP, API and accounting/Tally integration",
+     "Proof of concept, documentation and role-based training"
+    ],
+    "body": "A project starts with the business problem, users, sites, existing systems and fixed dates. Engineers separate costs and responsibilities clearly, deploy in tested windows with backup and return plans, and hand over full documentation, licences, administrator access and training."
+   },
+   {
+    "id": "d6cedea193cd3b11",
+    "order": 7,
+    "published": true,
+    "createdAt": "2026-12-22T05:48:12.560Z",
+    "updatedAt": "2026-12-28T09:36:29.203Z",
+    "slug": "zoho-solutions",
+    "name": "Zoho Solutions",
+    "longName": "Zoho Solutions – End-to-End Implementation",
+    "icon": "apps",
+    "art": "cloud",
+    "customUrl": "/zoho",
+    "shortDesc": "Consulting to ongoing support",
+    "description": "Authorised Zoho partner delivering consulting, implementation, GST setup, migration, Tally/ERP integration, Creator apps, training and support.",
+    "points": [
+     "Zoho CRM, Books, Inventory, People, Desk and Creator",
+     "Zoho Analytics, Campaigns, Workplace, Zia and Zoho One",
+     "Data migration, Tally/ERP integration and ongoing support"
+    ]
+   }
+  ],
+  "aiSolutions": [
+   {
+    "id": "76f88251e85199a5",
+    "order": 1,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-28T10:25:25.288Z",
+    "slug": "ai-infrastructure",
+    "name": "AI Infrastructure",
+    "icon": "cpu",
+    "art": "chip",
+    "shortDesc": "GPU compute, storage and cooling",
+    "description": "AI needs GPU computing, storage, networking, power and cooling that work together. We size each part around your model and confirm performance with a pilot.",
+    "points": [
+     "GPU servers matched to training, tuning or running models",
+     "Balanced storage and network speeds",
+     "Power and cooling checked before equipment arrives",
+     "Pilot testing guides the final size"
+    ]
+   },
+   {
+    "id": "2238e40e800b71e6",
+    "order": 2,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-28T10:25:25.288Z",
+    "slug": "ai-cloud",
+    "name": "AI Cloud",
+    "icon": "cloud",
+    "art": "cloud",
+    "shortDesc": "Cloud AI pilots with cost limits",
+    "description": "Cloud platforms provide computing and ready models for a defined pilot. We plan data, access, cost limits and testing before expanding.",
+    "points": [
+     "Use case selection with a clear success measure",
+     "Secure setup with approved data and named users",
+     "Spending limits set before testing starts",
+     "Fair comparison of cloud, local and ready-made tools"
+    ]
+   },
+   {
+    "id": "67d22c94c3190e1c",
+    "order": 3,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-28T10:25:25.288Z",
+    "slug": "ai-security",
+    "name": "AI Security",
+    "icon": "scan",
+    "art": "shield",
+    "shortDesc": "Protect prompts, data and agents",
+    "description": "Employees may already share prompts and files with AI tools. We help you see which tools are used, set practical rules and protect sensitive information.",
+    "points": [
+     "AI tool discovery across users and exposure",
+     "Clear list of approved tools and permitted data",
+     "Monitor or block sensitive prompts and uploads",
+     "Limited permissions and named owners for agents"
+    ]
+   },
+   {
+    "id": "14dfe573a8892281",
+    "order": 4,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-28T10:25:25.288Z",
+    "slug": "ai-labs",
+    "name": "AI Labs",
+    "icon": "flask",
+    "art": "neural",
+    "shortDesc": "AI labs for learning and projects",
+    "description": "We plan AI labs with suitable GPUs, workstations, storage, software and access tailored to your courses, projects and number of users.",
+    "points": [
+     "Equipment, power, cooling and noise planned together",
+     "Shared GPU access with resource scheduling",
+     "Ready datasets and simple models for first projects",
+     "Practical training for faculty and administrators"
+    ]
+   },
+   {
+    "id": "27bdef23ee32bdf7",
+    "order": 5,
+    "published": true,
+    "createdAt": "2026-12-28T04:06:12.756Z",
+    "updatedAt": "2026-12-28T10:25:25.288Z",
+    "slug": "ai-automations",
+    "name": "AI Automations",
+    "icon": "zap",
+    "art": "topo",
+    "shortDesc": "Automate repeated work safely",
+    "description": "We find repeated tasks across sales, finance, HR and support, then connect the right applications and approvals while decisions stay with people.",
+    "points": [
+     "Process review to spot delays and repeated entry",
+     "Capture, sort and route information from forms, emails and files",
+     "Connected workflows across CRM, accounts and support",
+     "Tested steps with approvals, limits and error handling"
+    ]
+   },
+   {
+    "id": "b4bd56fa452c55b6",
+    "order": 6,
+    "published": true,
+    "createdAt": "2026-12-28T04:06:12.756Z",
+    "updatedAt": "2026-12-28T10:25:25.288Z",
+    "slug": "ai-agents",
+    "name": "AI Agents",
+    "icon": "spark",
+    "art": "neural",
+    "shortDesc": "Copilot Studio agents with limits",
+    "description": "AI agents answer from approved information or complete defined tasks using Microsoft Copilot Studio, with a narrow purpose, owner and human handover.",
+    "points": [
+     "Policy agent for common employee questions",
+     "IT support agent for routine requests and guidance",
+     "Sales information agent for approved details",
+     "Document search agent for selected company files"
+    ]
+   },
+   {
+    "id": "07dfedc6f8f1ceb1",
+    "order": 7,
+    "published": true,
+    "createdAt": "2026-12-28T04:06:12.756Z",
+    "updatedAt": "2026-12-28T10:25:25.288Z",
+    "slug": "generative-ai-and-copilots",
+    "name": "Generative AI & Copilots",
+    "icon": "chat",
+    "art": "collab",
+    "shortDesc": "Microsoft Copilot readiness and rollout",
+    "description": "Copilot helps people draft, summarise, analyse and find information in Microsoft 365. We prepare licences, permissions, protection, training and pilots.",
+    "points": [
+     "Readiness assessment of licences, identity and sharing",
+     "Permissions review to correct broad access",
+     "Microsoft Purview sensitivity labels and rules",
+     "Pilot programme, training and ongoing support"
+    ]
+   }
+  ],
+  "whyPoints": [
+   {
+    "id": "f77860119b0f69ab",
+    "order": 1,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-28T09:36:29.203Z",
+    "icon": "layers",
+    "title": "One accountable partner",
+    "description": "Work with one Indian company across security, networks, infrastructure, cloud and business applications, with clear ownership."
+   },
+   {
+    "id": "d5ba095c06b13626",
+    "order": 2,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-28T09:36:29.203Z",
+    "icon": "shieldc",
+    "title": "ISO 27001-certified processes",
+    "description": "Documented changes, access and responsibility keep every project orderly, with data and administrator control staying with you."
+   },
+   {
+    "id": "6fee8d880a644947",
+    "order": 3,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-28T09:36:29.203Z",
+    "icon": "handshake",
+    "title": "40+ technology manufacturers",
+    "description": "Vendor-neutral recommendations comparing suitable options across leading global and Indian manufacturers."
+   },
+   {
+    "id": "5901bcbe6d6cf981",
+    "order": 4,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-28T09:36:29.203Z",
+    "icon": "pin",
+    "title": "Five offices across India",
+    "description": "80+ people and 20+ certified experts supporting clients from Hyderabad, Bengaluru, Chennai, Vijayawada and Visakhapatnam."
+   }
+  ],
+  "industries": [
+   {
+    "id": "2d6c94de20f8b10b",
+    "order": 1,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-30T10:24:11.401Z",
+    "icon": "grad",
+    "description": "Schools, colleges and universities support many users and devices on one campus. We help provide steady Wi-Fi, safer internet access and classrooms equipped for online and hybrid learning.",
+    "points": [
+     "Campus Wi-Fi and network design",
+     "Web security and access control",
+     "Video conferencing for classrooms",
+     "Email and productivity software licensing"
+    ],
+    "name": "Education",
+    "proof": "30,000+",
+    "isWord": false,
+    "proofLabel": "users on one university campus network",
+    "problem": "Full halls, ageing teaching systems and little visibility when the network slows down.",
+    "solution": "Campus Wi-Fi, controlled access and interactive classrooms, planned and supported together.",
+    "ctaLabel": "Read the case study",
+    "ctaHref": "/case-studies#cs-f9dcbb57e8a20928"
+   },
+   {
+    "id": "3690cb1ceade1fc2",
+    "order": 6,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-30T10:24:11.401Z",
+    "icon": "hospital",
+    "description": "Hospitals, clinics and diagnostic centres depend on fast access to patient information at all hours. We help keep records private, Wi-Fi dependable and important systems recoverable if something goes wrong.",
+    "points": [
+     "Protection for patient data and devices",
+     "Reliable Wi-Fi across wards and departments",
+     "Backup and disaster recovery",
+     "Monitoring to find problems early"
+    ],
+    "name": "Healthcare",
+    "proof": "20,000+",
+    "isWord": false,
+    "proofLabel": "online consultations hosted (client-reported)",
+    "problem": "Care slows when records, imaging or communication are unavailable.",
+    "solution": "Reliable Wi-Fi, separated critical systems and tested recovery.",
+    "ctaLabel": "Talk to an engineer",
+    "ctaHref": "/contact"
+   },
+   {
+    "id": "82e1d4fb4650b342",
+    "order": 5,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-30T10:24:11.401Z",
+    "icon": "bank",
+    "description": "Banks, lenders and financial firms handle sensitive customer data, need systems that stay available and must be ready for audits. We help protect that data, connect branches securely and keep records in order.",
+    "points": [
+     "Firewalls, endpoint and email security",
+     "Secure links between branches with SD-WAN",
+     "VAPT, security audits and audit readiness support",
+     "Log management, backup and disaster recovery"
+    ],
+    "name": "Banking & financial services",
+    "proof": "Audit-ready",
+    "isWord": true,
+    "proofLabel": "sensitive content labelled and blocked automatically (client-reported)",
+    "problem": "Customer data must stay protected and every action explained.",
+    "solution": "Access control, data loss prevention, backup and monitoring.",
+    "ctaLabel": "Talk to an engineer",
+    "ctaHref": "/contact"
+   },
+   {
+    "id": "a5c9ba8fbc5b8579",
+    "order": 4,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-30T10:24:11.401Z",
+    "icon": "building",
+    "description": "Public sector organisations need secure, well-documented systems that serve many users and last for years. We help plan, deploy and support IT with security and clear records from the start.",
+    "points": [
+     "Network and data centre infrastructure",
+     "Security audits and gap assessments",
+     "Monitoring and log management",
+     "Documentation and handover for every project"
+    ],
+    "name": "Government & public sector",
+    "proof": "Every login",
+    "isWord": true,
+    "proofLabel": "verified across several departments (client-reported)",
+    "problem": "Public services need secure access and approved data locations.",
+    "solution": "Identity, secure networks and documented handover.",
+    "ctaLabel": "Talk to an engineer",
+    "ctaHref": "/contact"
+   },
+   {
+    "id": "56c426b0a973a760",
+    "order": 2,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-30T10:24:11.401Z",
+    "icon": "factory",
+    "description": "Factories need networks that keep working across shop floors, warehouses and offices. We help connect sites, separate production systems from office traffic and reduce the risk of downtime.",
+    "points": [
+     "Wired and wireless networks for plants and warehouses",
+     "Network segmentation for production systems",
+     "Servers, storage and backup",
+     "Managed IT support across sites"
+    ],
+    "name": "Manufacturing",
+    "proof": "30%",
+    "isWord": false,
+    "proofLabel": "higher throughput (client-reported)",
+    "problem": "Paper records hide shortages, delays and maintenance needs.",
+    "solution": "Separated plant networks and connected production apps.",
+    "ctaLabel": "Read the case study",
+    "ctaHref": "/case-studies#cs-beb3f2c53673bfb4"
+   },
+   {
+    "id": "f5319878bfb3b236",
+    "order": 7,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-30T10:24:11.401Z",
+    "icon": "flask",
+    "description": "Pharma and research organisations must protect valuable data and keep reliable records. We help secure research and production systems, control who can reach them and keep information recoverable.",
+    "points": [
+     "Data protection and access control",
+     "Network segmentation for labs and plants",
+     "Storage, backup and disaster recovery",
+     "Compliance gap assessments and risk registers"
+    ],
+    "name": "Pharma & life sciences",
+    "proof": "One network",
+    "isWord": true,
+    "proofLabel": "modernised with HPE Aruba technology",
+    "problem": "Outdated equipment puts research data and daily work at risk.",
+    "solution": "Separate office and plant networks, with recorded access and changes.",
+    "ctaLabel": "Talk to an engineer",
+    "ctaHref": "/contact"
+   },
+   {
+    "id": "fa911ff32ceafa0d",
+    "order": 3,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-30T10:24:11.401Z",
+    "icon": "monitor",
+    "description": "Technology and service companies rely on uptime, secure remote access and proof of good security for their customers. We help teams scale their systems and prepare for customer security reviews.",
+    "points": [
+     "Secure access for remote and hybrid teams",
+     "VAPT for networks and applications",
+     "Hyperconverged, cloud and AI infrastructure",
+     "Compliance and risk support"
+    ],
+    "name": "IT & ITeS",
+    "proof": "ISO 27001",
+    "isWord": true,
+    "proofLabel": "certified processes behind every project",
+    "problem": "Teams grow quickly while customers ask for security proof.",
+    "solution": "Managed devices, secure access, cloud and audit preparation.",
+    "ctaLabel": "Talk to an engineer",
+    "ctaHref": "/contact"
+   },
+   {
+    "id": "ee25c50f3d853dfa",
+    "order": 8,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-30T10:24:11.401Z",
+    "icon": "cart",
+    "description": "Retailers run many locations that all need working billing, internet and stock systems. We help connect stores to head office, protect payment and customer data, and bring sales and service into one view.",
+    "points": [
+     "SD-WAN and Wi-Fi for stores",
+     "Network and endpoint security",
+     "Zoho apps for sales, stock and customer support",
+     "Remote monitoring and IT support"
+    ],
+    "name": "Retail",
+    "proof": "50%",
+    "isWord": false,
+    "proofLabel": "faster checkout (client-reported)",
+    "problem": "Store and online stock don't match, and billing slows at busy times.",
+    "solution": "Connected billing, stock and branch networks.",
+    "ctaLabel": "Talk to an engineer",
+    "ctaHref": "/contact"
+   }
+  ],
+  "caseStudies": [
+   {
+    "id": "a69d00aac56cbf8c",
+    "order": 1,
+    "published": true,
+    "createdAt": "2026-12-28T09:36:29.203Z",
+    "updatedAt": "2026-12-28T09:36:29.203Z",
+    "title": "Sales Pipeline Improvement (Zoho CRM Enterprise)",
+    "client": "Sales Organisation",
+    "industry": "Sales & CRM",
+    "image": "",
+    "challenge": "Leads were managed by hand, customer information sat in several places and replies were slow.",
+    "solution": "Implemented Zoho CRM Enterprise with guided sales stages, connected communication, Zia forecasting and Zoho Analytics.",
+    "outcome": "Client-reported results for one project: 300% improvement in lead conversion, 45% shorter sales cycle and 95% pipeline accuracy. Results vary with starting process, data and staff use.",
+    "services": [
+     "Zoho",
+     "AI"
+    ]
+   },
+   {
+    "id": "b626b598c7de9989",
+    "order": 2,
+    "published": true,
+    "createdAt": "2026-12-28T09:36:29.203Z",
+    "updatedAt": "2026-12-28T09:36:29.203Z",
+    "title": "Faster Financial Closing (Zoho Books & Expense)",
+    "client": "Finance Team",
+    "industry": "Finance",
+    "image": "",
+    "challenge": "Slow reconciliation, invoice errors and changing tax requirements slowed monthly closing.",
+    "solution": "Deployed Zoho Books and Zoho Expense with recurring billing, reminders, multi-currency support and an auditor portal.",
+    "outcome": "Client-reported results: month-end closing five times faster and 99.9% billing accuracy. Results relate to the conditions of this project.",
+    "services": [
+     "Zoho"
+    ]
+   },
+   {
+    "id": "f9dcbb57e8a20928",
+    "order": 3,
+    "published": true,
+    "createdAt": "2026-12-28T09:36:29.203Z",
+    "updatedAt": "2026-12-28T09:36:29.203Z",
+    "title": "University Campus Network (30,000+ Users)",
+    "client": "Indian University",
+    "industry": "Education",
+    "image": "",
+    "challenge": "A 100-acre campus had limited network visibility, ageing teaching systems and difficult growth planning.",
+    "solution": "Introduced controlled access, an expandable network, interactive classrooms and live dashboards.",
+    "outcome": "Clearer management, earlier warning of faults and stronger support for blended learning across more than 30,000 users.",
+    "services": [
+     "Networking",
+     "Collaboration"
+    ]
+   },
+   {
+    "id": "01e472c1bda91fc9",
+    "order": 4,
+    "published": true,
+    "createdAt": "2026-12-28T09:36:29.203Z",
+    "updatedAt": "2026-12-28T09:36:29.203Z",
+    "title": "Microsoft 365 Rollout (Large Enterprise)",
+    "client": "Large Enterprise",
+    "industry": "Enterprise IT",
+    "image": "",
+    "challenge": "Scattered communication, files on personal drives and slow employee setup.",
+    "solution": "Implemented Teams, SharePoint and OneDrive with Microsoft Purview, Entra ID and Autopilot.",
+    "outcome": "Client-reported results: more than 5,000 users onboarded and employee setup 60% faster.",
+    "services": [
+     "Microsoft 365",
+     "Cybersecurity",
+     "Collaboration"
+    ]
+   },
+   {
+    "id": "beb3f2c53673bfb4",
+    "order": 5,
+    "published": true,
+    "createdAt": "2026-12-28T09:36:29.203Z",
+    "updatedAt": "2026-12-28T09:36:29.203Z",
+    "title": "Manufacturing Operations (Zoho Creator)",
+    "client": "Manufacturer",
+    "industry": "Manufacturing",
+    "image": "",
+    "challenge": "Output, material shortages and maintenance were tracked on paper.",
+    "solution": "Built Zoho Creator applications with barcode scanning, maintenance alerts and a supplier portal.",
+    "outcome": "Client-reported results: 30% increase in throughput and 85% fewer material bottlenecks.",
+    "services": [
+     "Zoho"
+    ]
+   },
+   {
+    "id": "df4f62f6228dec07",
+    "order": 6,
+    "published": true,
+    "createdAt": "2026-12-28T09:36:29.203Z",
+    "updatedAt": "2026-12-28T09:36:29.203Z",
+    "title": "HR and Employee Support (Zoho People & Desk)",
+    "client": "Large Workforce",
+    "industry": "Human Resources",
+    "image": "",
+    "challenge": "Inconsistent onboarding and a growing volume of employee questions.",
+    "solution": "Implemented Zoho People and Zoho Desk with self-service, standard onboarding and escalation rules.",
+    "outcome": "Client-reported results: more than 10,000 managed profiles, tickets resolved 70% faster and 55% less administrative effort.",
+    "services": [
+     "Zoho"
+    ]
+   }
+  ],
+  "awards": [
+   {
+    "id": "dc5625e8ad98c9c8",
+    "order": 1,
+    "published": true,
+    "createdAt": "2026-12-22T11:59:18.000Z",
+    "updatedAt": "2026-12-22T11:59:18.000Z",
+    "title": "Sophos Partner of the Year – India & SAARC",
+    "type": "Award",
+    "issuer": "Sophos",
+    "year": "2025",
+    "image": "/static/img/awards/sophos-partner-of-the-year-india-saarc.webp",
+    "description": ""
+   },
+   {
+    "id": "b3145cc76eae6345",
+    "order": 2,
+    "published": true,
+    "createdAt": "2026-12-22T11:59:18.000Z",
+    "updatedAt": "2026-12-22T11:59:18.000Z",
+    "title": "Aruba Best Partner",
+    "type": "Award",
+    "issuer": "Aruba",
+    "year": "2024",
+    "image": "/static/img/partners/aruba.svg",
+    "description": ""
+   },
+   {
+    "id": "6d7505dbff087ca9",
+    "order": 3,
+    "published": true,
+    "createdAt": "2026-12-22T11:59:18.000Z",
+    "updatedAt": "2026-12-22T11:59:18.000Z",
+    "title": "Aruba Excellence Award",
+    "type": "Award",
+    "issuer": "Aruba",
+    "year": "2023",
+    "image": "/static/img/partners/aruba.svg",
+    "description": ""
+   },
+   {
+    "id": "b81657dfce17f77f",
+    "order": 4,
+    "published": true,
+    "createdAt": "2026-12-22T11:59:18.000Z",
+    "updatedAt": "2026-12-22T11:59:18.000Z",
+    "title": "Best Solution Partner",
+    "type": "Award",
+    "issuer": "Sophos",
+    "year": "2016, 2017, 2018 and 2023",
+    "image": "/static/img/partners/sophos.svg",
+    "description": ""
+   },
+   {
+    "id": "282e76c1ee969645",
+    "order": 5,
+    "published": true,
+    "createdAt": "2026-12-22T11:59:18.000Z",
+    "updatedAt": "2026-12-22T11:59:18.000Z",
+    "title": "Top Performer of the Region",
+    "type": "Award",
+    "issuer": "Sophos",
+    "year": "2020",
+    "image": "/static/img/partners/sophos.svg",
+    "description": ""
+   },
+   {
+    "id": "18e56f88fad45c84",
+    "order": 6,
+    "published": true,
+    "createdAt": "2026-12-22T11:59:18.000Z",
+    "updatedAt": "2026-12-22T11:59:18.000Z",
+    "title": "Best Platinum Partner",
+    "type": "Award",
+    "issuer": "Sophos",
+    "year": "2020",
+    "image": "/static/img/partners/sophos.svg",
+    "description": ""
+   },
+   {
+    "id": "72eb8276d3aa6a12",
+    "order": 7,
+    "published": true,
+    "createdAt": "2026-12-22T11:59:18.000Z",
+    "updatedAt": "2026-12-22T11:59:18.000Z",
+    "title": "Best Top Performing Partner",
+    "type": "Award",
+    "issuer": "Sophos",
+    "year": "2019",
+    "image": "/static/img/partners/sophos.svg",
+    "description": ""
+   },
+   {
+    "id": "c973d58c8ffb9e8b",
+    "order": 8,
+    "published": true,
+    "createdAt": "2026-12-22T11:59:18.000Z",
+    "updatedAt": "2026-12-22T11:59:18.000Z",
+    "title": "Best Performing Partner",
+    "type": "Award",
+    "issuer": "Sophos",
+    "year": "2018",
+    "image": "/static/img/partners/sophos.svg",
+    "description": ""
+   },
+   {
+    "id": "d26c69766657d60f",
+    "order": 9,
+    "published": true,
+    "createdAt": "2026-12-22T11:59:18.000Z",
+    "updatedAt": "2026-12-22T11:59:18.000Z",
+    "title": "Highest Achiever Business Partner",
+    "type": "Award",
+    "issuer": "Sophos",
+    "year": "2015",
+    "image": "/static/img/partners/sophos.svg",
+    "description": ""
+   },
+   {
+    "id": "0c7308021a4d8c10",
+    "order": 10,
+    "published": true,
+    "createdAt": "2026-12-22T11:59:18.000Z",
+    "updatedAt": "2026-12-22T11:59:18.000Z",
+    "title": "SD-WAN Professional",
+    "type": "Certification",
+    "issuer": "HPE Aruba Networking",
+    "year": "",
+    "image": "/static/img/awards/sd-wan-professional.webp",
+    "description": ""
+   },
+   {
+    "id": "178c8d4b78a87b25",
+    "order": 11,
+    "published": true,
+    "createdAt": "2026-12-22T11:59:18.000Z",
+    "updatedAt": "2026-12-22T11:59:18.000Z",
+    "title": "Switching Professional (ACSP)",
+    "type": "Certification",
+    "issuer": "HPE Aruba Networking",
+    "year": "",
+    "image": "/static/img/awards/switching-professional-acsp.webp",
+    "description": ""
+   },
+   {
+    "id": "eb22adb6d43708ad",
+    "order": 12,
+    "published": true,
+    "createdAt": "2026-12-22T11:59:18.000Z",
+    "updatedAt": "2026-12-22T11:59:18.000Z",
+    "title": "Networking Solutions Professional (Sales)",
+    "type": "Certification",
+    "issuer": "HPE Aruba Networking",
+    "year": "",
+    "image": "/static/img/awards/networking-solutions-professional-sales.webp",
+    "description": ""
+   },
+   {
+    "id": "597d4b0bd56a7a97",
+    "order": 13,
+    "published": true,
+    "createdAt": "2026-12-22T11:59:18.000Z",
+    "updatedAt": "2026-12-22T11:59:18.000Z",
+    "title": "Campus Access Professional",
+    "type": "Certification",
+    "issuer": "HPE Aruba Networking",
+    "year": "",
+    "image": "/static/img/awards/campus-access-professional.webp",
+    "description": ""
+   },
+   {
+    "id": "1464cfa70d095e0f",
+    "order": 14,
+    "published": true,
+    "createdAt": "2026-12-22T11:59:18.000Z",
+    "updatedAt": "2026-12-22T11:59:18.000Z",
+    "title": "Campus Access Associate",
+    "type": "Certification",
+    "issuer": "HPE Aruba Networking",
+    "year": "",
+    "image": "/static/img/awards/campus-access-associate.webp",
+    "description": ""
+   },
+   {
+    "id": "18fdf2fb546c44a0",
+    "order": 15,
+    "published": true,
+    "createdAt": "2026-12-22T11:59:18.000Z",
+    "updatedAt": "2026-12-22T11:59:18.000Z",
+    "title": "Network Security Associate",
+    "type": "Certification",
+    "issuer": "HPE Aruba Networking",
+    "year": "",
+    "image": "/static/img/awards/network-security-associate.webp",
+    "description": ""
+   },
+   {
+    "id": "c67b1166e6128a73",
+    "order": 16,
+    "published": true,
+    "createdAt": "2026-12-22T11:59:18.000Z",
+    "updatedAt": "2026-12-22T11:59:18.000Z",
+    "title": "Product Specialist: Central",
+    "type": "Certification",
+    "issuer": "HPE Aruba Networking",
+    "year": "",
+    "image": "/static/img/awards/product-specialist-central.webp",
+    "description": ""
+   },
+   {
+    "id": "1e4f449356d307e0",
+    "order": 17,
+    "published": true,
+    "createdAt": "2026-12-22T11:59:18.000Z",
+    "updatedAt": "2026-12-22T11:59:18.000Z",
+    "title": "Product Specialist: CX 10000 Switch",
+    "type": "Certification",
+    "issuer": "HPE Aruba Networking",
+    "year": "",
+    "image": "/static/img/awards/product-specialist-cx-10000-switch.webp",
+    "description": ""
+   },
+   {
+    "id": "a2a2a201936a0ba3",
+    "order": 18,
+    "published": true,
+    "createdAt": "2026-12-22T11:59:18.000Z",
+    "updatedAt": "2026-12-22T11:59:18.000Z",
+    "title": "Sophos Endpoint Architect",
+    "type": "Certification",
+    "issuer": "Sophos",
+    "year": "",
+    "image": "/static/img/awards/sophos-endpoint-architect.webp",
+    "description": ""
+   },
+   {
+    "id": "97d9dc6e509dffbc",
+    "order": 19,
+    "published": true,
+    "createdAt": "2026-12-22T11:59:18.000Z",
+    "updatedAt": "2026-12-22T11:59:18.000Z",
+    "title": "Sophos Endpoint Engineer",
+    "type": "Certification",
+    "issuer": "Sophos",
+    "year": "",
+    "image": "/static/img/awards/sophos-endpoint-engineer.webp",
+    "description": ""
+   },
+   {
+    "id": "51ef0b748a256b33",
+    "order": 20,
+    "published": true,
+    "createdAt": "2026-12-22T11:59:18.000Z",
+    "updatedAt": "2026-12-22T11:59:18.000Z",
+    "title": "Sophos Endpoint Technician",
+    "type": "Certification",
+    "issuer": "Sophos",
+    "year": "",
+    "image": "/static/img/awards/sophos-endpoint-technician.webp",
+    "description": ""
+   },
+   {
+    "id": "603c17ec42582a26",
+    "order": 21,
+    "published": true,
+    "createdAt": "2026-12-22T11:59:18.000Z",
+    "updatedAt": "2026-12-22T11:59:18.000Z",
+    "title": "Sophos Firewall Engineer",
+    "type": "Certification",
+    "issuer": "Sophos",
+    "year": "",
+    "image": "/static/img/awards/sophos-firewall-engineer.webp",
+    "description": ""
+   },
+   {
+    "id": "ff8c1e7d129f66d3",
+    "order": 22,
+    "published": true,
+    "createdAt": "2026-12-22T11:59:18.000Z",
+    "updatedAt": "2026-12-22T11:59:18.000Z",
+    "title": "Sophos Firewall Technician",
+    "type": "Certification",
+    "issuer": "Sophos",
+    "year": "",
+    "image": "/static/img/awards/sophos-firewall-technician.webp",
+    "description": ""
+   },
+   {
+    "id": "bc8f80c4452199ac",
+    "order": 23,
+    "published": true,
+    "createdAt": "2026-12-22T11:59:18.000Z",
+    "updatedAt": "2026-12-22T11:59:18.000Z",
+    "title": "Detection and Response Engineer",
+    "type": "Certification",
+    "issuer": "Sophos",
+    "year": "",
+    "image": "/static/img/awards/detection-and-response-engineer.webp",
+    "description": ""
+   },
+   {
+    "id": "69a91705c4d43b9b",
+    "order": 24,
+    "published": true,
+    "createdAt": "2026-12-22T11:59:18.000Z",
+    "updatedAt": "2026-12-22T11:59:18.000Z",
+    "title": "Workspace Protection Engineer",
+    "type": "Certification",
+    "issuer": "Sophos",
+    "year": "",
+    "image": "/static/img/awards/workspace-protection-engineer.webp",
+    "description": ""
+   },
+   {
+    "id": "3ba430a5171d24ff",
+    "order": 25,
+    "published": true,
+    "createdAt": "2026-12-22T11:59:18.000Z",
+    "updatedAt": "2026-12-22T11:59:18.000Z",
+    "title": "Palo Alto Networks PCNSE",
+    "type": "Certification",
+    "issuer": "Palo Alto Networks",
+    "year": "",
+    "image": "/static/img/awards/palo-alto-networks-pcnse.webp",
+    "description": ""
+   },
+   {
+    "id": "906ce56f25719fba",
+    "order": 26,
+    "published": true,
+    "createdAt": "2026-12-22T11:59:18.000Z",
+    "updatedAt": "2026-12-22T11:59:18.000Z",
+    "title": "Certified Ethical Hacker (CEH)",
+    "type": "Certification",
+    "issuer": "",
+    "year": "",
+    "image": "/static/img/awards/certified-ethical-hacker-ceh.webp",
+    "description": ""
+   },
+   {
+    "id": "4b8128d18f212b4a",
+    "order": 27,
+    "published": true,
+    "createdAt": "2026-12-22T11:59:18.000Z",
+    "updatedAt": "2026-12-22T11:59:18.000Z",
+    "title": "Cisco CCNA",
+    "type": "Certification",
+    "issuer": "Cisco",
+    "year": "",
+    "image": "/static/img/awards/cisco-ccna.webp",
+    "description": ""
+   },
+   {
+    "id": "a11da4b0e4a9c936",
+    "order": 28,
+    "published": true,
+    "createdAt": "2026-12-22T11:59:18.000Z",
+    "updatedAt": "2026-12-22T11:59:18.000Z",
+    "title": "Seceon Certified Professional",
+    "type": "Certification",
+    "issuer": "Seceon",
+    "year": "",
+    "image": "/static/img/partners/seceon.png",
+    "description": ""
+   },
+   {
+    "id": "b1ae3f4fb4a5aa41",
+    "order": 29,
+    "published": true,
+    "createdAt": "2026-12-22T11:59:18.000Z",
+    "updatedAt": "2026-12-22T11:59:18.000Z",
+    "title": "ManageEngine Specialist",
+    "type": "Certification",
+    "issuer": "ManageEngine",
+    "year": "",
+    "image": "/static/img/partners/manageengine.png",
+    "description": ""
+   },
+   {
+    "id": "zoho-authorised-partner",
+    "order": 30,
+    "published": true,
+    "createdAt": "2026-12-30T10:31:34.818Z",
+    "updatedAt": "2026-12-30T10:31:34.818Z",
+    "title": "Authorised Zoho Partner",
+    "type": "Certification",
+    "issuer": "Zoho",
+    "year": "",
+    "image": "/static/img/partners/zoho.svg",
+    "description": "Authorised Zoho partner delivering consulting, implementation, migration, integration and support."
+   }
+  ],
+  "careers": [
+   {
+    "id": "c5778a4d1e26545e",
+    "order": 1,
+    "published": true,
+    "createdAt": "2026-12-28T09:36:29.203Z",
+    "updatedAt": "2026-12-28T09:36:29.203Z",
+    "title": "Inside Sales Executive",
+    "department": "Sales",
+    "location": "Hyderabad",
+    "type": "Full-time",
+    "experience": "2+ years",
+    "description": "Follow enquiries, contact prospects, confirm opportunities and support existing accounts. Prepare techno-commercial proposals with colleagues and work with channel partners.",
+    "requirements": [
+     "Bachelor's degree or equivalent",
+     "At least two years of relevant experience",
+     "Clear communication and confidence with MS Office",
+     "Organised, helpful approach with business customers"
+    ]
+   },
+   {
+    "id": "e112e2d5b39ef691",
+    "order": 2,
+    "published": true,
+    "createdAt": "2026-12-28T09:36:29.203Z",
+    "updatedAt": "2026-12-28T09:36:29.203Z",
+    "title": "Business Development Executive",
+    "department": "Sales",
+    "location": "Hyderabad",
+    "type": "Full-time",
+    "experience": "0–2 years (Freshers welcome)",
+    "description": "Find new customers, visit sites, present solutions, prepare proposals and support the sale through delivery.",
+    "requirements": [
+     "MBA in business administration, marketing or a related field",
+     "Open to freshers and up to two years of B2B sales experience",
+     "Basic knowledge of networking, cybersecurity and IT infrastructure",
+     "Strong communication and planning skills"
+    ]
+   }
+  ],
+  "partners": [
+   {
+    "id": "962c58ae04ddabb6",
+    "order": 1,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-21T19:10:44.946Z",
+    "name": "Sophos",
+    "logo": "/static/img/partners/sophos.svg",
+    "url": "",
+    "showOnHomepage": true,
+    "homeOrder": 1
+   },
+   {
+    "id": "f6f1831eca82df1d",
+    "order": 2,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-21T19:10:44.946Z",
+    "name": "HPE Aruba Networking",
+    "logo": "/static/img/partners/aruba.svg",
+    "url": "",
+    "showOnHomepage": true,
+    "homeOrder": 2
+   },
+   {
+    "id": "101cc548ad57237a",
+    "order": 3,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-21T19:10:44.946Z",
+    "name": "Nutanix",
+    "logo": "/static/img/partners/nutanix.svg",
+    "url": "",
+    "showOnHomepage": true,
+    "homeOrder": 7
+   },
+   {
+    "id": "5fcef5a11935fea2",
+    "order": 4,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-21T19:10:44.946Z",
+    "name": "Veeam",
+    "logo": "/static/img/partners/veeam.svg",
+    "url": "",
+    "showOnHomepage": true,
+    "homeOrder": 12
+   },
+   {
+    "id": "424c84a1e0151f87",
+    "order": 6,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-21T19:10:44.946Z",
+    "name": "Tenable",
+    "logo": "/static/img/partners/tenable.svg",
+    "url": "",
+    "showOnHomepage": true,
+    "homeOrder": 14
+   },
+   {
+    "id": "b8afea1ca66e8f5c",
+    "order": 7,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-21T19:10:44.946Z",
+    "name": "Hewlett Packard Enterprise",
+    "logo": "/static/img/partners/hpe.svg",
+    "url": "",
+    "showOnHomepage": true,
+    "homeOrder": 6
+   },
+   {
+    "id": "b26858bc4d4bc5d7",
+    "order": 5,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-21T19:10:44.946Z",
+    "name": "Zoho",
+    "logo": "/static/img/partners/zoho.svg",
+    "url": "",
+    "showOnHomepage": true,
+    "homeOrder": 13
+   },
+   {
+    "id": "753221e8f5d21173",
+    "order": 8,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-21T19:10:44.946Z",
+    "name": "Seceon",
+    "logo": "/static/img/partners/seceon.png",
+    "url": "",
+    "showOnHomepage": false,
+    "homeOrder": 99
+   },
+   {
+    "id": "daaca6fe9a367c67",
+    "order": 9,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-21T19:10:44.946Z",
+    "name": "K7 Security",
+    "logo": "/static/img/partners/k7.png",
+    "url": "",
+    "showOnHomepage": false,
+    "homeOrder": 99
+   },
+   {
+    "id": "04f922739a81b67c",
+    "order": 10,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-21T19:10:44.946Z",
+    "name": "PeopleLink",
+    "logo": "/static/img/partners/peoplelink.png",
+    "url": "",
+    "showOnHomepage": false,
+    "homeOrder": 99
+   },
+   {
+    "id": "5b3cfef73f5860a5",
+    "order": 11,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-21T19:10:44.946Z",
+    "name": "HP",
+    "logo": "/static/img/partners/hp.svg",
+    "url": "",
+    "showOnHomepage": true,
+    "homeOrder": 11
+   },
+   {
+    "id": "0c123fc97e38ff4d",
+    "order": 12,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-21T19:10:44.946Z",
+    "name": "Lenovo",
+    "logo": "/static/img/partners/lenovo.svg",
+    "url": "",
+    "showOnHomepage": true,
+    "homeOrder": 10
+   },
+   {
+    "id": "467879e653ae3cf3",
+    "order": 13,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-21T19:10:44.946Z",
+    "name": "Dell Technologies",
+    "logo": "/static/img/partners/dell.svg",
+    "url": "",
+    "showOnHomepage": true,
+    "homeOrder": 9
+   },
+   {
+    "id": "3b3d47baad553306",
+    "order": 14,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-21T19:10:44.946Z",
+    "name": "Motadata",
+    "logo": "/static/img/partners/motadata.svg",
+    "url": "",
+    "showOnHomepage": false,
+    "homeOrder": 99
+   },
+   {
+    "id": "eddf28b2e919907a",
+    "order": 15,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-21T19:10:44.946Z",
+    "name": "Accops",
+    "logo": "/static/img/partners/accops.svg",
+    "url": "",
+    "showOnHomepage": false,
+    "homeOrder": 99
+   },
+   {
+    "id": "77ef6bc45b25ff25",
+    "order": 16,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-21T19:10:44.946Z",
+    "name": "Apple",
+    "logo": "/static/img/partners/apple.svg",
+    "url": "",
+    "showOnHomepage": true,
+    "homeOrder": 18
+   },
+   {
+    "id": "9e4295d91c3c9d3f",
+    "order": 17,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-21T19:10:44.946Z",
+    "name": "Jio",
+    "logo": "/static/img/partners/jio.svg",
+    "url": "",
+    "showOnHomepage": false,
+    "homeOrder": 99
+   },
+   {
+    "id": "edb382b84699cc1e",
+    "order": 18,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-21T19:10:44.946Z",
+    "name": "Safetica",
+    "logo": "/static/img/partners/safetica.svg",
+    "url": "",
+    "showOnHomepage": false,
+    "homeOrder": 99
+   },
+   {
+    "id": "b0758a7e98ea270f",
+    "order": 19,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-21T19:10:44.946Z",
+    "name": "LogRhythm",
+    "logo": "/static/img/partners/logrhythm.svg",
+    "url": "",
+    "showOnHomepage": false,
+    "homeOrder": 99
+   },
+   {
+    "id": "78ccc37e03a51fdb",
+    "order": 20,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-21T19:10:44.946Z",
+    "name": "ManageEngine",
+    "logo": "/static/img/partners/manageengine.png",
+    "url": "",
+    "showOnHomepage": true,
+    "homeOrder": 16
+   },
+   {
+    "id": "4a5d3582a3b69240",
+    "order": 21,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-21T19:10:44.946Z",
+    "name": "Microsoft 365",
+    "logo": "/static/img/partners/m365.svg",
+    "url": "",
+    "showOnHomepage": true,
+    "homeOrder": 4
+   },
+   {
+    "id": "ab791ed025ef6d05",
+    "order": 22,
+    "published": true,
+    "createdAt": "2026-12-23T08:56:46.797Z",
+    "updatedAt": "2026-12-23T09:08:53.809Z",
+    "name": "Microsoft Azure",
+    "logo": "/static/img/partners/azure.svg",
+    "url": "",
+    "showOnHomepage": true,
+    "homeOrder": 5
+   },
+   {
+    "id": "1e7a0da8c5fb97e0",
+    "order": 23,
+    "published": true,
+    "createdAt": "2026-12-23T08:56:46.797Z",
+    "updatedAt": "2026-12-23T09:08:53.810Z",
+    "name": "42Gears",
+    "logo": "/static/img/partners/42gears.png",
+    "url": "",
+    "showOnHomepage": false,
+    "homeOrder": 99
+   },
+   {
+    "id": "3f8eff2f5f2fd1f6",
+    "order": 24,
+    "published": true,
+    "createdAt": "2026-12-23T08:56:46.797Z",
+    "updatedAt": "2026-12-23T09:08:53.810Z",
+    "name": "Arcon",
+    "logo": "/static/img/partners/arcon.png",
+    "url": "",
+    "showOnHomepage": false,
+    "homeOrder": 99
+   },
+   {
+    "id": "42dedee57c15ee99",
+    "order": 25,
+    "published": true,
+    "createdAt": "2026-12-23T08:56:46.797Z",
+    "updatedAt": "2026-12-23T09:08:53.810Z",
+    "name": "Cymmetri",
+    "logo": "/static/img/partners/cymmetri.svg",
+    "url": "",
+    "showOnHomepage": false,
+    "homeOrder": 99
+   },
+   {
+    "id": "3253cc7dcd89882d",
+    "order": 26,
+    "published": true,
+    "createdAt": "2026-12-23T08:56:46.797Z",
+    "updatedAt": "2026-12-23T09:08:53.810Z",
+    "name": "GFI Software",
+    "logo": "/static/img/partners/gfi.png",
+    "url": "",
+    "showOnHomepage": false,
+    "homeOrder": 99
+   },
+   {
+    "id": "c6e7ef4fb3eb6466",
+    "order": 27,
+    "published": true,
+    "createdAt": "2026-12-23T08:56:46.797Z",
+    "updatedAt": "2026-12-23T09:08:53.810Z",
+    "name": "Poly",
+    "logo": "/static/img/partners/poly.svg",
+    "url": "",
+    "showOnHomepage": false,
+    "homeOrder": 99
+   },
+   {
+    "id": "1d2e3dbebe37e0ea",
+    "order": 28,
+    "published": true,
+    "createdAt": "2026-12-23T08:56:46.797Z",
+    "updatedAt": "2026-12-23T09:08:53.810Z",
+    "name": "Palo Alto Networks",
+    "logo": "/static/img/partners/paloalto.svg",
+    "url": "",
+    "showOnHomepage": true,
+    "homeOrder": 3
+   },
+   {
+    "id": "6c9ac9dd13200e93",
+    "order": 29,
+    "published": true,
+    "createdAt": "2026-12-23T08:56:46.797Z",
+    "updatedAt": "2026-12-23T09:08:53.810Z",
+    "name": "Forcepoint",
+    "logo": "/static/img/partners/forcepoint.svg",
+    "url": "",
+    "showOnHomepage": true,
+    "homeOrder": 15
+   },
+   {
+    "id": "9086bd2c09e84fb4",
+    "order": 30,
+    "published": true,
+    "createdAt": "2026-12-23T08:56:46.797Z",
+    "updatedAt": "2026-12-23T09:08:53.810Z",
+    "name": "VMware by Broadcom",
+    "logo": "/static/img/partners/vmware.svg",
+    "url": "",
+    "showOnHomepage": true,
+    "homeOrder": 8
+   },
+   {
+    "id": "5586f53137ba31da",
+    "order": 31,
+    "published": true,
+    "createdAt": "2026-12-23T08:56:46.797Z",
+    "updatedAt": "2026-12-23T09:08:53.810Z",
+    "name": "SolarWinds",
+    "logo": "/static/img/partners/solarwinds.png",
+    "url": "",
+    "showOnHomepage": true,
+    "homeOrder": 17
+   },
+   {
+    "id": "004360b3b16dcf3a",
+    "order": 32,
+    "published": true,
+    "createdAt": "2026-12-23T08:56:46.797Z",
+    "updatedAt": "2026-12-23T09:08:53.810Z",
+    "name": "Sify",
+    "logo": "/static/img/partners/sify.png",
+    "url": "",
+    "showOnHomepage": false,
+    "homeOrder": 99
+   },
+   {
+    "id": "d530c1a829242414",
+    "order": 33,
+    "published": true,
+    "createdAt": "2026-12-23T08:56:46.797Z",
+    "updatedAt": "2026-12-23T09:08:53.810Z",
+    "name": "Everest IMS",
+    "logo": "/static/img/partners/everest.svg",
+    "url": "",
+    "showOnHomepage": false,
+    "homeOrder": 99
+   },
+   {
+    "id": "84183e1d8386f897",
+    "order": 34,
+    "published": true,
+    "createdAt": "2026-12-23T08:56:46.797Z",
+    "updatedAt": "2026-12-23T09:15:23.388Z",
+    "name": "greytHR",
+    "logo": "/static/img/partners/greythr.svg",
+    "url": "",
+    "showOnHomepage": false,
+    "homeOrder": 99
+   }
+  ],
+  "certifications": [
+   {
+    "id": "c85f209be5bbe5d1",
+    "order": 1,
+    "published": true,
+    "createdAt": "2026-12-28T09:36:29.203Z",
+    "updatedAt": "2026-12-28T09:36:29.203Z",
+    "brand": "Sophos",
+    "title": "Sophos Certification Training",
+    "description": "Training for Sophos engineers and security architects covering firewall and endpoint deployment, policy, reports and troubleshooting.",
+    "topics": [
+     "Firewall and endpoint deployment",
+     "Policy design and administration",
+     "Reports and visibility",
+     "Practical troubleshooting"
+    ],
+    "duration": "Confirmed on enquiry",
+    "mode": "Classroom / Private session",
+    "fee": "",
+    "logo": ""
+   },
+   {
+    "id": "f0883e65b2cd843c",
+    "order": 2,
+    "published": true,
+    "createdAt": "2026-12-28T09:36:29.203Z",
+    "updatedAt": "2026-12-28T09:36:29.203Z",
+    "brand": "HPE Aruba Networking",
+    "title": "HPE Aruba Networking Training",
+    "description": "Aruba training covering campus wireless, access switching and core networking at suitable experience levels.",
+    "topics": [
+     "Campus wireless design and setup",
+     "Access and core switching",
+     "Monitoring and operations",
+     "Hands-on fault finding"
+    ],
+    "duration": "Confirmed on enquiry",
+    "mode": "Classroom / Private session",
+    "fee": "",
+    "logo": ""
+   },
+   {
+    "id": "510e6de7c9a4e960",
+    "order": 3,
+    "published": true,
+    "createdAt": "2026-12-28T09:36:29.203Z",
+    "updatedAt": "2026-12-28T09:36:29.203Z",
+    "brand": "Nutanix",
+    "title": "Nutanix Certification Training",
+    "description": "Training for infrastructure and data centre teams working with hyperconverged clusters, virtualisation, storage and recovery.",
+    "topics": [
+     "Cluster deployment and capacity",
+     "Virtual machines and storage",
+     "Updates and monitoring",
+     "Recovery operations"
+    ],
+    "duration": "Confirmed on enquiry",
+    "mode": "Classroom / Private session",
+    "fee": "",
+    "logo": ""
+   },
+   {
+    "id": "e07c4f355ce9b4c4",
+    "order": 4,
+    "published": true,
+    "createdAt": "2026-12-28T09:36:29.203Z",
+    "updatedAt": "2026-12-28T09:36:29.203Z",
+    "brand": "Qualys",
+    "title": "Qualys Vulnerability Management Training",
+    "description": "Training for security analysts, auditors and IT staff on asset discovery, vulnerability scanning, prioritisation and repair.",
+    "topics": [
+     "Asset discovery and ownership",
+     "Safe vulnerability scanning",
+     "Risk prioritisation",
+     "Follow-up verification checks"
+    ],
+    "duration": "Confirmed on enquiry",
+    "mode": "Classroom / Private session",
+    "fee": "",
+    "logo": ""
+   }
+  ],
+  "insights": [
+   {
+    "id": "ce92f0dcacb491c4",
+    "order": 1,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-28T09:36:29.203Z",
+    "slug": "securing-hybrid-work-a-practical-workshop",
+    "date": "2026-07-24",
+    "image": "",
+    "body": "Trace Network took part in the Sophos Partner Experience in Hyderabad on 24 July 2026. The event brought partners and technology professionals together to discuss firewall, endpoint, email and MDR developments for Indian businesses.",
+    "registerUrl": "",
+    "type": "events",
+    "title": "Sophos Partner Experience 2026",
+    "meta": "Event · 24 July 2026",
+    "art": "shield",
+    "excerpt": "Trace Network took part in the Sophos Partner Experience in Hyderabad on 24 July 2026 to share knowledge and discuss cybersecurity developments."
+   },
+   {
+    "id": "f9713533d2618fb6",
+    "order": 2,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-28T09:36:29.203Z",
+    "slug": "zero-trust-networking-in-practice",
+    "date": "2026-04-16",
+    "image": "",
+    "body": "Nutanix Connect took place in Hyderabad on 16 April 2026. IT leaders and technology professionals discussed hybrid cloud, predictable upgrades and reducing separate management tools through assessment, proof of concept and migration.",
+    "registerUrl": "",
+    "type": "events",
+    "title": "Nutanix Connect 2026",
+    "meta": "Event · 16 April 2026",
+    "art": "topo",
+    "excerpt": "Nutanix Connect took place in Hyderabad on 16 April 2026, focusing on hybrid cloud, simpler operations and workload-driven infrastructure planning."
+   },
+   {
+    "id": "6ebc85c7a86df630",
+    "order": 3,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-28T09:36:29.203Z",
+    "slug": "backup-and-recovery-readiness-clinic",
+    "date": "2025-01-01",
+    "image": "",
+    "body": "Trace Network hosts and joins technical workshops, customer events and industry meetings including Digital Nexus, Edutech Connect, the Sophos Technical Workshop and Sophos MDR Experience Roadshow in 2024, plus Edu-Tech and DIGI Government Connect in 2025.",
+    "registerUrl": "",
+    "type": "events",
+    "title": "Technology Workshops & Industry Events",
+    "meta": "Events · 2024–2025",
+    "art": "rack",
+    "excerpt": "Highlights from Digital Nexus, Edutech Connect, Sophos Technical Workshop, Sophos MDR Experience Roadshow 2024, Edu-Tech and DIGI Government Connect 2025."
+   },
+   {
+    "id": "c6a6f9ebbd42e6dc",
+    "order": 4,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-21T19:10:44.946Z",
+    "slug": "what-a-vapt-engagement-looks-like-step-by-step",
+    "date": "",
+    "image": "",
+    "body": "",
+    "registerUrl": "",
+    "type": "blogs",
+    "title": "What a VAPT engagement looks like, step by step",
+    "meta": "Security",
+    "art": "radar",
+    "excerpt": "From scoping to retest: what to expect when you commission vulnerability assessment and penetration testing.",
+    "services": [
+     "Cybersecurity"
+    ]
+   },
+   {
+    "id": "16c333238ea31029",
+    "order": 5,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-21T19:10:44.946Z",
+    "slug": "choosing-between-hci-and-a-traditional-three-tier-stack",
+    "date": "",
+    "image": "",
+    "body": "",
+    "registerUrl": "",
+    "type": "blogs",
+    "title": "Choosing between HCI and a traditional three-tier stack",
+    "meta": "Infrastructure",
+    "art": "rack",
+    "excerpt": "The trade-offs in cost, scale and operations between hyperconverged and three-tier infrastructure.",
+    "services": [
+     "Cloud & Infrastructure"
+    ]
+   },
+   {
+    "id": "5b2118e61cd35978",
+    "order": 6,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-21T19:10:44.946Z",
+    "slug": "five-signs-your-wi-fi-needs-a-redesign",
+    "date": "",
+    "image": "",
+    "body": "",
+    "registerUrl": "",
+    "type": "blogs",
+    "title": "Five signs your Wi-Fi needs a redesign",
+    "meta": "Networking",
+    "art": "topo",
+    "excerpt": "Dead zones, roaming drops and slow peaks: the signals that a wireless refresh is due.",
+    "services": [
+     "Networking"
+    ]
+   },
+   {
+    "id": "c1d4318730e1ea1d",
+    "order": 7,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-28T09:36:29.203Z",
+    "slug": "partner-and-certification-updates",
+    "date": "2025-06-01",
+    "image": "",
+    "body": "Sophos and technology publications including CRN India, VARINDIA, CXOToday, Digital Terminal and APN News covered the 2025 India & SAARC partner awards, recognising Trace Network & Engineering for integrated security, MDR, customer protection and growth from April 2024 to March 2025.",
+    "registerUrl": "",
+    "type": "news",
+    "title": "Sophos Award News and Media Coverage",
+    "meta": "News · 2025 Awards",
+    "art": "globe",
+    "excerpt": "CRN India, VARINDIA, CXOToday, Digital Terminal and APN News reported Trace Network & Engineering as Sophos Partner of the Year 2025 (India & SAARC)."
+   },
+   {
+    "id": "3a361823e738a63d",
+    "order": 8,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-28T09:36:29.203Z",
+    "slug": "team-and-office-announcements",
+    "date": "2025-01-15",
+    "image": "",
+    "body": "Trace Network has grown into a team of more than 80 people including 20+ certified technical experts across offices in Hyderabad, Bengaluru, Chennai, Vijayawada and Visakhapatnam. Employee development includes mentoring, SOC and NOC labs, weekly town halls, quarterly well-being days and an annual learning allowance.",
+    "registerUrl": "",
+    "type": "news",
+    "title": "Five Offices Across India & Team Culture",
+    "meta": "Company news",
+    "art": "neural",
+    "excerpt": "80+ people across Hyderabad, Bengaluru, Chennai, Vijayawada and Visakhapatnam with weekly town halls, SOC/NOC labs and an annual learning allowance."
+   },
+   {
+    "id": "e1ede0aaafc52119",
+    "order": 9,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-28T09:36:29.203Z",
+    "slug": "launches-and-customer-milestones",
+    "date": "2025-03-01",
+    "image": "",
+    "body": "Founded in 2005 by Suresh Babu Nissankara, Trace Network & Engineering serves enterprises and institutions with 40+ technology manufacturers, ISO 27001-certified processes, over 1,000 Sophos deployments and 15+ certified Sophos engineers.",
+    "registerUrl": "",
+    "type": "news",
+    "title": "1,000+ Sophos Deployments Since 2005",
+    "meta": "Milestones",
+    "art": "chip",
+    "excerpt": "In business since 2005 serving enterprises and institutions with 40+ technology manufacturers, ISO 27001-certified processes and over 1,000 Sophos deployments."
+   },
+   {
+    "id": "933e74d1d928aa8a",
+    "order": 10,
+    "published": true,
+    "type": "blogs",
+    "title": "Zoho One in 2027: Is It Right for Your Business, and Where Do You Start?",
+    "slug": "zoho-one-business-guide",
+    "meta": "Zoho One · Guide",
+    "date": "2026-12-17",
+    "art": "topo",
+    "image": "",
+    "excerpt": "Zoho One puts more than 50 business apps under one subscription. Here is how the licensing works, when it makes sense, and how to roll it out without overwhelming your team.",
+    "body": "Most growing businesses don't choose a messy software stack. They add a CRM, then an accounting tool, then a helpdesk, and one day someone is copying the same customer details into four systems.\n\nZoho One is designed to fix that. One suite covers more than 50 applications, including sales, finance, HR, support and projects. The harder questions are whether you need all of it, and what to switch on first. yourstory\n\nWhat has changed\n\nZoho redesigned the suite in November 2025. Navigation now revolves around Spaces, which sort apps into personal, organisation and department views. For users, that means less hunting through a long list of apps. analyticsindiamag\n\nZia, Zoho's AI assistant, also plays a bigger role. Ask it a question and it can draw on Zoho apps as well as outside tools such as Google Workspace. Its answers will only be as good as your data, so clean records matter more than ever. itbrief\n\nHow the licensing works\n\nThere are two main ways to buy the full suite.\n\nAll Employee pricing has the lower rate per person, but everyone in the organisation needs a licence. zoho\n\nFlexible User pricing costs more per person, but you choose how many licences to buy. zoho\n\nAs a rule of thumb, the balance tips towards All Employee once roughly 41% to 42% of your workforce needs access. Rates vary by region and billing cycle, so confirm the current price before you budget. cloudwards\n\nWhen Zoho One makes sense\n\nIt is usually a good fit if you:\n\nneed three or more Zoho apps across different departments\nre-enter the same data in several tools\nwant one place to manage users and access\n\nIt may be too much if only one team needs one app. In that case, a standalone product such as Zoho CRM or Zoho Books could be the better buy.\n\nA five-step rollout\n\nMap your processes first. Write down how a lead becomes an invoice, and mark each point where work slows down or data is retyped.\nStart with two or three apps. CRM, Books and Desk are a common core. Leave the rest until these are working well.\nClean your data before you move it. Remove duplicates, agree on field names and archive what you no longer need.\nSet roles and permissions early. Decide who can view, edit and export records before you invite the whole team.\nTrain by role. A salesperson needs to know their daily workflow, not every feature. Name one internal owner for questions, and review usage after 30 days.\n\nThe mistake to avoid\n\nThe most common trap is switching on everything at once because it is included. People get overwhelmed and return to their spreadsheets. Solve one real problem, let the team feel the difference, then add the next app.\n\nReady to plan your rollout?\n\nZoho One works best when it is built around how your business already runs. If you would like help choosing the right apps, licences and rollout order, get in touch with our team.",
+    "registerUrl": "",
+    "seoTitle": "",
+    "seoDescription": "",
+    "createdAt": "2026-12-28T04:24:48.070Z",
+    "updatedAt": "2026-12-28T04:24:48.070Z",
+    "services": [
+     "Zoho"
+    ]
+   }
+  ],
+  "zohoServices": [
+   {
+    "id": "286fc0ff25d7eae5",
+    "order": 1,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-21T19:10:44.946Z",
+    "name": "Zoho Consulting",
+    "icon": "compass",
+    "description": "Understand your business first, then choose and shape the right Zoho applications around it.",
+    "points": [
+     "Business requirement analysis",
+     "Application selection",
+     "Business process optimization",
+     "Digital transformation consulting"
+    ]
+   },
+   {
+    "id": "f1657b1176b31687",
+    "order": 2,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-21T19:10:44.946Z",
+    "name": "Zoho Implementation",
+    "icon": "gear",
+    "description": "Set up, configure and roll out Zoho applications so teams can start work on day one.",
+    "points": [
+     "Application setup and configuration",
+     "User and role management",
+     "Workflow configuration",
+     "End-to-end deployment"
+    ]
+   },
+   {
+    "id": "2b9322d033fb79e3",
+    "order": 3,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-21T19:10:44.946Z",
+    "name": "Zoho Customization",
+    "icon": "sliders",
+    "description": "Tailor Zoho to the way you work, from fields and layouts to fully custom apps.",
+    "points": [
+     "Custom modules and fields",
+     "Custom dashboards",
+     "Blueprint configuration",
+     "Deluge scripting",
+     "Custom business applications"
+    ]
+   },
+   {
+    "id": "d02340fa8a4be3ed",
+    "order": 4,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-21T19:10:44.946Z",
+    "name": "Zoho Integration",
+    "icon": "plug",
+    "description": "Connect Zoho applications with each other and with the systems you already use.",
+    "points": [
+     "Integration between Zoho applications",
+     "Third-party application integration",
+     "REST API integration",
+     "Data synchronization"
+    ]
+   },
+   {
+    "id": "8df038b5b7254fb7",
+    "order": 5,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-21T19:10:44.946Z",
+    "name": "Zoho Migration",
+    "icon": "db",
+    "description": "Move data and processes from existing applications into Zoho safely and accurately.",
+    "points": [
+     "Migration from existing business applications",
+     "Data mapping and validation",
+     "Legacy system migration"
+    ]
+   },
+   {
+    "id": "b55ab20fc584744a",
+    "order": 6,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-21T19:10:44.946Z",
+    "name": "Zoho Automation",
+    "icon": "zap",
+    "description": "Remove repetitive work with rules, approvals and automated hand-offs.",
+    "points": [
+     "Workflow automation",
+     "Approval processes",
+     "Automated notifications",
+     "Business process automation"
+    ]
+   },
+   {
+    "id": "2d7bbd2eab233abb",
+    "order": 8,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-21T19:10:44.946Z",
+    "name": "Zoho Support & Maintenance",
+    "icon": "life",
+    "description": "Keep your Zoho environment healthy, optimised and well adopted after go-live.",
+    "points": [
+     "Technical support",
+     "Troubleshooting",
+     "Application optimization",
+     "User training",
+     "Ongoing maintenance"
+    ]
+   },
+   {
+    "id": "58db7341635743e2",
+    "order": 7,
+    "published": true,
+    "createdAt": "2026-12-23T09:26:39.000Z",
+    "updatedAt": "2026-12-23T09:26:39.000Z",
+    "name": "Zoho Training",
+    "icon": "grad",
+    "description": "Role-based training and user guides, so your teams are comfortable with the new way of working.",
+    "points": [
+     "Role-based training",
+     "User guides",
+     "Early-life support after go-live"
+    ]
+   }
+  ],
+  "zohoApps": [
+   {
+    "id": "fe29b60be88dbf31",
+    "order": 1,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-21T19:10:44.946Z",
+    "name": "Zoho CRM",
+    "abbreviation": "CRM",
+    "category": "Sales & Marketing",
+    "color": "#E42527",
+    "description": "Manage leads, deals and customer relationships across the whole sales cycle.",
+    "features": [
+     "Lead, contact and deal pipelines",
+     "Sales workflows and assignment rules",
+     "Reports, dashboards and forecasting"
+    ],
+    "benefits": [
+     "One view of every lead and customer",
+     "Faster follow-ups through automation"
+    ]
+   },
+   {
+    "id": "ea42dd1af21c9f2a",
+    "order": 2,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-21T19:10:44.946Z",
+    "name": "Zoho Campaigns",
+    "abbreviation": "CA",
+    "category": "Sales & Marketing",
+    "color": "#E42527",
+    "description": "Design, send and track email marketing campaigns.",
+    "features": [
+     "Email templates and editor",
+     "Audience lists and segmentation",
+     "Campaign performance reports"
+    ],
+    "benefits": [
+     "One view of every lead and customer",
+     "Faster follow-ups through automation"
+    ]
+   },
+   {
+    "id": "230572b4a46ed028",
+    "order": 3,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-21T19:10:44.946Z",
+    "name": "Zoho SalesIQ",
+    "abbreviation": "SQ",
+    "category": "Sales & Marketing",
+    "color": "#E42527",
+    "description": "Live chat and visitor tracking to engage website visitors in real time.",
+    "features": [
+     "Live chat and chatbots",
+     "Website visitor tracking",
+     "Lead scoring"
+    ],
+    "benefits": [
+     "One view of every lead and customer",
+     "Faster follow-ups through automation"
+    ]
+   },
+   {
+    "id": "0748608f2b22532b",
+    "order": 4,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-21T19:10:44.946Z",
+    "name": "Zoho Forms",
+    "abbreviation": "FO",
+    "category": "Sales & Marketing",
+    "color": "#E42527",
+    "description": "Build online forms to collect data and route it into your workflows.",
+    "features": [
+     "Drag-and-drop form builder",
+     "Approvals and conditional logic",
+     "Push entries into CRM and other apps"
+    ],
+    "benefits": [
+     "One view of every lead and customer",
+     "Faster follow-ups through automation"
+    ]
+   },
+   {
+    "id": "de7718894b46fef6",
+    "order": 5,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-21T19:10:44.946Z",
+    "name": "Zoho Desk",
+    "abbreviation": "DE",
+    "category": "Customer Support",
+    "color": "#089949",
+    "description": "Help desk software to manage customer tickets across channels.",
+    "features": [
+     "Multichannel ticketing",
+     "SLAs, assignment and automation",
+     "Knowledge base and self-service portal"
+    ],
+    "benefits": [
+     "Faster, more consistent responses",
+     "Full customer context for every agent"
+    ]
+   },
+   {
+    "id": "52065d2d9b189d78",
+    "order": 6,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-21T19:10:44.946Z",
+    "name": "Zoho Assist",
+    "abbreviation": "AS",
+    "category": "Customer Support",
+    "color": "#089949",
+    "description": "Remote support and unattended access for customers and staff devices.",
+    "features": [
+     "Remote support sessions",
+     "Unattended device access",
+     "Session logs and reports"
+    ],
+    "benefits": [
+     "Faster, more consistent responses",
+     "Full customer context for every agent"
+    ]
+   },
+   {
+    "id": "2a8547b81c3afec2",
+    "order": 7,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-21T19:10:44.946Z",
+    "name": "Zoho Books",
+    "abbreviation": "BO",
+    "category": "Finance & Inventory",
+    "color": "#226DB4",
+    "description": "Online accounting for invoicing, expenses, banking and financial reporting.",
+    "features": [
+     "Invoices, quotes and payments",
+     "Bank feeds and reconciliation",
+     "Financial statements and reports"
+    ],
+    "benefits": [
+     "Accurate books with less manual entry",
+     "Stock and invoices that stay in sync"
+    ]
+   },
+   {
+    "id": "a03865ce9f40f32a",
+    "order": 8,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-21T19:10:44.946Z",
+    "name": "Zoho Inventory",
+    "abbreviation": "IN",
+    "category": "Finance & Inventory",
+    "color": "#226DB4",
+    "description": "Track stock, orders and fulfilment across warehouses and sales channels.",
+    "features": [
+     "Multi-warehouse stock control",
+     "Sales and purchase orders",
+     "Serial and batch tracking"
+    ],
+    "benefits": [
+     "Accurate books with less manual entry",
+     "Stock and invoices that stay in sync"
+    ]
+   },
+   {
+    "id": "a5e2f86aa174f52d",
+    "order": 9,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-21T19:10:44.946Z",
+    "name": "Zoho Expense",
+    "abbreviation": "EX",
+    "category": "Finance & Inventory",
+    "color": "#226DB4",
+    "description": "Capture receipts, manage expense reports and reimburse employees.",
+    "features": [
+     "Receipt capture",
+     "Policies and approval flows",
+     "Reimbursement tracking"
+    ],
+    "benefits": [
+     "Accurate books with less manual entry",
+     "Stock and invoices that stay in sync"
+    ]
+   },
+   {
+    "id": "f631964d6038805a",
+    "order": 10,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-21T19:10:44.946Z",
+    "name": "Zoho Billing",
+    "abbreviation": "BI",
+    "category": "Finance & Inventory",
+    "color": "#226DB4",
+    "description": "Recurring and subscription billing with automated invoicing.",
+    "features": [
+     "Plans, add-ons and coupons",
+     "Recurring invoices",
+     "Payment reminders and dunning"
+    ],
+    "benefits": [
+     "Accurate books with less manual entry",
+     "Stock and invoices that stay in sync"
+    ]
+   },
+   {
+    "id": "3c36b182604e9073",
+    "order": 11,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-21T19:10:44.946Z",
+    "name": "Zoho People",
+    "abbreviation": "PE",
+    "category": "Human Resources",
+    "color": "#E8A40C",
+    "description": "HR management for employee records, attendance, leave and performance.",
+    "features": [
+     "Employee database",
+     "Attendance and leave",
+     "Performance and self-service"
+    ],
+    "benefits": [
+     "Less HR paperwork",
+     "Self-service for employees and managers"
+    ]
+   },
+   {
+    "id": "d394828e374eca0f",
+    "order": 12,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-21T19:10:44.946Z",
+    "name": "Zoho Recruit",
+    "abbreviation": "RE",
+    "category": "Human Resources",
+    "color": "#E8A40C",
+    "description": "Applicant tracking to source, screen and hire candidates.",
+    "features": [
+     "Job openings and career pages",
+     "Candidate pipelines",
+     "Interview scheduling"
+    ],
+    "benefits": [
+     "Less HR paperwork",
+     "Self-service for employees and managers"
+    ]
+   },
+   {
+    "id": "b255c4578d69059c",
+    "order": 13,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-21T19:10:44.946Z",
+    "name": "Zoho Payroll",
+    "abbreviation": "PA",
+    "category": "Human Resources",
+    "color": "#E8A40C",
+    "description": "Payroll processing with salary components, payslips and statutory deductions.",
+    "features": [
+     "Salary structures",
+     "Payslips and payouts",
+     "Statutory deductions and reports"
+    ],
+    "benefits": [
+     "Less HR paperwork",
+     "Self-service for employees and managers"
+    ]
+   },
+   {
+    "id": "6881de22d925ecbd",
+    "order": 14,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-21T19:10:44.946Z",
+    "name": "Zoho Creator",
+    "abbreviation": "CR",
+    "category": "Development & Automation",
+    "color": "#226DB4",
+    "description": "Low-code platform to build custom business applications.",
+    "features": [
+     "Drag-and-drop app builder",
+     "Deluge scripting",
+     "Web and mobile apps"
+    ],
+    "benefits": [
+     "Apps built around your exact process",
+     "Data and workflows connected end to end"
+    ]
+   },
+   {
+    "id": "ecab2c8b8938b447",
+    "order": 15,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-21T19:10:44.946Z",
+    "name": "Zoho Flow",
+    "abbreviation": "FL",
+    "category": "Development & Automation",
+    "color": "#226DB4",
+    "description": "Connect apps and automate workflows across Zoho and third-party tools.",
+    "features": [
+     "Pre-built connectors",
+     "Triggers and multi-step flows",
+     "Monitoring and logs"
+    ],
+    "benefits": [
+     "Apps built around your exact process",
+     "Data and workflows connected end to end"
+    ]
+   },
+   {
+    "id": "a327b47428243ae3",
+    "order": 16,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-21T19:10:44.946Z",
+    "name": "Zoho Analytics",
+    "abbreviation": "AN",
+    "category": "Development & Automation",
+    "color": "#226DB4",
+    "description": "Business intelligence: reports and dashboards across your data sources.",
+    "features": [
+     "Data connectors",
+     "Interactive dashboards",
+     "Scheduled and shared reports"
+    ],
+    "benefits": [
+     "Apps built around your exact process",
+     "Data and workflows connected end to end"
+    ]
+   },
+   {
+    "id": "65221c2ed22ed811",
+    "order": 17,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-21T19:10:44.946Z",
+    "name": "Zoho Workplace",
+    "abbreviation": "WP",
+    "category": "Collaboration & Productivity",
+    "color": "#089949",
+    "description": "An integrated suite for email, documents, chat and meetings.",
+    "features": [
+     "Mail, docs and file storage",
+     "Team chat and meetings",
+     "Central administration"
+    ],
+    "benefits": [
+     "Teams working from one secure workspace",
+     "Less time chasing files and updates"
+    ]
+   },
+   {
+    "id": "e5fbe4748a692abb",
+    "order": 18,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-21T19:10:44.946Z",
+    "name": "Zoho Projects",
+    "abbreviation": "PR",
+    "category": "Collaboration & Productivity",
+    "color": "#089949",
+    "description": "Plan, track and deliver projects with tasks, timelines and collaboration.",
+    "features": [
+     "Tasks and milestones",
+     "Gantt charts and timesheets",
+     "Issue tracking"
+    ],
+    "benefits": [
+     "Teams working from one secure workspace",
+     "Less time chasing files and updates"
+    ]
+   },
+   {
+    "id": "669dfa3c1e3595c9",
+    "order": 19,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-21T19:10:44.946Z",
+    "name": "Zoho Mail",
+    "abbreviation": "MA",
+    "category": "Collaboration & Productivity",
+    "color": "#089949",
+    "description": "Secure business email hosting on your own domain.",
+    "features": [
+     "Custom domain email",
+     "Admin controls and policies",
+     "Calendar and contacts"
+    ],
+    "benefits": [
+     "Teams working from one secure workspace",
+     "Less time chasing files and updates"
+    ]
+   },
+   {
+    "id": "38d670f8040b949f",
+    "order": 20,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-21T19:10:44.946Z",
+    "name": "Zoho WorkDrive",
+    "abbreviation": "WD",
+    "category": "Collaboration & Productivity",
+    "color": "#089949",
+    "description": "Team file storage, sharing and collaboration.",
+    "features": [
+     "Team folders",
+     "Granular sharing permissions",
+     "Version history"
+    ],
+    "benefits": [
+     "Teams working from one secure workspace",
+     "Less time chasing files and updates"
+    ]
+   },
+   {
+    "id": "156fdc8c0cbf751c",
+    "order": 21,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-21T19:10:44.946Z",
+    "name": "Zoho One",
+    "abbreviation": "ONE",
+    "category": "Complete Business Management",
+    "color": "#E42527",
+    "description": "Zoho’s suite of business applications brought together under one licence.",
+    "features": [
+     "Sales, finance, HR and operations apps",
+     "Unified administration and single sign-on",
+     "Built-in integrations across apps"
+    ],
+    "benefits": [
+     "One licence across departments",
+     "A connected platform for the whole business"
+    ]
+   }
+  ],
+  "zohoIntegrations": [
+   {
+    "id": "a825e6261a48dae9",
+    "order": 1,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-21T19:10:44.946Z",
+    "appA": "CRM",
+    "appB": "Desk",
+    "description": "Sales sees open tickets on the customer record; support sees deal context."
+   },
+   {
+    "id": "bf9572e9bd990365",
+    "order": 2,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-21T19:10:44.946Z",
+    "appA": "Desk",
+    "appB": "Books",
+    "description": "Billing questions resolved from the ticket, with invoices and payments at hand."
+   },
+   {
+    "id": "e73127a70d9f17b1",
+    "order": 3,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-21T19:10:44.946Z",
+    "appA": "Books",
+    "appB": "Inventory",
+    "description": "Orders, stock levels and invoices stay in sync without re-keying."
+   },
+   {
+    "id": "6ef8f0624e3365cb",
+    "order": 4,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-21T19:10:44.946Z",
+    "appA": "Desk",
+    "appB": "People",
+    "description": "Agent availability and leave inform ticket assignment."
+   },
+   {
+    "id": "ebb102f9d3ff92e4",
+    "order": 5,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-21T19:10:44.946Z",
+    "appA": "CRM",
+    "appB": "Analytics",
+    "description": "Pipeline and revenue data flow straight into live dashboards."
+   },
+   {
+    "id": "a20c836c1f3a4377",
+    "order": 6,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-21T19:10:44.946Z",
+    "appA": "Creator",
+    "appB": "Flow",
+    "description": "Custom apps trigger cross-application workflows automatically."
+   }
+  ],
+  "zohoWhy": [
+   {
+    "id": "fe343b7e3e4972d5",
+    "order": 1,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-21T19:10:44.946Z",
+    "icon": "sliders",
+    "title": "Customized business solutions",
+    "description": "Zoho configured around your processes, not the other way round."
+   },
+   {
+    "id": "deb0481bf80763fe",
+    "order": 2,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-21T19:10:44.946Z",
+    "icon": "layers",
+    "title": "End-to-end implementation",
+    "description": "From requirements to go-live under one accountable team."
+   },
+   {
+    "id": "4b003156bb3b1be7",
+    "order": 3,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-21T19:10:44.946Z",
+    "icon": "plug",
+    "title": "Seamless application integration",
+    "description": "Zoho apps and your existing systems sharing the same data."
+   },
+   {
+    "id": "13cad86e3d6577a3",
+    "order": 4,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-21T19:10:44.946Z",
+    "icon": "zap",
+    "title": "Business process automation",
+    "description": "Approvals, alerts and hand-offs that run themselves."
+   },
+   {
+    "id": "e90471ab7f89cdab",
+    "order": 5,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-21T19:10:44.946Z",
+    "icon": "trend",
+    "title": "Scalable solutions",
+    "description": "Start with one app and extend as teams and needs grow."
+   },
+   {
+    "id": "c19660aab688b846",
+    "order": 6,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-21T19:10:44.946Z",
+    "icon": "life",
+    "title": "Technical support",
+    "description": "Help when something breaks or needs to change."
+   },
+   {
+    "id": "283fecc9cfc71c68",
+    "order": 7,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-21T19:10:44.946Z",
+    "icon": "grad",
+    "title": "User training",
+    "description": "Role-based training so teams adopt the new way of working."
+   }
+  ],
+  "zohoSteps": [
+   {
+    "id": "f328a517653fa70d",
+    "order": 1,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-21T19:10:44.946Z",
+    "name": "Requirement Analysis",
+    "icon": "search",
+    "description": "Workshops with your teams to map current processes, pain points and goals.",
+    "output": "Requirements document"
+   },
+   {
+    "id": "30138539cf3743fd",
+    "order": 2,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-21T19:10:44.946Z",
+    "name": "Solution Design",
+    "icon": "compass",
+    "description": "Choose the right Zoho apps and design modules, workflows and integrations.",
+    "output": "Solution blueprint"
+   },
+   {
+    "id": "2578d37011314685",
+    "order": 3,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-23T09:26:39.000Z",
+    "name": "Setup, Integration & Testing",
+    "icon": "sliders",
+    "description": "Configure and customise your apps, connect Zoho with other systems, migrate your data and test end to end.",
+    "output": "Test sign-off"
+   },
+   {
+    "id": "9390729b9bd4544f",
+    "order": 4,
+    "published": false,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-23T09:26:39.000Z",
+    "name": "Integration & Testing",
+    "icon": "plug",
+    "description": "Connect Zoho and third-party systems, migrate data and test end to end.",
+    "output": "Test sign-off"
+   },
+   {
+    "id": "3d56345fe47496be",
+    "order": 5,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-23T09:26:39.000Z",
+    "name": "Training, Go-Live & Support",
+    "icon": "grad",
+    "description": "Go live with role-based training and user guides, then keep improving with ongoing support.",
+    "output": "Trained users and support plan"
+   },
+   {
+    "id": "9c392199ab12abd9",
+    "order": 6,
+    "published": false,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-23T09:26:39.000Z",
+    "name": "Support & Optimization",
+    "icon": "life",
+    "description": "Ongoing support, enhancements and optimisation as your business grows.",
+    "output": "Support plan"
+   }
+  ],
+  "zohoUseCases": [
+   {
+    "id": "c27b2a8a78a88d4f",
+    "order": 1,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-21T19:10:44.946Z",
+    "name": "IT and Technology",
+    "icon": "cpu",
+    "description": "Track leads through to renewals, run client projects and resolve support tickets in one connected flow.",
+    "apps": [
+     "CRM",
+     "Projects",
+     "Desk"
+    ]
+   },
+   {
+    "id": "c0c515d258ef7d6e",
+    "order": 2,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-21T19:10:44.946Z",
+    "name": "Retail and Distribution",
+    "icon": "store",
+    "description": "Keep orders, stock and invoices in sync across stores, warehouses and online channels.",
+    "apps": [
+     "Inventory",
+     "Books",
+     "CRM"
+    ]
+   },
+   {
+    "id": "b5b7a32e32c49a99",
+    "order": 3,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-21T19:10:44.946Z",
+    "name": "Manufacturing",
+    "icon": "factory",
+    "description": "A custom production-tracking app with automated approvals and dealer order workflows.",
+    "apps": [
+     "Creator",
+     "Inventory",
+     "Flow"
+    ]
+   },
+   {
+    "id": "05bea84dbaa588bb",
+    "order": 4,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-21T19:10:44.946Z",
+    "name": "Healthcare",
+    "icon": "activity",
+    "description": "Manage patient enquiries, appointment follow-ups and staff rosters from one place.",
+    "apps": [
+     "CRM",
+     "Desk",
+     "People"
+    ]
+   },
+   {
+    "id": "72be3e2727a50b5b",
+    "order": 5,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-21T19:10:44.946Z",
+    "name": "Education",
+    "icon": "grad",
+    "description": "Handle admissions enquiries, fee billing and staff records with less paperwork.",
+    "apps": [
+     "CRM",
+     "Billing",
+     "People"
+    ]
+   },
+   {
+    "id": "04eb81d0a2308bc2",
+    "order": 6,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-21T19:10:44.946Z",
+    "name": "Professional Services",
+    "icon": "brief",
+    "description": "Move from proposal to project, timesheet and invoice without re-entering data.",
+    "apps": [
+     "CRM",
+     "Projects",
+     "Books"
+    ]
+   }
+  ],
+  "chatbotRules": [
+   {
+    "id": "69bf2b93c131b88e",
+    "order": 1,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-21T19:10:44.946Z",
+    "keywords": "vapt, pen test, pentest, penetration, vulnerab",
+    "reply": "Our VAPT service covers external, internal and application testing, with remediation guidance and a retest. Want to send an enquiry?"
+   },
+   {
+    "id": "7f29360e23a6b77c",
+    "order": 2,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-21T19:10:44.946Z",
+    "keywords": "train, cert, course, sophos, aruba, nutanix, qualys",
+    "reply": "We offer certification training tracks for Sophos, Aruba, Nutanix and Qualys. See Certification & Training on the homepage for details."
+   },
+   {
+    "id": "4bb768fadf6385fd",
+    "order": 3,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-21T19:10:44.946Z",
+    "keywords": "contact, phone, call, email, address, office, where",
+    "reply": "Call or WhatsApp Trace Network at 90003 14411 or email connect@tracenetwork.in. Offices: Hyderabad (HQ), Bengaluru, Chennai, Vijayawada and Visakhapatnam."
+   },
+   {
+    "id": "09631e1247207426",
+    "order": 4,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-21T19:10:44.946Z",
+    "keywords": "partner, vendor, brand",
+    "reply": "Trace works with vendors including Sophos, HPE Aruba Networking, Nutanix, Veeam, Tenable and Microsoft 365."
+   },
+   {
+    "id": "d2eada203d0c07a5",
+    "order": 5,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-21T19:10:44.946Z",
+    "keywords": "ai, gpu, machine learning, artificial, agent, automation, copilot, generative",
+    "reply": "Our AI Solutions cover AI Infrastructure, AI Cloud, AI Security, AI Labs, AI Automations, AI Agents and Microsoft Copilot implementation."
+   },
+   {
+    "id": "129010895896f24e",
+    "order": 6,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-21T19:10:44.946Z",
+    "keywords": "zoho, crm, books, desk, creator",
+    "reply": "Trace offers Zoho consulting, implementation, customisation, integration, migration, automation and support. Open Zoho Solutions in the menu."
+   },
+   {
+    "id": "4e6ec0d8e8668509",
+    "order": 7,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-21T19:10:44.946Z",
+    "keywords": "price, cost, quote, budget",
+    "reply": "Pricing depends on scope. Share your requirement through the contact form and the team will follow up."
+   },
+   {
+    "id": "2dbc2ae996432a6f",
+    "order": 8,
+    "published": true,
+    "createdAt": "2026-12-21T19:10:44.946Z",
+    "updatedAt": "2026-12-21T19:10:44.946Z",
+    "keywords": "solution, firewall, network, wifi, backup, server",
+    "reply": "Our solutions cover Cybersecurity, Networking, Infrastructure, Visibility and Collaboration. Which area are you exploring?"
+   }
+  ],
+  "offices": [
+   {
+    "id": "office-hyd",
+    "order": 1,
+    "published": true,
+    "createdAt": "2026-12-30T07:06:08.561Z",
+    "updatedAt": "2026-12-30T07:06:08.561Z",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "isHeadOffice": true,
+    "address": "Flat No. 101 and 102, Plot No. 809, Venkoti Building, near 100 Ft Road, Ayyappa Society, Madhapur, Hyderabad, Telangana 500081",
+    "pin": "500081",
+    "phone": "+91 90003 14411",
+    "email": "connect@tracenetwork.in",
+    "hours": "",
+    "mapUrl": "https://maps.app.goo.gl/AmK3hzMGiGkuMDZk9",
+    "image": "",
+    "supports": "Enterprise networking, cybersecurity, cloud, AI and business software."
+   },
+   {
+    "id": "office-blr",
+    "order": 5,
+    "published": true,
+    "createdAt": "2026-12-30T07:06:08.561Z",
+    "updatedAt": "2026-12-30T07:06:08.561Z",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "isHeadOffice": false,
+    "address": "Ground Floor, No. 67, 3rd Main, Chiranjeevi Layout, Hebbal Kempapura, Bengaluru, Karnataka 560024",
+    "pin": "560024",
+    "phone": "+91 90003 14411",
+    "email": "connect@tracenetwork.in",
+    "hours": "",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ground%20Floor%2C%20No.%2067%2C%203rd%20Main%2C%20Chiranjeevi%20Layout%2C%20Hebbal%20Kempapura%2C%20Bengaluru%2C%20Karnataka%20560024",
+    "image": "",
+    "supports": "Technology firms, start-ups, global capability centres and education."
+   },
+   {
+    "id": "office-chn",
+    "order": 4,
+    "published": true,
+    "createdAt": "2026-12-30T07:06:08.561Z",
+    "updatedAt": "2026-12-30T07:06:08.561Z",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "isHeadOffice": false,
+    "address": "No. 158, 2nd Floor, Gulecha Tower, Arcot Road, Vadapalani, Chennai, Tamil Nadu 600026",
+    "pin": "600026",
+    "phone": "+91 90003 14411",
+    "email": "connect@tracenetwork.in",
+    "hours": "",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=No.%20158%2C%202nd%20Floor%2C%20Gulecha%20Tower%2C%20Arcot%20Road%2C%20Vadapalani%2C%20Chennai%2C%20Tamil%20Nadu%20600026",
+    "image": "",
+    "supports": "Manufacturing, finance, healthcare and multi-branch companies."
+   },
+   {
+    "id": "office-vja",
+    "order": 2,
+    "published": true,
+    "createdAt": "2026-12-30T07:06:08.561Z",
+    "updatedAt": "2026-12-30T07:06:08.561Z",
+    "city": "Vijayawada",
+    "state": "Andhra Pradesh",
+    "isHeadOffice": false,
+    "address": "3rd Floor, Sai Towers, Benz Circle, Vijayawada, Andhra Pradesh 520010",
+    "pin": "520010",
+    "phone": "+91 90003 14411",
+    "email": "connect@tracenetwork.in",
+    "hours": "",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=3rd%20Floor%2C%20Sai%20Towers%2C%20Benz%20Circle%2C%20Vijayawada%2C%20Andhra%20Pradesh%20520010",
+    "image": "",
+    "supports": "Schools, colleges, hospitals, public offices, trading and logistics."
+   },
+   {
+    "id": "office-vtz",
+    "order": 3,
+    "published": true,
+    "createdAt": "2026-12-30T07:06:08.561Z",
+    "updatedAt": "2026-12-30T07:06:08.561Z",
+    "city": "Visakhapatnam",
+    "state": "Andhra Pradesh",
+    "isHeadOffice": false,
+    "address": "Door No. 47-9-39/2, Flat Ground B, Sai Sadan Apartments, 3rd Lane, Dwaraka Nagar, Visakhapatnam, Andhra Pradesh 530016",
+    "pin": "530016",
+    "phone": "+91 90003 14411",
+    "email": "connect@tracenetwork.in",
+    "hours": "",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Door%20No.%2047-9-39%2F2%2C%20Flat%20Ground%20B%2C%20Sai%20Sadan%20Apartments%2C%203rd%20Lane%2C%20Dwaraka%20Nagar%2C%20Visakhapatnam%2C%20Andhra%20Pradesh%20530016",
+    "image": "",
+    "supports": "Industrial, pharmaceutical, port-related, education and healthcare organisations."
+   }
+  ]
+ },
+ "users": [
+  {
+   "id": "8a64cd6de3f610fe",
+   "createdAt": "2026-12-21T19:10:45.250Z",
+   "name": "Administrator",
+   "email": "admin@tracenetwork.in",
+   "password": "$2a$11$g8NqUvGAVUhbkALkxEkcGeougMnmY29JslcgqRZ4MZx9MV39txseS",
+   "role": "admin",
+   "mustChange": false,
+   "lastLogin": "2026-12-31T04:55:44.972Z"
+  }
+ ],
+ "enquiries": [],
+ "__seeded": true
+}

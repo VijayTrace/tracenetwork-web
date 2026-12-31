@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title><%= pageTitle || s.metaTitle %></title>
+<meta name="description" content="<%= pageDesc || s.metaDescription %>">
+<meta property="og:title" content="<%= pageTitle || s.metaTitle %>">
+<meta property="og:description" content="<%= pageDesc || s.metaDescription %>">
+<meta property="og:type" content="<%= ogType %>">
+<meta property="og:site_name" content="<%= s.legalName %>">
+<meta property="og:url" content="<%= canonical %>">
+<meta property="og:locale" content="en_IN">
+<meta property="og:image" content="<%= absUrl(ogImage || s.logo || '/static/img/Trace%20logo.png') %>">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="<%= pageTitle || s.metaTitle %>">
+<meta name="twitter:description" content="<%= pageDesc || s.metaDescription %>">
+<meta name="twitter:image" content="<%= absUrl(ogImage || s.logo || '/static/img/Trace%20logo.png') %>">
+<% if (path === '/' && s.googleSiteVerification) { %><meta name="google-site-verification" content="<%= s.googleSiteVerification %>">
+<% } %><% if (noindex) { %><meta name="robots" content="noindex"><% } else { %><meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="<%= canonical %>"><% } %>
+<meta name="theme-color" content="#0b1f3a">
+<link rel="icon" href="<%= s.favicon || '/static/img/favicon.svg' %>">
+<link rel="preload" href="/static/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/static/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/static/css/site.css">
+<% if (!noindex) { %><script type="application/ld+json"><%- json(ldGraph(locals)) %></script>
+<% } %></head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="site t8">
+<%- include('header') %>
+<main id="main">

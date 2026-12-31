@@ -1,0 +1,12 @@
+<div hidden id="<%= id %>"><div class="mdl" role="dialog" aria-modal="true" aria-label="<%= item.modalTitle || item.name %>">
+ <div class="mdl-h"><%- logo(item, 'lg') %><div><small><%= small %></small><h3><%= item.modalTitle || item.name %></h3></div><button type="button" class="x" data-close aria-label="Close"><%- icon('x') %></button></div>
+ <div class="mdl-b"><p><%= rec && rec.modalIntro ? rec.modalIntro : rec ? rec.description : item.benefit %></p>
+  <% if (bestFor) { %><b>Best for</b><p><%= bestFor %></p><% } %>
+  <% if (included.length) { %><b>Included apps</b><ul class="zinc"><% included.forEach(function(a){ %><li><%- logo(a, 'sm') %><%= a.name %></li><% }) %></ul><% } %>
+  <% if (rec && (rec.features || []).length) { %><b><%= rec.featuresLabel || 'Key features' %></b><ul><% rec.features.forEach(function(f){ %><li><%- icon('check', 16) %><%= f %></li><% }) %></ul><% } %>
+  <% if (rec && (rec.steps || []).length) { %><b><%= rec.stepsLabel || 'How we introduce it' %></b><ol style="margin:0;padding-left:20px;display:grid;gap:6px"><% rec.steps.forEach(function(st){ %><li><%= st %></li><% }) %></ol><% } %>
+  <% if (rec && rec.note) { %><p><b>Note:</b> <%= rec.note %></p><% } %>
+  <% if (rec && (rec.benefits || []).length) { %><b>Business benefits</b><ul><% rec.benefits.forEach(function(f){ %><li><%- icon('trend', 16) %><%= f %></li><% }) %></ul><% } %>
+  <% if (zsvc.length) { %><b>How <%= s.siteName %> can help</b><div class="chips zch"><% zsvc.slice(0, 6).forEach(function(z){ %><a href="#zoho-enquiry" data-preset="" data-zsvc="<%= z.name %>"><%= z.name.replace(/^Zoho /, '') %></a><% }) %></div><% } %>
+  <div class="ctas"><a class="bp" href="#zoho-enquiry" data-preset="" data-app="<%= item.name %>">Enquire about <%= item.name %></a><button type="button" class="bs" data-close>Close</button></div>
+ </div></div></div>

@@ -1,0 +1,23 @@
+<%
+ var kind = locals.kind || 'general';
+ var fid = 'f-' + kind + '-';
+ function fld(name, label, type, full, extra) { return { name: name, label: label, type: type, full: full, extra: extra || '' }; }
+ var F = [fld('name','Full Name','text',false,'autocomplete="name"'), fld('company','Company Name','text',false,'autocomplete="organization"'), fld('email','Business Email','email',false,'autocomplete="email"'), fld('phone','Phone Number','tel',false,'autocomplete="tel"')];
+%>
+<form class="ctf" method="post" action="/api/enquiry" novalidate data-kind="<%= kind %>" <% if (locals.preset) { %>data-preset="<%= preset %>"<% } %>>
+ <input type="hidden" name="type" value="<%= locals.type || kind %>">
+ <div class="hp" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div>
+ <% F.forEach(function(f){ %>
+  <div class="fld<%= f.full ? ' full' : '' %>"><label for="<%= fid + f.name %>"><%= f.label %></label><input id="<%= fid + f.name %>" name="<%= f.name %>" type="<%= f.type %>" data-v required <%- f.extra %>></div>
+ <% }) %>
+ <% if (kind === 'zoho') { %>
+  <div class="fld"><label for="<%= fid %>app">Interested Zoho Application</label><select id="<%= fid %>app" name="app" data-v required><option value="">Select an application</option><% (locals.appNames || []).forEach(function(o){ %><option><%= o %></option><% }) %><option>Not sure yet</option></select></div>
+  <div class="fld"><label for="<%= fid %>zsvc">Required Service</label><select id="<%= fid %>zsvc" name="zsvc" data-v required><option value="">Select a service</option><% (locals.zsvcNames || []).forEach(function(o){ %><option><%= o %></option><% }) %></select></div>
+  <div class="fld full"><label for="<%= fid %>message">Business Requirements</label><textarea id="<%= fid %>message" name="message" data-v required placeholder="Describe your processes, team size and what you want Zoho to solve"></textarea></div>
+  <button class="bp" type="submit">Request Consultation <%- icon('send', 16) %></button>
+ <% } else { %>
+  <div class="fld full"><label for="<%= fid %>service">Interested Service</label><select id="<%= fid %>service" name="service" data-v required><option value="">Select a service</option><% (locals.serviceOptions || []).forEach(function(o){ %><option <%= locals.preset === o ? 'selected' : '' %>><%= o %></option><% }) %></select></div>
+  <div class="fld full"><label for="<%= fid %>message">Message</label><textarea id="<%= fid %>message" name="message" data-v required placeholder="How can we help?"></textarea></div>
+  <button class="bp" type="submit">Submit enquiry <%- icon('send', 16) %></button>
+ <% } %>
+</form>

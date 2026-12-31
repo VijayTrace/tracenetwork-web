@@ -1,0 +1,11 @@
+<%# One block of a Solutions / Services / AI page. %>
+<% if (part === 'visual') { %><div class="pv"><% if (item.image) { %><img src="<%= item.image %>" alt="<%= item.longName || item.name %>"><% } else { %><%- art(item.art) %><% } %></div>
+<% } else if (part === 'what') { %><% if (seo.what) { %><h2><%= seo.cards && seo.cards.length ? item.name + ' overview' : item.name + ': what it covers' %></h2><% } %>
+   <% var body = paras(item.body); if (body.length) { body.forEach(function(p){ %><p><%= p %></p><% }) } else if (!seo.what) { %><p><%= item.description %></p><% } %>
+   <% if (seo.what) { %><p><%= seo.what %></p><% } %>
+<% } else if (part === 'who') { %><h2>Who needs <%= item.name %>?</h2><p><%= seo.who %></p>
+<% } else if (part === 'problems') { %><h2>Problems we help you solve</h2><ul class="chk"><% seo.problems.forEach(function(p){ %><li><%- icon('check', 16) %><%= p %></li><% }) %></ul>
+<% } else if (part === 'included') { %><h2>What’s included</h2><ul class="chk"><% item.points.forEach(function(p){ %><li><%- icon('check', 16) %><%= p %></li><% }) %></ul>
+<% } else if (part === 'process') { %><h2>How we work</h2><ol><% seo.process.forEach(function(p){ %><li><b><%= p[0] %>:</b> <%= p[1] %></li><% }) %></ol>
+<% } else if (part === 'tech') { %><h2>Technologies we work with</h2><p>For <%= item.name %>, we work with products from <%= seo.tech.join(', ').replace(/, ([^,]*)$/, ' and $1') %>.</p>
+<% } else if (part === 'related') { %><h2>Related pages</h2><div class="rel"><% seo.related.forEach(function(x){ %><div><a class="lnk" href="<%= x.href %>"><%= x.text %> <%- icon('arrow', 16) %></a></div><% }) %><% if (hasCases) { %><div><a class="lnk" href="<%= locals.casesHref || '/case-studies' %>">See case studies <%- icon('arrow', 16) %></a></div><% } %></div><% } %>

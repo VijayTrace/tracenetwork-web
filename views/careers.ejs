@@ -1,0 +1,29 @@
+<%- include('partials/head') %>
+<section class="pgh bp8"><div class="wrap">
+ <nav class="crumb" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><span aria-current="page">Careers</span></nav>
+ <h1><%= s.careersHeading %></h1>
+ <p class="lead"><%= s.careersSub %></p>
+</div></section>
+<section class="sec"><div class="wrap">
+ <div class="sh"><h2>Employee learning and company culture</h2><p>Trace Network has more than 80 employees across networking, cybersecurity, sales and support, working in small teams alongside senior leaders.</p></div>
+ <div class="cbw cbw-3" style="margin-bottom:clamp(36px,5cqw,56px)">
+  <div><%- icon('grad', 24) %><b>Learning &amp; certifications</b><p>Mentoring, technical practice, SOC and NOC labs, certification support and an annual learning allowance.</p></div>
+  <div><%- icon('users', 24) %><b>Connected team</b><p>Weekly town halls, quarterly well-being days and regular reviews supporting clear career paths.</p></div>
+  <div><%- icon('shieldc', 24) %><b>Support &amp; benefits</b><p>Incentives, health insurance and term insurance alongside opportunities to take real ownership.</p></div>
+ </div>
+ <div class="sh"><h2>Open roles</h2></div>
+ <% if (!jobs.length) { %><p class="empty">There are no open roles right now. You can still send us your details below and we will keep them on file.</p><% } %>
+ <div class="jobs">
+  <% jobs.forEach(function(j){ %>
+   <article class="tick job">
+    <div><h3><%= j.title %></h3><div class="m"><span><%- icon('pin', 15) %><%= j.location %></span><span><%- icon('brief', 15) %><%= j.type %></span><% if (j.department) { %><span><%- icon('users', 15) %><%= j.department %></span><% } %><% if (j.experience) { %><span><%- icon('trend', 15) %><%= j.experience %></span><% } %></div></div>
+    <a class="bp sm" href="#apply" data-preset="Careers">Apply</a>
+    <p><%= j.description %></p>
+    <% if ((j.requirements || []).length) { %><ul class="chk"><% j.requirements.forEach(function(r){ %><li><%- icon('check', 16) %><%= r %></li><% }) %></ul><% } %>
+   </article>
+  <% }) %>
+ </div>
+</div></section>
+<div id="apply"></div>
+<%- include('partials/contact', { type: 'career', preset: 'Careers', serviceOptions: serviceOptions, heading: 'Send us your details', sub: 'Tell us about yourself and the role you are interested in. Email your CV to ' + s.email + ' with the role in the subject.' }) %>
+<%- include('partials/footer') %>

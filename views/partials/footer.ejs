@@ -1,0 +1,38 @@
+</main>
+<footer class="ft"><div class="wrap wide"><div class="ftg">
+ <div class="fl0">
+  <% if (s.logoFooter || s.logo) { %><img src="<%= s.logoFooter || s.logo %>" alt="<%= s.legalName %>"><% } else { %><span class="wm"><%= s.siteName %></span><% } %>
+  <% if (s.tagline) { %><p class="tl"><%= s.tagline %></p><% } %>
+  <p><%= s.footerBlurb %></p>
+  <div class="soc">
+   <% [['facebook','fb','Facebook'],['linkedin','li','LinkedIn'],['youtube','yt','YouTube'],['instagram','ig','Instagram'],['x','xtw','X']].forEach(function(x){ if (s[x[0]]) { %>
+    <a href="<%= s[x[0]] %>" target="_blank" rel="noopener" aria-label="<%= x[2] %>"><%- icon(x[1], 18) %></a>
+   <% } }) %>
+   <% if (s.whatsapp) { %><a href="https://wa.me/<%= s.whatsapp %>" target="_blank" rel="noopener" aria-label="WhatsApp"><%- icon('wa', 18) %></a><% } %>
+  </div>
+ </div>
+ <div><h4>Quick links</h4><ul>
+  <li><a href="/about">About Trace Network</a></li><li><a href="/#why">Why Trace</a></li>
+  <% if (s.showZoho) { %><li><a href="/zoho">Zoho Solutions</a></li><% } %>
+  <li><a href="/#partners">Partners</a></li><li><a href="/#training">Certification &amp; Training</a></li>
+  <li><a href="/insights">Events &amp; Blogs</a></li><li><a href="/careers">Careers</a></li>
+  <% if (s.marketplaceUrl) { %><li><a href="<%= s.marketplaceUrl %>" target="_blank" rel="noopener">Marketplace</a></li><% } %>
+ </ul></div>
+ <div><h4>Solutions</h4><ul><% footer.sol.forEach(function(x){ %><li><a href="<%= href('solutions', x) %>"><%= x.name %></a></li><% }) %></ul></div>
+ <div><h4>Services</h4><ul><% footer.svc.forEach(function(x){ %><li><a href="<%= href('services', x) %>"><%= x.name %></a></li><% }) %></ul></div>
+ <div><h4>AI Solutions</h4><ul><% footer.ai.forEach(function(x){ %><li><a href="<%= href('aiSolutions', x) %>"><%= x.name %></a></li><% }) %></ul></div>
+ <div class="fc"><h4>Contact</h4>
+  <% var ftEmail = (locals.headOffice && headOffice.email) || s.email; var ftPhone = (locals.headOffice && headOffice.phone) || s.phone; var ftAddr = (locals.headOffice && headOffice.address) || s.address; %>
+  <a href="mailto:<%= ftEmail %>"><%= ftEmail %></a><a href="<%= telHref(ftPhone) %>"><%= ftPhone %></a>
+  <address><%= ftAddr %></address>
+ </div>
+</div>
+<div class="ftb"><span>© <%= year %> <%= s.legalName %>. All rights reserved.</span><nav aria-label="Legal"><a href="/privacy-policy">Privacy Policy</a><a href="/terms">Terms &amp; Conditions</a></nav></div>
+</div></footer>
+</div>
+<%- include('widgets') %>
+<script src="/static/js/art.js" defer></script>
+<script src="/static/js/site.js" defer></script>
+<script src="/static/js/motion.js" defer></script>
+</body>
+</html>

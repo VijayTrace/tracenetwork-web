@@ -1,0 +1,27 @@
+<section id="contact" class="sec ct"><div class="wrap ctg">
+ <div class="ct-i">
+  <h2><%= locals.heading || s.contactHeading %></h2>
+  <p><%= locals.sub || s.contactSub %></p>
+  <ul class="ctl">
+   <li><span class="ci"><%- icon('mail') %></span><div><small>Email</small><a href="mailto:<%= s.email %>"><%= s.email %></a></div></li>
+   <li><span class="ci"><%- icon('phone') %></span><div><small>Phone</small><a href="<%= telHref(s.phone) %>"><%= s.phone %></a></div></li>
+   <li id="office-hyderabad"><span class="ci"><%- icon('pin') %></span><div><small>Head office</small><address><%= s.address %></address></div></li>
+   <% if (s.hours) { %><li><span class="ci"><%- icon('calendar') %></span><div><small>Office hours</small><span class="v"><%= s.hours %></span></div></li><% } %>
+  </ul>
+  <% var hasCoords = s.mapLat !== '' && s.mapLat != null && s.mapLng !== '' && s.mapLng != null && Number.isFinite(Number(s.mapLat)) && Number.isFinite(Number(s.mapLng)); %>
+  <% var embedSrc = /^https:\/\/www\.google\.com\/maps\/embed/i.test(String(s.mapEmbed || '').trim()) ? String(s.mapEmbed).trim() : (hasCoords ? ('https://www.google.com/maps?q=' + s.mapLat + ',' + s.mapLng + '&z=18&t=h&output=embed') : ''); %>
+  <% var dirUrl = 'https://www.google.com/maps/dir/?api=1&destination=' + (hasCoords ? (s.mapLat + ',' + s.mapLng) : encodeURIComponent(s.address || '')); %>
+  <% var openUrl = s.mapUrl || dirUrl; %>
+  <div class="map gmap-card">
+   <div class="gmap-ph" aria-hidden="true"><span><%= s.address %></span></div>
+   <% if (embedSrc) { %>
+    <iframe src="<%= embedSrc %>" title="Map showing the Trace Network office in Madhapur, Hyderabad" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe>
+   <% } %>
+  </div>
+  <div class="gmap-actions">
+   <a class="bs sm" href="<%= dirUrl %>" target="_blank" rel="noopener"><%- icon('pin', 16) %>Get directions</a>
+   <a class="lnk" href="<%= openUrl %>" target="_blank" rel="noopener">Open in Google Maps <%- icon('ext', 15) %></a>
+  </div>
+ </div>
+ <%- include('form', { kind: 'general', type: locals.type, preset: locals.preset || '', serviceOptions: locals.serviceOptions }) %>
+</div></section>

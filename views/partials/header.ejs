@@ -1,0 +1,64 @@
+<header class="hd" id="hd">
+ <div class="wrap wide"><div class="hd-in">
+  <a class="logo" href="/" aria-label="<%= s.legalName %>, home">
+   <img src="<%= s.logo || '/static/img/Trace%20logo.png' %>" alt="<%= s.legalName %>"<% if (!s.logo) { %> width="1258" height="434"<% } %>>
+  </a>
+  <nav class="nl" aria-label="Main">
+   <% nav.filter(function(n){ return !n.cta; }).forEach(function(n){ %>
+    <div class="ni" <% if (n.items) { %>data-mega<% } %>>
+     <% if (n.items) { %>
+      <button class="nb" type="button" aria-expanded="false" aria-haspopup="true"><%= n.label %><%- icon('down', 14) %></button>
+      <div class="mega" hidden><div class="wrap wide mega-in">
+       <div class="mega-f"><b><%= n.label %></b><p><%= n.blurb %></p><a class="lnk" href="<%= n.href %>">Explore <%= n.label %> <%- icon('arrow', 16) %></a></div>
+       <div class="mega-g">
+        <% n.items.forEach(function(it){ %>
+         <a class="mi" href="<%= it.href %>"><span class="mi-ic"><%- icon(it.icon) %></span><span><b><%= it.label %></b><small><%= it.d %></small></span></a>
+        <% }) %>
+       </div>
+      </div></div>
+     <% } else { %>
+      <a class="nb" href="<%= n.href %>" <% if (path === n.href) { %>aria-current="page"<% } %>><%= n.label %></a>
+     <% } %>
+    </div>
+   <% }) %>
+  </nav>
+  <div class="hd-cta">
+   <% nav.filter(function(n){ return n.cta; }).forEach(function(n){ %>
+    <div class="ni" <% if (n.items) { %>data-mega<% } %>>
+     <% if (n.items) { %>
+      <button class="nb bp" type="button" aria-expanded="false" aria-haspopup="true"><%= n.label %><%- icon('down', 14) %></button>
+      <div class="mega" hidden><div class="wrap wide mega-in">
+       <div class="mega-f"><b><%= n.label %></b><p><%= n.blurb %></p><a class="lnk" href="<%= n.href %>">Explore <%= n.label %> <%- icon('arrow', 16) %></a></div>
+       <div class="mega-g">
+        <% n.items.forEach(function(it){ %>
+         <a class="mi" href="<%= it.href %>"><span class="mi-ic"><%- icon(it.icon) %></span><span><b><%= it.label %></b><small><%= it.d %></small></span></a>
+        <% }) %>
+       </div>
+      </div></div>
+     <% } else { %>
+      <a class="nb bp" href="<%= n.href %>"><%= n.label %></a>
+     <% } %>
+    </div>
+   <% }) %>
+   <% if (s.marketplaceUrl) { %><a class="bs" href="<%= s.marketplaceUrl %>" target="_blank" rel="noopener"><%- icon('store', 16) %>Market place</a><% } %>
+   <a class="bp" href="/contact">Get In Touch</a>
+  </div>
+  <button class="burger" type="button" aria-label="Open menu" aria-expanded="false"><%- icon('menu') %></button>
+ </div></div>
+ <div class="mnav" hidden>
+  <% nav.forEach(function(n){ %>
+   <div class="mg">
+    <% if (n.items) { %>
+     <button type="button" aria-expanded="false"><%= n.label %><%- icon('plus', 18) %></button>
+     <div class="msub" hidden>
+      <a href="<%= n.href %>"><%- icon('arrow', 18) %><%= n.label %> overview</a>
+      <% n.items.forEach(function(it){ %><a href="<%= it.href %>"><%- icon(it.icon, 18) %><%= it.label %></a><% }) %>
+     </div>
+    <% } else { %>
+     <a href="<%= n.href %>"><%= n.label %><%- icon('arrow', 18) %></a>
+    <% } %>
+   </div>
+  <% }) %>
+  <div class="ctas"><% if (s.marketplaceUrl) { %><a class="bs" href="<%= s.marketplaceUrl %>" target="_blank" rel="noopener"><%- icon('store', 16) %>Market place</a><% } %><a class="bp" href="/contact">Get In Touch</a></div>
+ </div>
+</header>

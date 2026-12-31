@@ -1,0 +1,36 @@
+<%- include('partials/head') %>
+<% var won = awards.filter(function(a){ return a.type !== 'Certification'; }), held = awards.filter(function(a){ return a.type === 'Certification'; }), top = won.filter(function(a){ return a.image; })[0], line = function(a){ return [a.issuer, a.year].filter(Boolean).join(' · '); }; %>
+<section class="pgh bp8"><div class="wrap">
+ <nav class="crumb" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><span aria-current="page">Awards &amp; Accreditations</span></nav>
+ <h1><%= s.awardsHeading %></h1>
+ <p class="lead"><%= s.awardsSub %></p>
+</div></section>
+<% if (!awards.length) { %><section class="sec"><div class="wrap"><p class="empty">Awards and accreditations will be published here soon.</p></div></section><% } %>
+<% if (won.length) { %>
+<section class="sec" id="awards"><div class="wrap">
+ <div class="sh"><h2>Partner awards</h2></div>
+ <% if (top) { %><article class="tick aw-top"><img src="<%= top.image %>" alt="<%= top.title %>, <%= line(top) %>"><div><span class="tag"><%- icon('award', 16) %><%= line(top) %></span><h3><%= top.title %></h3><% if (top.description) { %><p><%= top.description %></p><% } %></div></article><% } %>
+ <div class="aw-g"><% won.filter(function(a){ return a !== top; }).forEach(function(a){ %><article class="ph"><% if (a.image) { %><img src="<%= a.image %>" alt="<%= a.title %>" loading="lazy"><% } else { %><%- icon('award', 24) %><% } %><h3><%= a.title %></h3><span><%= line(a) %></span><% if (a.description) { %><p><%= a.description %></p><% } %></article><% }) %></div>
+</div></section>
+<% } %>
+<% if (held.length) { %>
+<section class="sec" id="certifications"><div class="wrap">
+ <div class="sh"><h2>Team certifications &amp; accreditations</h2><p>Vendor and industry credentials held by our team.</p></div>
+ <div class="aw-g aw-c aw-flip-g"><% held.forEach(function(a){ %><article class="aw-flip" tabindex="0" aria-label="<%= a.title %><% if (line(a)) { %>, <%= line(a) %><% } %>">
+  <div class="aw-flip-in">
+   <div class="aw-face aw-front">
+    <% if (a.image) { %><img src="<%= a.image %>" alt="<%= a.title %> badge" loading="lazy"><% } else { %><%- icon('grad', 36) %><% } %>
+    <h3><%= a.title %></h3>
+    <% if (line(a)) { %><span><%= line(a) %></span><% } %>
+   </div>
+   <div class="aw-face aw-back">
+    <% if (line(a)) { %><small><%= line(a) %></small><% } %>
+    <h3><%= a.title %></h3>
+    <% if (a.description) { %><p><%= a.description %></p><% } else { %><p>Details can be added from Admin &rsaquo; Awards &amp; accreditations.</p><% } %>
+   </div>
+  </div>
+ </article><% }) %></div>
+</div></section>
+<% } %>
+<%- include('partials/contact', { preset: '', serviceOptions: serviceOptions }) %>
+<%- include('partials/footer') %>

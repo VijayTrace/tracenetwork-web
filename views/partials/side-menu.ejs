@@ -1,0 +1,11 @@
+<%# SideMenu: `sideMenu` comes from src/navigation.js and the admin lists. A dropdown on small screens. %>
+<% var here = sideMenu.current; %>
+<div class="pm-side"><div class="wrap"><nav class="side sm" aria-label="<%= sideMenu.cards.map(function(c){ return c.label; }).join(' and ') %> pages" data-side>
+ <button type="button" class="sm-b" aria-expanded="false" aria-controls="side-list"><%- icon(here.icon, 18) %><span><span class="sr-only">Choose a page. Current page: </span><%= here.label %></span><%- icon('down', 18) %></button>
+ <div class="sm-l" id="side-list">
+  <% sideMenu.cards.forEach(function(c){ %><div class="tick">
+   <a class="sm-t" href="<%= c.href %>" <% if (c.active) { %>aria-current="page"<% } %>><%= c.label %></a>
+   <ul><% c.items.forEach(function(x){ %><li><a href="<%= x.href %>" <% if (x.active) { %>aria-current="page"<% } %>><%- icon(x.icon, 18) %><%= x.label %></a></li><% }) %></ul>
+  </div><% }) %>
+ </div>
+</nav></div></div>

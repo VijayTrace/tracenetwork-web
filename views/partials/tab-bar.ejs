@@ -1,0 +1,4 @@
+<%# The tab bar itself: tabs [{ id, label, icon }], label, and the id prefixes of the tabs and panels. %>
+<div class="dpt-tabs"><div class="dpt-row" role="tablist" aria-label="<%= label %>"><span class="dpt-hl" aria-hidden="true"></span>
+  <% tabs.forEach(function(d, i){ %><button type="button" role="tab" id="<%= tabId %>-<%= d.id %>" aria-controls="<%= panelId %>-<%= d.id %>" aria-selected="<%= i === 0 %>" tabindex="<%= i ? -1 : 0 %>"><%- icon(d.icon, 19) %><%= d.label %></button><% }) %>
+ </div></div>

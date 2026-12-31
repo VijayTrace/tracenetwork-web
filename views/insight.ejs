@@ -1,0 +1,19 @@
+<%- include('partials/head') %>
+<section class="pgh bp8"><div class="wrap">
+ <nav class="crumb" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/insights?tab=<%= post.type %>"><%= post.type[0].toUpperCase() + post.type.slice(1) %></a><span>/</span><span aria-current="page"><%= post.title %></span></nav>
+ <span class="tag"><%= post.meta || post.type %><% if (post.date) { %> · <%= fmtDate(post.date) %><% } %></span>
+ <h1><%= post.title %></h1>
+ <p class="lead"><%= post.excerpt %></p>
+ <% if (post.registerUrl) { %><div class="ctas"><a class="bp" href="<%= post.registerUrl %>" target="_blank" rel="noopener">Register <%- icon('ext', 16) %></a></div><% } %>
+</div></section>
+<section class="sec"><div class="wrap dg">
+ <article style="display:grid;gap:28px">
+  <div class="pv"><% if (post.image) { %><img src="<%= post.image %>" alt="<%= post.title %>"><% } else { %><%- art(post.art || 'topo') %><% } %></div>
+  <div class="prose"><% var b = paras(post.body); if (b.length) { b.forEach(function(p){ %><p><%= p %></p><% }) } else { %><p><%= post.excerpt %></p><% } %></div>
+ </article>
+ <aside class="side">
+  <% if (more.length) { %><div class="tick"><h4>More <%= post.type %></h4><% more.forEach(function(m){ %><a href="/insights/<%= m.slug %>"><%- icon('arrow', 16) %><%= m.title %></a><% }) %></div><% } %>
+  <div class="tick"><h4>Talk to us</h4><p style="color:var(--mut);font-size:15px">Questions about this topic? Our engineers are happy to help.</p><a class="bp sm" href="/contact" style="justify-content:center">Contact us</a></div>
+ </aside>
+</div></section>
+<%- include('partials/footer') %>

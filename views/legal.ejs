@@ -1,0 +1,7 @@
+<%- include('partials/head') %>
+<section class="pgh bp8"><div class="wrap">
+ <nav class="crumb" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><span aria-current="page"><%= title %></span></nav>
+ <h1><%= title %></h1>
+</div></section>
+<section class="sec"><div class="wrap"><div class="prose" style="max-width:780px"><% body.forEach(function(p){ %><p><%= p %></p><% }) %></div></div></section>
+<%- include('partials/footer') %>

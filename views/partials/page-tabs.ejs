@@ -1,0 +1,8 @@
+<%# PageTabs: tabs [{ id, label, icon, parts }]. All panels stay in the HTML. Too few tabs: plain content. %>
+<% var bar = tabs.length >= minTabs; %>
+<div class="pt" <% if (bar) { %>data-tabs<% } %>>
+ <% if (bar) { %><%- include('tab-bar', { tabs: tabs, label: label, tabId: 'pt', panelId: 'pp' }) %><% } %>
+ <div class="pt-b">
+  <% tabs.forEach(function(t, i){ %><div class="pt-p pt-<%= t.id %><%= bar && i ? '' : ' on' %>" <% if (bar) { %>role="tabpanel" id="pp-<%= t.id %>" aria-labelledby="pt-<%= t.id %>" tabindex="0"<% } %>><div class="prose"><% t.parts.forEach(function(p){ %><%- include('item-part', { part: p }) %><% }) %></div></div><% }) %>
+ </div>
+</div>

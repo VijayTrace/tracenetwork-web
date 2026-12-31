@@ -1,0 +1,58 @@
+<%- include('partials/head') %>
+<section class="pgh bp8"><div class="wrap">
+ <nav class="crumb" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><span aria-current="page">Case studies</span></nav>
+ <h1><%= s.casesHeading %></h1>
+ <p class="lead"><%= s.casesSub %></p>
+</div></section>
+<section class="sec"><div class="wrap">
+ <% if (!cases.length) { %><p class="empty">Case studies will be published here soon.</p><% } %>
+ <% if (cases.length && locals.serviceFilters && serviceFilters.length > 1) { %>
+  <div class="csf" data-csf>
+   <span class="csf-lbl" id="csf-label">Filter by service</span>
+   <div class="csf-row" role="group" aria-labelledby="csf-label">
+    <% serviceFilters.forEach(function(f){ var on = activeFilter === f[0]; %>
+     <button type="button" class="csf-btn" data-csf-btn="<%= f[0] %>" aria-pressed="<%= on %>"><%= f[1] %></button>
+    <% }) %>
+   </div>
+   <p class="csf-res" role="status" aria-live="polite" data-csf-res>
+    <% if (activeFilter === 'all') { %>Showing all <%= cases.length %> case studies<% } else { var cur = serviceFilters.find(function(f){ return f[0] === activeFilter; }); %>Showing <%= cur ? cur[1] : '' %> case studies<% } %>
+   </p>
+  </div>
+ <% } %>
+ <div class="insg" data-csf-grid>
+  <% cases.forEach(function(c){
+       var svcs = Array.isArray(c.services) ? c.services : [];
+       var slugs = svcs.map(caseFilterSlug).filter(Boolean);
+       var show = activeFilter === 'all' || slugs.indexOf(activeFilter) >= 0;
+  %>
+   <article class="tick case" id="cs-<%= c.id %>" data-services="<%= slugs.join(' ') %>"<% if (!show) { %> hidden<% } %>>
+    <% if (c.image) { %><img src="<%= c.image %>" alt="<%= c.title %>" loading="lazy"><% } %>
+    <small style="color:var(--act);font-weight:700"><%= [c.client, c.industry].filter(Boolean).join(' · ') %></small>
+    <h2 style="font-size:22px"><%= c.title %></h2>
+    <% if (svcs.length) { %>
+     <div class="cs-tags">
+      <% svcs.forEach(function(sv){ var sl = caseFilterSlug(sv); if (sl) { %>
+       <button type="button" class="cs-tag" data-csf-tag="<%= sl %>"><%= sv %></button>
+      <% } }) %>
+     </div>
+    <% } %>
+    <dl><dt>Challenge</dt><dd><%= c.challenge %></dd><dt>Solution</dt><dd><%= c.solution %></dd><dt>Outcome</dt><dd><%= c.outcome %></dd></dl>
+   </article>
+  <% }) %>
+ </div>
+</div></section>
+<% if (locals.testimonials && testimonials.length) { %>
+<section class="sec" style="padding-top:0"><div class="wrap">
+ <div class="sh"><h2>Client feedback</h2></div>
+ <div class="cbw">
+  <% testimonials.forEach(function(t){ %>
+   <div>
+    <p>“<%= t.quote %>”</p>
+    <b><%= t.name %></b>
+    <p style="font-size:13.5px"><%= t.role %></p>
+   </div>
+  <% }) %>
+ </div>
+</div></section>
+<% } %>
+<%- include('partials/footer') %>
